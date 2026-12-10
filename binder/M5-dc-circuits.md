@@ -117,7 +117,6 @@ Example: three 1 kΩ → 333 Ω, 667 Ω, 1.5 kΩ, 3 kΩ. Four 100 Ω can make 25
 
 {{gen:colorcode}}
 
-:::cols2
 ### How to read
 - Hold the **tolerance band (gold/silver, often spaced apart) on the RIGHT**. Read left → right.
 - **4-band:** digit, digit, **multiplier**, tolerance.
@@ -126,7 +125,6 @@ Example: three 1 kΩ → 333 Ω, 667 Ω, 1.5 kΩ, 3 kΩ. Four 100 Ω can make 25
 - R = (digits) × 10^(multiplier). Gold multiplier ×0.1, silver ×0.01.
 - **Mnemonic** (0→9): **B**ig **B**rown **R**abbits **O**ften **Y**ield **G**reat **B**ig **V**ocal **G**roans **W**hen **G**ingerly **S**lapped (… gold, silver).
 - **Confirm with the ohmmeter** in the hands-on (power off, out of circuit).
-:::
 
 ### Ex M5-8 · Colour codes {{check:M5-8}}
 | Bands | Read | Value | Allowed range |

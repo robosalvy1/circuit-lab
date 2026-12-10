@@ -88,7 +88,7 @@ WS-9 monitoring (weekly, independent)
 - **Done when:** all 8 procedures exist and each has been dry-run by a human at least once (record the date in the
   file).
 
-## WS-6 · Competition binder  🟨
+## WS-6 · Competition binder  ✅ (v1 built 2026-12-10; human print + lookup test pending)
 
 - **Why:** unlimited notes are allowed (R2.c), so a fast, well-indexed binder is worth points.
 - **Inputs:** WS-2 notes, WS-3 hardest questions as worked examples, lookup tables.
@@ -98,6 +98,11 @@ WS-9 monitoring (weekly, independent)
   tabbed sections M0–M10. A print-ready export (HTML or PDF) built by a script in `tools/`.
 - **Done when:** a human can find any listed fact in under 10 seconds (tested and logged), and v1 is printed by
   2027-01-20.
+- **Status (2026-12-10):** v1 = 58 pages in `binder/build/binder.pdf`, built by `tools/binder_build.py` from
+  `binder/*.md`. 75 worked examples and every Boolean law are machine-checked (`tools/binder_checks.py`), and all tables
+  are generated. Built directly from the syllabus because WS-2/WS-3 didn't exist yet: fold their best material in later.
+  **Remaining (human):** print, tab and assemble per `binder/README.md`, run the 40-item lookup test, and log it in
+  `practice-log/`.
 
 ## WS-7 · Verification tools  ⬜
 

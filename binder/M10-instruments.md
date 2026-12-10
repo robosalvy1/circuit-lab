@@ -72,9 +72,7 @@ A 9 V battery on a manual meter with ranges 2 V / 20 V / 200 V: the **20 V** ran
 - **7402 is different:** outputs come **first** (1Y on pin 1). Always check the pinout!
 - "74**HC**00" (CMOS): works on **2–6 V** (a 4.5 V 3×AA pack is fine). "74**LS**00" (TTL): needs **5 V ± 5 %**. Same pinouts.
 - Part number middle letters = family; last digits = function (00 = NAND …).
-:::
 
-:::cols2
 ### Wiring a logic circuit (LAB 5)
 1. Chip across the center channel, notch left (or up). Pin 14 → + rail, pin 7 → − rail.
 2. **Inputs**: switch or jumper to + (1) / − (0). Use a **10 kΩ pull-down** to GND so an open switch reads 0 — **never leave an input floating** (CMOS floats randomly).

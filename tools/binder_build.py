@@ -294,7 +294,7 @@ def build_index_md(entries, pages_per_entry_page):
     for n, chunk in enumerate(chunks):
         first, last = (("0–9" if c.isdigit() else c) for c in
                        (sort_key(chunk[0])[0][:1].upper(), sort_key(chunk[-1])[0][:1].upper()))
-        md.append(f"<!-- page: Index {first}–{last} ({n + 1}/{len(chunks)}) -->")
+        md.append(f"<!-- page: Index {first} to {last} ({n + 1}/{len(chunks)}) -->")
         md.append('<div class="idx">')
         letter = None
         for t in chunk:
@@ -411,8 +411,9 @@ svg { max-width: 100%; } svg text { font-family: "Liberation Sans", Arial, sans-
 .ie { break-inside: avoid; text-indent: -0.9em; padding-left: 0.9em; }
 .it { font-size: 7pt; color:#333; } .ip { white-space: nowrap; }
 .gen td, .gen th { text-align:center; padding: 0 3px; }
-.bin { font-family: "Liberation Mono", monospace; font-size: 7.6pt; line-height: 1.05; }
-.bin td { padding: 0 3px; border-color:#999; } .bin td.d { font-weight:700; text-align:right; }
+.bin { font-family: "Liberation Mono", monospace; font-size: 7.9pt; line-height: 1.5; }
+.bin td { padding: 0 2px; border-color:#999; white-space: nowrap; } .bin td.d { font-weight:700; text-align:right; border-left:2px solid #000; }
+.bin tr:nth-child(4n) td { border-bottom: 2px solid #000; }
 .cover h1 { font-size: 26pt; margin-top: 0.4in; }
 """
 

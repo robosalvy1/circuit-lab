@@ -128,7 +128,13 @@ def _table(head, rows, cls="gen"):
 def t_colorcode():
     rows = []
     for name, d, m, tol in COLORS:
-        mult = "" if m is None else ("×1" if m == 0 else f"×10<sup>{m}</sup> = ×{eng(10 ** m, 'Ω', 3).replace(' Ω', '').replace(' ', '')}")
+        names = {-2: "0.01", -1: "0.1", 0: "1", 1: "10", 2: "100", 3: "1 k", 4: "10 k", 5: "100 k", 6: "1 M",
+                 7: "10 M", 8: "100 M", 9: "1 G"}
+        if m is not None:
+            n = names[m]
+            val = float(n.split()[0]) * {"k": 1e3, "M": 1e6, "G": 1e9}.get(n.split()[-1], 1)
+            assert abs(val - 10.0 ** m) < 1e-9 * 10.0 ** m, (m, n)
+        mult = "" if m is None else ("×1" if m == 0 else f"×10<sup>{m}</sup> = <b>×{n}</b>")
         rows.append([f"<b>{name}</b>", "" if d is None else d, mult, tol or ""])
     return _table(["Colour", "Digit", "Multiplier", "Tolerance"], rows, "gen full")
 
@@ -627,8 +633,8 @@ def g_threeway():
     s += wire((320, 70), (380, 70), (380, 82))
     s += C(380, 97, 15) + L(369.4, 86.4, 390.6, 107.6) + L(369.4, 107.6, 390.6, 86.4)
     s += wire((380, 112), (380, 130), (20, 130), (20, 120)) + T(410, 100, "lamp", 9)
-    s += T(200, 150, "Lamp ON when both levers point to the SAME traveler. Flip either → lamp toggles.", 10)
-    s += T(200, 165, "Lamp = (S1 XNOR S2) for this drawing; relabel one switch and it is XOR. Either way: flip one → toggle.", 9)
+    s += T(215, 150, "Lamp ON when both levers touch the SAME traveler.", 10, bold=True)
+    s += T(215, 165, "Flip either switch → lamp toggles (Lamp = S1 XNOR S2).", 10)
     return svg(430, 172, s, 1.3)
 
 
@@ -734,7 +740,7 @@ def g_breadboard():
     s += T(x0 + (cols - 1) * dx + 20, 122, "CONNECTED", 9, "start", True)
     s += T(x0 + (cols - 1) * dx + 20, 27, "rails: whole", 9, "start") + T(x0 + (cols - 1) * dx + 20, 38, "row connected*", 9, "start")
     s += T(220, 290, "* Long boards: rails often SPLIT in the middle — ask the ES (R-II.b) or continuity-test.", 9.5, bold=True)
-    return svg(480, 298, s, 1.15)
+    return svg(560, 298, s, 1.15)
 
 
 PINOUTS = {  # pins 1..14 (TI SN74HC00/02/04/08/32/86 datasheets)
@@ -750,7 +756,8 @@ PINOUTS = {  # pins 1..14 (TI SN74HC00/02/04/08/32/86 datasheets)
 def _dip(x, y, part):
     title, pins = PINOUTS[part]
     s = P(f"M{x + 40},{y} h80 v150 h-80 Z", "#fff", 1.6) + P(f"M{x + 72},{y} a8,8 0 0 0 16,0", "#fff", 1.4)
-    s += T(x + 80, y + 80, "74xx" + part[2:], 12, bold=True)
+    s += (f'<text x="{x + 80}" y="{y + 79}" font-size="13" font-weight="700" text-anchor="middle" '
+          f'transform="rotate(-90 {x + 80} {y + 75})">74xx{part[2:]}</text>')
     for i in range(7):
         py = y + 15 + i * 20
         s += L(x + 28, py, x + 40, py, 2.5) + T(x + 24, py + 4, pins[i], 9, "end", pins[i] in ("GND", "VCC"))

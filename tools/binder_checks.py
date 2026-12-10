@@ -750,6 +750,23 @@ def _():
                    "pin 8 (Q) → pin 13", "Y = pin 11"]
 
 
+LAB5T = [("0", "constant 0"), ("A·B", "AND"), ("A·B′", ""), ("A", ""), ("A′·B", ""), ("B", ""), ("A ⊕ B", "XOR"),
+         ("A + B", "OR"), ("(A + B)′", "NOR"), ("(A ⊕ B)′", "XNOR"), ("B′", ""), ("A + B′", ""), ("A′", ""),
+         ("A′ + B", ""), ("(A·B)′", "NAND"), ("1", "constant 1")]
+
+
+@check("LAB-5T")
+def _():
+    out, seen = [], set()
+    for expr, _name in LAB5T:
+        f = bexpr(expr)
+        pat = "".join(str(f(dict(A=a, B=b))) for a, b in product((0, 1), repeat=2))
+        seen.add(pat)
+        out.append(f"| {pat} | {expr} |")
+    assert len(seen) == 16
+    return out
+
+
 @check("LAB-6")
 def _():
     i = 9.0 / 6000

@@ -159,11 +159,38 @@ Floating inputs; chip backwards; 7402 pin order; forgetting chip power; LED back
 | 1 | 1 | 0 | 0 | 1 | 1 | **0** |
 **Pin plan (7400):** A → pins 1 & 4; B → pins 2 & 9; gate 1 output **pin 3 (N)** → pins 5 & 10; gate 2 out **pin 6 (P)** → pin 12; gate 3 out **pin 8 (Q)** → pin 13; **Y = pin 11** → LED. Pin 14 +5 V, pin 7 GND.
 
+### Recognize any 2-input truth table (all 16) {{check:LAB-5T}}
+| Y for AB = 00 01 10 11 | Expression | Build |
+|---|---|---|
+| 0000 | 0 | constant 0 (tie to GND) |
+| 0001 | A·B | **AND** |
+| 0010 | A·B′ | A and not B |
+| 0011 | A | just wire A |
+| 0100 | A′·B | B and not A |
+| 0101 | B | just wire B |
+| 0110 | A ⊕ B | **XOR** (inputs differ) |
+| 0111 | A + B | **OR** |
+| 1000 | (A + B)′ | **NOR** |
+| 1001 | (A ⊕ B)′ | **XNOR** (inputs equal) |
+| 1010 | B′ | NOT B |
+| 1011 | A + B′ | A or not B |
+| 1100 | A′ | NOT A |
+| 1101 | A′ + B | not A, or B |
+| 1110 | (A·B)′ | **NAND** |
+| 1111 | 1 | constant 1 (tie to Vcc) |
+
+### Observation table (fill in)
+| A | B | Y expected | Y observed (LED) |
+|---|---|---|---|
+| 0 | 0 | | |
+| 0 | 1 | | |
+| 1 | 0 | | |
+| 1 | 1 | | |
+
 <!-- page: LAB 6 · Troubleshoot a faulty circuit | rule: R-II.c.vi | index: troubleshooting; faulty circuit; finding faults; LAB 6; open fault; short fault; node voltage tracing; half-splitting -->
 
 **Task:** find (and usually fix and explain) what's wrong with a circuit.
 
-:::cols2
 ### Systematic method
 1. **Look:** polarity (battery, LEDs, diodes), parts in the right columns, rail splits, IC notch/power, loose or missing jumpers, wrong resistor colours.
 2. **Source:** measure the supply **at the board rails** (dead battery? broken lead?).
@@ -175,7 +202,6 @@ Floating inputs; chip backwards; 7402 pin order; forgetting chip power; LED back
 5. **Power off**, continuity-test suspect wires/switches; ohm-check suspect resistors (out of circuit).
 6. **Half-splitting:** test the middle of the chain; the fault is in the half that's wrong.
 7. **Fix one thing at a time**, re-test, and **write down each fault + evidence** (points!).
-:::
 
 ### Fault table
 | Symptom | Measure | Fault |
