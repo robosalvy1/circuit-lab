@@ -87,7 +87,7 @@ Transformers (turns ratios), inductance, impedance, phase and 3-phase power are 
 **Short circuits** → huge current → heat, fire, explosion (never carry loose cells with coins/keys). **Li-ion thermal runaway** (puncture, overcharge, crushing) → fire. Don't mix old/new cells or chemistries; don't recharge primary cells. Lead-acid gives off **hydrogen** while charging (sparks!) and contains acid. Recycle — Cd, Pb, Hg are toxic.
 :::
 
-<div class="src">Sources: Battery University (batteryuniversity.com) BU-106 "Primary Batteries", BU-204 "How do Lithium Batteries Work?", BU-201 "How does the Lead Acid Battery Work?"; Energizer/Duracell product datasheets (nominal V); OpenStax <i>College Physics 2e</i> §21.2 "Electromotive Force". Capacity ranges ⚠️ vary by brand and load.</div>
+<div class="src">Sources: Battery University (batteryuniversity.com) BU-106 "Primary Batteries", BU-204 "How do Lithium Batteries Work?", BU-201 "How does the Lead Acid Battery Work?"; Energizer/Duracell product datasheets (nominal V); OpenStax <i>College Physics 2e</i> §21.2 "Electromotive Force". Capacity depends on load current (Energizer E91 datasheet: ~2500 mAh at low drain, less at high drain).</div>
 
 <!-- page: Electrical hazards & shock safety | rule: R3.c.iii | index: electric shock; shock current thresholds; let-go current; ventricular fibrillation; body resistance; current path through body; house wiring colors; hot wire; neutral wire; ground wire; polarized plug; three-prong plug; grounding, safety; arc flash; electrical fires; overloaded circuits; one-hand rule; lockout/tagout; electrical safety rules; why AC is more dangerous -->
 
@@ -100,10 +100,9 @@ Many textbooks quote **~100 mA through the heart** as enough for fibrillation; t
 | Condition | R_body (approx.) |
 |---|---|
 | **Dry** skin | ~100 000 Ω (100 kΩ) or more |
-| **Wet / sweaty** skin | ~1000 Ω (1 kΩ) |
-| Broken skin, inside body | ~500 Ω or less |
+| **Wet / sweaty / broken** skin | ~1000 Ω (1 kΩ) |
 
-⚠️ Approximate; varies widely. **Path matters:** hand-to-hand or hand-to-foot crosses the **heart**. 60 Hz AC is the most dangerous frequency range for fibrillation and "can't let go".
+NIOSH 98-131 values; individuals vary. **Path matters:** hand-to-hand or hand-to-foot crosses the **heart**. 60 Hz AC is the most dangerous frequency range for fibrillation and "can't let go".
 
 ### What makes a shock worse
 Wet skin, standing in water or on a grounded surface, long contact time, path through the chest, higher voltage, AC at 50/60 Hz.
@@ -139,4 +138,4 @@ Wet skin, standing in water or on a grounded surface, long contact time, path th
 - In competition: **no AC, no soldering, low voltage only** (R-II.d).
 :::
 
-<div class="src">Sources: OSHA 3075 <i>Controlling Electrical Hazards</i> (current-effect table, 60 Hz); NIOSH Pub. 98-131 "Worker Deaths by Electrocution"; UL 943 (GFCI Class A trips at 4–6 mA); NEC (NFPA 70) §200.6 (white/gray neutral), §250.119 (green/bare ground); OpenStax <i>College Physics 2e</i> §20.6 "Electric Hazards and the Human Body". Body-resistance values ⚠️ approximate (syllabus M3).</div>
+<div class="src">Sources: OSHA 3075 <i>Controlling Electrical Hazards</i> (current-effect table, 60 Hz); NIOSH Pub. 98-131 "Worker Deaths by Electrocution"; UL 943 (GFCI Class A trips at 4–6 mA); NEC (NFPA 70) §200.6 (white/gray neutral), §250.119 (green/bare ground); OpenStax <i>College Physics 2e</i> §20.6 "Electric Hazards and the Human Body". Body resistance: NIOSH 98-131 (dry ≈ 100 kΩ, wet ≈ 1 kΩ; 120 V → ≈ 1 mA vs ≈ 120 mA).</div>

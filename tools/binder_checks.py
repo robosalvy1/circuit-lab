@@ -792,6 +792,43 @@ def _():
             f"{par(100, 300):.0f} Ω"]
 
 
+
+@check("LAB-1b")
+def _():
+    vx = 5.00 - 1.62
+    rx, wrong = 470 * vx / 1.62, 470 * 5.00 / 1.62
+    return [sf(vx, 3) + " V", f"{rx:.0f} Ω", f"{wrong:.0f} Ω", f"{(wrong - rx) / rx * 100:.0f} %"]
+
+
+@check("LAB-2b")
+def _():
+    p, wrong = 8.74 * 0.0236, 9 * 0.0236
+    return [sf(p, 3) + " W", f"({p * 1000:.0f} mW)", f"{wrong * 1000:.0f} mW", f"{(wrong / p - 1) * 100:.0f} %"]
+
+
+@check("LAB-3b")
+def _():
+    assert 2.0 + 3.2 > 5.0
+    return [f"{(5.0 - 2.0) / 0.015:.0f} Ω", f"{(5.0 - 3.2) / 0.015:.0f} Ω", sf(2.0 + 3.2, 2) + " V"]
+
+
+@check("LAB-4b")
+def _():
+    return [f"{60 / 65 * 60:.0f} min", sf(60 / 65, 3) + " h", sf(65 / 20, 3) + " A"]
+
+
+@check("LAB-6b")
+def _():
+    return [f"{9.0 / par(1000, 1000) * 1000:.0f} mA", f"{9.0 / 1000 * 1000:.1f} mA"]
+
+
+@check("LAB-8b")
+def _():
+    r = par(220, 470)
+    assert abs(r - 150) / 150 < 0.01
+    return ["220 ‖ 470 = 150 Ω", f"({r:.1f})", f"{100 + par(100, 100):.0f}"]
+
+
 if __name__ == "__main__":
     bad = 0
     for cid, fn in CHECKS.items():

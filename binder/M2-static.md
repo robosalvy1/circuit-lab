@@ -43,12 +43,12 @@ In a conductor at rest (electrostatic equilibrium): **E = 0 inside**, excess cha
 | **Balloon on hair** | hair | balloon |
 | **Shoes on wool carpet** | carpet (wool) | you (rubber soles) → shock at doorknob |
 
-⚠️ Exact order in the middle differs between published lists; the end positions and the classic pairs above are consistent. Berkeley 2026 Q3 style: "electrons move from yarn to plastic" → yarn **+**, plastic **−** (**triboelectric effect**).
+⚠️ **Kept on purpose:** rankings in the middle depend on humidity, pressure and surface condition (AlphaLab notes metals can even reverse), so published lists disagree there; the **ends** (skin/fur/glass +, Teflon/PVC −) and the classic pairs above agree everywhere. On a test, use the series the test gives. Berkeley 2026 Q3 style: "electrons move from yarn to plastic" → yarn **+**, plastic **−** (**triboelectric effect**).
 
 ### Ex M2-1 · Counting electrons {{check:M2-1}}
 A balloon gains 5.0×10¹² electrons. Q = n·e = 5.0×10¹² × 1.602×10⁻¹⁹ C = **−8.0×10⁻⁷ C** (= −0.80 µC; negative because electrons were gained).
 
-<div class="src">Sources: OpenStax <i>College Physics 2e</i> §18.1–18.3 (charge, conductors, induction, polarization); triboelectric list compiled from commonly published tables (e.g. AlphaLab Inc. triboelectric table) ⚠️ middle-order varies.</div>
+<div class="src">Sources: OpenStax <i>College Physics 2e</i> §18.1–18.3 (charge, conductors, induction, polarization); triboelectric series: AlphaLab Inc. (Bill Lee) TriboElectric Series table, trifield.com (charge affinity, nC/J)</div>
 
 <!-- page: Coulomb's law & electric field | rule: R3.c.ii, R3.e.ii | index: Coulomb's law; electric force; inverse-square law; superposition of forces; net force, charges in a line; net force, charges at right angles; electric field; field lines; field direction; field of a point charge; force on a charge in a field; Newton's third law, charges; equipotential lines -->
 
@@ -109,7 +109,7 @@ Net = √(0.20² + 0.20²) = **0.28 N**, pointing **right and down** (quadrant I
 - Walking on **carpet** (esp. wool) in **dry** (low-humidity, winter) air.
 - Clothes in a **dryer**; pulling off a sweater; plastic slides; brushing hair.
 - **Flowing** liquids/powders: fuel through hoses, grain and flour in pipes, plastic pellets.
-- **Thunderstorms:** ice/water collisions in clouds separate charge → **lightning** (~tens of kA, very brief). ⚠️ magnitudes vary by storm.
+- **Thunderstorms:** ice/water collisions in clouds separate charge → **lightning** (typical flash ≈ **30 000 A** and **300 million V**, lasting a fraction of a second — National Weather Service).
 - Moving belts, rollers, paper and film handling.
 
 ### Hazards
@@ -142,4 +142,4 @@ Net = √(0.20² + 0.20²) = **0.28 N**, pointing **right and down** (quadrant I
 Capacitors (storing charge on plates) were part of this topic in 2026 but **capacitance is excluded** (R3.d). If a test asks about it, answer from general knowledge but don't spend time.
 :::
 
-<div class="src">Sources: OpenStax <i>College Physics 2e</i> §18.1, §18.7–18.8 (conductors, applications: Van de Graaff, xerography, laser printers, ink jets, precipitators); NFPA 77 <i>Recommended Practice on Static Electricity</i> (grounding/bonding concepts); syllabus M2.</div>
+<div class="src">Sources: OpenStax <i>College Physics 2e</i> §18.1, §18.7–18.8; NWS "How Powerful Is Lightning?" (weather.gov/safety/lightning-power) (conductors, applications: Van de Graaff, xerography, laser printers, ink jets, precipitators); NFPA 77 <i>Recommended Practice on Static Electricity</i> (grounding/bonding concepts); syllabus M2.</div>

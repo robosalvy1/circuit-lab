@@ -745,7 +745,7 @@ def g_breadboard():
 
 PINOUTS = {  # pins 1..14 (TI SN74HC00/02/04/08/32/86 datasheets)
     "7400": ("Quad 2-in NAND  Y=(AB)′", ["1A", "1B", "1Y", "2A", "2B", "2Y", "GND", "3Y", "3A", "3B", "4Y", "4A", "4B", "VCC"]),
-    "7402": ("Quad 2-in NOR  Y=(A+B)′  ⚠ outputs first!", ["1Y", "1A", "1B", "2Y", "2A", "2B", "GND", "3A", "3B", "3Y", "4A", "4B", "4Y", "VCC"]),
+    "7402": ("Quad 2-in NOR  Y=(A+B)′  OUTPUTS FIRST!", ["1Y", "1A", "1B", "2Y", "2A", "2B", "GND", "3A", "3B", "3Y", "4A", "4B", "4Y", "VCC"]),
     "7404": ("Hex inverter  Y=A′", ["1A", "1Y", "2A", "2Y", "3A", "3Y", "GND", "4Y", "4A", "5Y", "5A", "6Y", "6A", "VCC"]),
     "7408": ("Quad 2-in AND  Y=AB", ["1A", "1B", "1Y", "2A", "2B", "2Y", "GND", "3Y", "3A", "3B", "4Y", "4A", "4B", "VCC"]),
     "7432": ("Quad 2-in OR  Y=A+B", ["1A", "1B", "1Y", "2A", "2B", "2Y", "GND", "3Y", "3A", "3B", "4Y", "4A", "4B", "VCC"]),

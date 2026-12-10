@@ -57,7 +57,7 @@ The build **fails** if:
   differs from the page count. That keeps every page number in the index correct.
 
 ### Verification (what was machine-checked)
-- **75 worked examples** (M0–M10, LAB): `tools/binder_checks.py` recomputes each one from its givens (with assertions
+- **81 worked examples** (M0–M10, LAB): `tools/binder_checks.py` recomputes each one from its givens (with assertions
   such as KVL/KCL and power balance) and requires the printed answer strings to be on the page.
 - **Every Boolean law, De Morgan rewrite and simplification** on the M8 pages is **parsed from its printed text** and
   checked over all input combinations. The same goes for the SOP/K-map example, the word problem, the 16-function lookup
@@ -66,7 +66,10 @@ The build **fails** if:
   (exact fractions), all truth tables (gates, 3-input, half/full adder with sum = A+B+C asserted, MUX, decoder), every
   NAND/NOR construction (truth-table proven), binary 0–255 table, powers of 2.
 - **Not machine-checkable:** facts (history, hazards, battery chemistry, wiring colours, pinouts). Each page cites its
-  sources in the footer. Anything uncertain is marked ⚠️.
+  sources in the footer. Only **3 ⚠️ remain**, each on purpose: the middle of the triboelectric series (M2: published
+  lists disagree, so use the test's own list), LED V_f (M7: measure your own LEDs, blanks provided), and your meter's
+  specs (M10: fill-in box). All other former ⚠️ items were confirmed against a source (NIOSH, OSHA, NEC, NWS, USB-IF,
+  Battery University, TI, Cree/Kingbright, OpenStax, US DOE) and cited, or reworded.
 
 ### Editing
 - A page starts with `<!-- page: Title | rule: R3.c.v | index: term; term; … -->`. **Every lookup term belongs in

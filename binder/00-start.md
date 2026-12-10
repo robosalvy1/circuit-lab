@@ -36,6 +36,7 @@
 <!-- page: Test-day strategy | rule: R2, R3.b, R4 | index: strategy, test-day; partner roles; time plan; answer checklist; units checklist; sig figs checklist; tiebreakers -->
 
 ## Before the clock starts
+- **HUSO 2027 Div B event list and schedule: not published as of 2026-12-10.** Before the day, look up Circuit Lab's **time block and room** on scilympiad.com/sciolyharvard, and write them here: ______________________
 - **Supplies:** 2 Class III calculators (R2.b) with fresh batteries · pencils + eraser · this binder · own basic multimeter (R2.e, ES decides) · watch.
 - Put the binder **open to INDEX** between you. Pull out the **FORM** sheets and lay them flat (R2.c allows removing pages).
 

@@ -33,6 +33,13 @@ If you can't measure V_x directly: **V_x = V_s − V_k** (KVL).
 ### Worked example {{check:LAB-1}}
 R_x = 1000 Ω × 4.90 V / 4.12 V = **1190 Ω = 1.19 kΩ** (likely a 1.2 kΩ E12 part, −0.9 %). KVL check: 4.12 + 4.90 = **9.02 V** = V_s ✔. With R_k ±5 %: R_x is between **1130 Ω and 1250 Ω**. Current: I = 4.12/1000 = **4.12 mA**.
 
+### Second example: only V_s and V_k can be measured {{check:LAB-1b}}
+R_k = 470 Ω, V_s = 5.00 V, V_k = 1.62 V → V_x = 5.00 − 1.62 = **3.38 V** → R_x = 470 × 3.38 / 1.62 = **981 Ω** (probably a 1.0 kΩ part).
+**Common mistake:** putting V_s in place of V_x: 470 × 5.00 / 1.62 = **1451 Ω** — wrong by about **48 %**.
+
+:::ruled Measured values / notes
+:::
+
 <!-- page: LAB 2 · Power supplied to a circuit | rule: R-II.c.ii | index: power supplied; measuring power; LAB 2; sense resistor; ammeter method; power check -->
 
 **Task:** find the power the source delivers to a circuit.
@@ -67,6 +74,13 @@ Circuit: battery → 220 Ω → 330 Ω → battery.
 I = 2.40 V / 220 Ω = **10.9 mA**. **P = 5.98 × 0.01091 = 65.2 mW**.
 Check: P₂₂₀ = 2.40²/220 = **26.2 mW**, P₃₃₀ = 3.58²/330 = **38.8 mW**, sum **65.0 mW** ✔ (within 0.3 %).
 
+### Second example: ammeter method {{check:LAB-2b}}
+Measured V_s = 8.74 V (label says 9 V) and I = 23.6 mA (meter in series): **P = 8.74 × 0.0236 = 0.206 W (206 mW)**.
+**Common mistake:** using the label voltage: 9 × 0.0236 = **212 mW** — about **3 %** too high.
+
+:::ruled Measured values / notes
+:::
+
 <!-- page: LAB 3 · Two LEDs equally bright | rule: R-II.c.iii | index: LEDs equally bright; equal brightness; LAB 3; LEDs in series; LED current sharing -->
 
 **Task:** with wires, batteries, resistors and 2 LEDs, make the LEDs **equally bright**.
@@ -88,13 +102,19 @@ Check: P₂₂₀ = 2.40²/220 = **26.2 mW**, P₃₃₀ = 3.58²/330 = **38.8 m
 
 ### Traps
 - Reversed LED (no light). No resistor → burnt LED.
-- Different colours: the same current gives **equal current**, but the eye sees green brighter than red ⚠️ — state "equal current = equal brightness for identical LEDs".
+- Different colours: the same current gives **equal current**, but the eye is most sensitive to green-yellow light (CIE photopic curve peaks at 555 nm), so green can *look* brighter at the same current — state "equal current = equal brightness for identical LEDs".
 :::
 
 ### Worked example {{check:LAB-3}}
 9.0 V battery, two red LEDs (V_f ≈ 2.0 V), resistors 220 Ω, 330 Ω, 470 Ω available.
 - Series: needed R = (9.0 − 4.0)/0.020 = **250 Ω** → 220 Ω gives **23 mA** (above 20 mA) → choose **330 Ω** → I = 5.0/330 = **15 mA** in both LEDs ✔ equal.
 - Separate branches with 330 Ω each: I = (9.0 − 2.0)/330 = **21 mA** each (also equal; uses more current: **42 mA** total).
+
+### Second example: different colours → separate resistors {{check:LAB-3b}}
+5.0 V supply, red (V_f 2.0 V) and green (V_f 3.2 V), 15 mA each: R_red = (5.0 − 2.0)/0.015 = **200 Ω**, R_green = (5.0 − 3.2)/0.015 = **120 Ω**. In series they would need 2.0 + 3.2 = **5.2 V** > 5.0 V — impossible, so use two branches.
+
+:::ruled Measured values / notes
+:::
 
 <!-- page: LAB 4 · USB charger label & charge time | rule: R-II.c.iv | index: USB charger; charger label; USB power delivery; USB-PD; USB output power levels; charge time; LAB 4; power bank; mAh vs Wh; 5V 2A; label symbols input output; charging efficiency -->
 
@@ -111,14 +131,14 @@ Check: P₂₂₀ = 2.40²/220 = **26.2 mW**, P₃₃₀ = 3.58²/330 = **38.8 m
 | "65W max" / "Total 65W" | maximum total output |
 | **⎓** = DC, **~** = AC; ⧈/□ in □ = double insulated; CE, UL, FCC marks | |
 
-**P = V × I** for each output line. USB standard levels: USB 2.0 5 V 0.5 A (2.5 W), USB 3.0 5 V 0.9 A (4.5 W), USB-C 5 V 3 A (15 W), USB-PD up to 20 V 5 A (100 W; 240 W with EPR) ⚠️.
+**P = V × I** for each output line. USB standard levels: USB 2.0 5 V 0.5 A (2.5 W), USB 3.0 5 V 0.9 A (4.5 W), USB-C 5 V 3 A (15 W), USB-PD up to 20 V 5 A = 100 W (SPR); PD 3.1 EPR adds 28/36/48 V → up to 240 W (48 V 5 A) (usb.org).
 
 ### Charge time
 1. Battery energy **Wh = V_nominal × Ah** (phone Li-ion ≈ 3.7–3.85 V; mAh ÷ 1000 = Ah).
-2. **t = Wh / (P_charger × efficiency)**. State your efficiency assumption (ideal = 100 %; typical 80–90 % ⚠️).
+2. **t = Wh / (P_charger × efficiency)**. Use the efficiency the task gives; if none, assume 100 % (ideal) and **write that assumption down**.
 3. Convert hours → minutes (× 60).
 - **Or** in charge units: t = Ah / A — only valid if the current is at the **battery's** voltage.
-- Real phones charge fast to ~80 %, then slow down (constant-current → constant-voltage) ⚠️ — the simple formula is a minimum.
+- Li-ion charges in a fast **constant-current** stage, then a slower **constant-voltage** stage near full (Battery University BU-409) — so the simple formula is a **minimum** time.
 
 ### Traps
 - **mAh at 3.7 V ≠ mAh at 5 V.** Convert through **Wh**.
@@ -132,6 +152,12 @@ Phone battery 4500 mAh, 3.85 V: E = 3.85 × 4.500 = **17.3 Wh**.
 - At 27 W, ideal: t = 17.3/27 = 0.642 h = **38.5 min**. At 85 % efficiency: 17.3/(27 × 0.85) = 0.755 h = **45 min**.
 - At 5 V 2 A (10 W), ideal: **1.73 h** (104 min).
 - Power bank "10 000 mAh" at 3.7 V = **37 Wh** → at 5 V it can give at most 37/5 = **7.4 Ah (7400 mAh)**.
+
+### Second example: laptop {{check:LAB-4b}}
+60 Wh laptop battery on the 65 W level: t = 60/65 = 0.923 h = **55 min** (ideal). At 20 V that power is 65/20 = **3.25 A** — matches the label line.
+
+:::ruled Measured values / notes
+:::
 
 <!-- page: LAB 5 · Logic circuit from a truth table | rule: R-II.c.v | index: logic circuit from truth table; building logic circuits; LAB 5; XOR from NAND wiring; 7400 wiring example; testing logic circuits -->
 
@@ -187,6 +213,7 @@ Floating inputs; chip backwards; 7402 pin order; forgetting chip power; LED back
 | 1 | 0 | | |
 | 1 | 1 | | |
 
+
 <!-- page: LAB 6 · Troubleshoot a faulty circuit | rule: R-II.c.vi | index: troubleshooting; faulty circuit; finding faults; LAB 6; open fault; short fault; node voltage tracing; half-splitting -->
 
 **Task:** find (and usually fix and explain) what's wrong with a circuit.
@@ -218,6 +245,12 @@ Floating inputs; chip backwards; 7402 pin order; forgetting chip power; LED back
 - **Measured** V1 = 0, V2 = 9.0 V, V3 = 0 → **R2 is open** (no current, all voltage across the gap).
 - **Measured** V1 = 2.25 V, V2 = 0, V3 = 6.75 V → **R2 is shorted** (I = 9.0/4000 = **2.25 mA**).
 
+### Second example: parallel branches {{check:LAB-6b}}
+9.0 V across two 1.0 kΩ resistors in parallel. Expected total current = 9.0/500 = **18 mA**; measured **9.0 mA** → only one branch conducts → the other branch is **open** (check its jumpers/legs).
+
+:::ruled Measured values / notes
+:::
+
 <!-- page: LAB 7 · 3-way switch with SPDT switches | rule: R-II.c.vii | index: 3-way switch, building; wiring SPDT switches; LAB 7; identify SPDT common pin; travelers, wiring -->
 
 **Task:** wire a lamp/LED so **either of two SPDT switches** turns it on or off. (Diagram: M6 "3-way & 4-way" page.)
@@ -245,6 +278,12 @@ Floating inputs; chip backwards; 7402 pin order; forgetting chip power; LED back
 | down | down | ON | |
 Flip **either** switch from any state → LED changes. (If your "ON" rows are the other two, it's the same circuit with one switch mounted the other way — still correct.) Explain: lamp = S1 **XNOR** S2.
 
+### Common mistake
+Wiring the battery to an **outer** pin of SW1: the lamp then works only with SW1 in one position. Fix: re-check COM with continuity (step 1).
+
+:::ruled Measured values / notes
+:::
+
 <!-- page: LAB 8 · Build a specified equivalent resistance | rule: R-II.c.viii | index: build an equivalent resistance; specified resistance; LAB 8; resistor network design; using all resistors; target resistance; R_eq search -->
 
 **Task:** connect given resistors so the network between two terminals equals a target R.
@@ -269,3 +308,10 @@ Given 100 Ω, 200 Ω, 50 Ω, 50 Ω; target **100 Ω**, use all four, at least on
 - 100 + 50 + 50 = **200 Ω** (series) → in **parallel with 200 Ω**: 200 ‖ 200 = **100 Ω** ✔.
 - Other targets from the same set: 50 ‖ 50 = **25 Ω**; 100 ‖ 200 = **66.7 Ω**; 100 + 50 ‖ 50 = **125 Ω**; all in series = **400 Ω**; all in parallel = **18.2 Ω**.
 - From identical 100 Ω parts: **150 Ω** = 100 + (100 ‖ 100); **75 Ω** = 100 ‖ (100 + 100 + 100); **66.7 Ω** = 100 ‖ 200 (2 in series).
+
+### Second example {{check:LAB-8b}}
+Target **150 Ω** from 100, 220, 330, 470 Ω (any number): **220 ‖ 470 = 150 Ω** (149.9). Or 100 + (100 ‖ 100) if two 100 Ω parts are given.
+
+:::ruled Measured values / notes
+:::
+

@@ -27,7 +27,7 @@
 | **Silver** (best conductor) | 1.59×10⁻⁸ | | Iron | 9.71×10⁻⁸ |
 | **Copper** (wiring) | 1.72×10⁻⁸ | | **Nichrome** (heater wire) | 1.00×10⁻⁶ |
 | Gold (won't corrode) | 2.44×10⁻⁸ | | Carbon (graphite) | 3.5×10⁻⁵ |
-| **Aluminum** (power lines) | 2.65×10⁻⁸ | | Silicon (pure) | ~2300 ⚠️ |
+| **Aluminum** (power lines) | 2.65×10⁻⁸ | | Silicon (pure) | 2.3×10³ |
 | Tungsten (bulb filament) | 5.6×10⁻⁸ | | Glass / rubber | 10⁹–10¹⁵ (insulators) |
 
 | Wire change | Effect on R | Why |
@@ -88,12 +88,11 @@ Length ×3, area ×½ → R × 3 ÷ ½ = **6R** (BullSO 2026 Q9). Same wire, dia
 ### Ex M4-8 · Efficiency {{check:M4-8}}
 A charger draws 12 W from the wall and delivers 10 W to the phone: η = 10/12 = **83 %**; **2 W** is lost as heat.
 
-| Typical power ratings (⚠️ approximate) | | | |
+| Typical power (US DOE list — the nameplate or the question's value always wins) | | | |
 |---|---|---|---|
-| LED bulb 9–10 W (≈ 60 W incandescent) | Phone charger 5–20 W | Laptop 45–100 W | Microwave ~1000 W |
-| Hair dryer / space heater ~1500 W | Toaster ~900 W | TV ~100 W | Fridge ~150 W running |
+| Clock radio ~10 W | Clothes washer 350–500 W | Coffee maker 900–1200 W | 40-gal water heater 4500–5500 W |
 
-<div class="src">Sources: OpenStax <i>College Physics 2e</i> §20.4 "Electric Power and Energy" (P = IV = I²R = V²/R; kWh cost examples); Battery University BU-402 (capacity, Wh). Appliance powers ⚠️ typical only — use values given in the question.</div>
+<div class="src">Sources: OpenStax <i>College Physics 2e</i> §20.4 "Electric Power and Energy" (P = IV = I²R = V²/R; kWh cost examples); Battery University BU-402 (capacity, Wh). Typical wattages: US DOE Energy Saver, "Estimating Appliance and Home Electronic Energy Use" (energy.gov) and Virginia Tech Extension BSE-301.</div>
 
 <!-- page: Ratio questions & ranking power | rule: R3.c.iv | index: ratio questions, power; doubling voltage; halving resistance; bulb brightness ranking; ranking power; which formula to use; proportional reasoning, circuits; I–V graph, reading slope -->
 
@@ -137,4 +136,4 @@ A straight-line I–V graph passes through (0 V, 0 A) and (2.0 V, 10 mA). R = V/
 ### Ex M4-11 · Two bulbs in series {{check:M4-11}}
 A 100 W/120 V bulb (R = 144 Ω) and a 40 W/120 V bulb (R = 360 Ω) in series on 120 V: I = 120/504 = **0.238 A**. P₁₀₀ = I²(144) = **8.2 W**, P₄₀ = I²(360) = **20 W** → the "40 W" bulb is brighter.
 
-<div class="src">Sources: OpenStax <i>College Physics 2e</i> §20.4, §21.1 (series bulbs); PHI 2026 Q32 (ratio). Bulb resistances assume constant R (real filaments change with temperature ⚠️).</div>
+<div class="src">Sources: OpenStax <i>College Physics 2e</i> §20.4, §21.1 (series bulbs); PHI 2026 Q32 (ratio). Bulb resistances assume R stays constant; a real filament's R rises a lot as it heats (non-ohmic, see p. "Charge, current…").</div>

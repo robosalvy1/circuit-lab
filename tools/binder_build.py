@@ -168,6 +168,11 @@ def md_to_html(text):
             else:
                 name, _, title = rest.partition(" ")
                 out.append(f'\x01<div class="{name}">' + (f'<div class="bt">{inline(title)}</div>' if title else ""))
+                if name == "ruled":
+                    out[-1] += ('<svg class="rlines" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="rl" width="10" '
+                                'height="29" patternUnits="userSpaceOnUse"><line x1="0" y1="28.5" x2="10" y2="28.5" '
+                                'stroke="#777" stroke-width="1"/></pattern></defs>'
+                                '<rect width="100%" height="100%" fill="url(#rl)"/></svg>')
             i += 1
             continue
         if s.startswith("<") and not s.startswith(("<sub", "<b>", "<strong", "<em", "<span")):
@@ -403,6 +408,12 @@ pre { font-family: "Liberation Mono", "Courier New", monospace; font-size: 8.5pt
 .bt { font-weight:700; text-transform: uppercase; font-size: 8.5pt; letter-spacing:.04em; }
 .chk { font-size: 7pt; border:1px solid #000; padding:0 3px; white-space:nowrap; }
 .unv { font-weight:700; }
+.ruled { border:1.5px solid #000; padding:2px 6px; margin:5px 0; min-height:0.9in; flex: 1 1 auto;
+  position: relative; overflow: hidden; }
+.rlines { position:absolute; left:6px; top:0.05in; width:calc(100% - 12px); height:calc(100% - 0.1in); } .rl { height:0.3in; border-bottom:1px solid #777; }
+.ruled .bt { position:relative; z-index:1; background:#fff; display:inline-block; padding-right:4px; }
+.page:has(.ruled) { display:flex; flex-direction:column; min-height:10.05in; } .page:has(.ruled) > * { flex: none; }
+.page:has(.ruled) > .ruled { flex: 1 1 auto; }
 .small { font-size: 8.5pt; } .tiny { font-size: 7.5pt; } .big { font-size: 12pt; }
 .src { font-size: 7.5pt; color:#222; border-top:1px solid #999; margin-top:4px; padding-top:1px; }
 svg { max-width: 100%; } svg text { font-family: "Liberation Sans", Arial, sans-serif; }

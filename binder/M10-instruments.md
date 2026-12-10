@@ -5,7 +5,7 @@
 | **DC voltage** | **V⎓** (V with straight line) | **VΩ** | **across** the part (parallel) | **ON** | black on the lower-voltage side; "−" sign = leads reversed (still correct size) |
 | **DC current** | **A⎓ / mA / µA** | **mA** (≤ 200–400 mA, fused) or **10 A / 20 A** | **in series** — break the circuit, meter fills the gap | **ON** | **never across a source** (short → blows fuse). Start on the 10 A jack if current unknown |
 | **Resistance** | **Ω** | VΩ | across the part | **OFF**, part **removed / one leg lifted** | parallel paths & your fingers change the reading |
-| **Continuity** | **)))** / buzzer | VΩ | across wire/switch | **OFF** | **beep** = connected (< ~30–50 Ω ⚠️); silent = open |
+| **Continuity** | **)))** / buzzer | VΩ | across wire/switch | **OFF** | **beep** = connected (below the meter's threshold — test yours, box below); silent = open |
 | **Diode test** | **→⊢** | VΩ | red on **anode** | **OFF** | shows forward drop: Si **≈ 0.5–0.7 V**, LED 1.6–3 V (may glow); reversed → **OL** |
 | AC voltage | V~ | VΩ | across | ON | not used in competition (no AC, R-II.d) |
 
@@ -14,7 +14,7 @@
 - **OL / "1."** = **over limit**: value bigger than the range (or open circuit on Ω). → switch to a **higher range**. On Ω with nothing connected, OL is normal.
 - **Ranges (manual meter):** choose the **smallest range larger than the expected value** — most digits. 9 V battery → **20 V** range, not 200 V.
 - **Resolution** = the last digit's place value (20 V range → 0.01 V). Record **all** digits + unit + range.
-- **Accuracy** spec e.g. ±(0.5 % + 2 digits) ⚠️ meter-specific; good enough to see ±5 % resistor tolerance.
+- **Accuracy** is printed in the manual as ±(x % + n digits) — fill in yours below.
 - **Battery icon** on display = meter battery low → readings wrong.
 - Leads: **black always in COM**. After measuring current, **move red back to VΩ** (else the next voltage measurement shorts the circuit through the meter).
 
@@ -22,6 +22,15 @@
 - DMM voltmeter ≈ **10 MΩ** → loads high-value circuits (M5 loading example).
 - Ammeter adds a small **burden voltage** (shunt resistance) → current slightly lower.
 - A **blown mA fuse** → current always reads 0 (but voltage still works). Check before the event!
+:::
+
+:::box ⚠️ Your meter — measure with your kit and fill in (specs differ by model)
+| Item | How to find it | Your meter |
+|---|---|---|
+| Continuity beep threshold | put 10, 22, 47, 100 Ω resistors across the probes; largest that beeps | |
+| DC-V accuracy | manual: ±(x % + n digits) | |
+| mA-jack fuse rating, fuse OK? | manual; measure a known current | |
+| Diode-test voltage — lights a blue LED? | manual; try one | |
 :::
 
 ### Ex M10-1 · Range & sig figs {{check:M10-1}}

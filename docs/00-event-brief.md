@@ -84,9 +84,13 @@ Treat KVL/KCL questions as likely but lower-weighted at HUSO.
 
 ## Open questions (resolve as soon as possible)
 
-- ⚠️ **HUSO's Division B event list isn't published yet.** Invitationals sometimes drop or swap events. Watch the
-  [HUSO Div B page](https://harvardundergraduatescienceolympiad.org/divb) and
-  [HUSO Scilympiad](https://scilympiad.com/sciolyharvard), or email sciolyharvard@gmail.com.
+- ⚠️ **HUSO's Division B event list and schedule: not published as of 2026-12-10.** Checked
+  [HUSO Div B page](https://harvardundergraduatescienceolympiad.org/divb), the
+  [HUSO home page](https://harvardundergraduatescienceolympiad.org/) and
+  [HUSO Scilympiad](https://scilympiad.com/sciolyharvard). Published so far: the date ("The 2027 Div B HUSO Invitational
+  tournament will be held on Sunday, February 7th, 2027"), and registration, which opened Tue Nov 10 at noon EST and
+  closed **Nov 27, 2026** ($150 per team). **Action: confirm our team is registered** (the deadline has passed). Then
+  re-check for the event list and Circuit Lab's time block weekly, or email sciolyharvard@gmail.com.
 - ⚠️ **HUSO hands-on format** (stations vs. one bench, time split) is unknown until event day. Practice both.
 - ⚠️ **Team roster and experience:** who the 2 participants are, and their background in math and physics.
 - ⚠️ **Equipment owned:** does the team have a multimeter, breadboard, and parts? See the kit list in

@@ -99,8 +99,10 @@ WS-9 monitoring (weekly, independent)
 - **Done when:** a human can find any listed fact in under 10 seconds (tested and logged), and v1 is printed by
   2027-01-20.
 - **Status (2026-12-10):** v1 = 58 pages in `binder/build/binder.pdf`, built by `tools/binder_build.py` from
-  `binder/*.md`. 75 worked examples and every Boolean law are machine-checked (`tools/binder_checks.py`), and all tables
+  `binder/*.md`. 81 worked examples and every Boolean law are machine-checked (`tools/binder_checks.py`), and all tables
   are generated. Built directly from the syllabus because WS-2/WS-3 didn't exist yet: fold their best material in later.
+  **v1.1 (2026-12-10):** resolved all but 3 justified ⚠️ with cited sources; added a second example or common mistake
+  plus a ruled notes box to the LAB cards; HUSO event list not yet published (see the brief). Still 58 pages.
   **Remaining (human):** print, tab and assemble per `binder/README.md`, run the 40-item lookup test, and log it in
   `practice-log/`.
 

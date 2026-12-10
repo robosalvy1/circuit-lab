@@ -225,7 +225,7 @@ Galvanometer G reads **0** when **R1/R2 = R3/Rx** → **Rx = R2·R3/R1**. Balanc
 | **Varistor (MOV)** | R drops at high V | surge protectors |
 | Fusible resistor | opens on overload | protection |
 
-**Passive** parts (resistor, capacitor, inductor) can't amplify; **active** parts (transistor, op-amp, ICs) need power to control/amplify. ⚠️ Diodes are listed either way by different sources.
+**Passive** parts (resistor, capacitor, inductor) can't amplify; **active** parts (transistor, op-amp, ICs) need power to control/amplify. **Diodes:** textbooks disagree, but SO tests treat them as **not passive** (semiconductor) — BullSO 2026 Q7 key: transistor **and** diode are the non-passive parts.
 :::
 
 <div class="src">Sources: OpenStax <i>College Physics 2e</i> §21.2 (EMF, internal resistance), §21.4 (voltmeters, ammeters), §21.5 (null measurements, Wheatstone bridge); <i>Lessons in Electric Circuits</i> Vol. I ch. 8.</div>
