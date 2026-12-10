@@ -76,7 +76,7 @@ Pure (intrinsic) Si is a poor conductor; doping adds free carriers → conducts 
 
 <div class="src">Sources: <i>Lessons in Electric Circuits</i> Vol. III ch. 3 (rectifiers, Zener, Schottky, photodiodes, LEDs, diode meter check); onsemi 1N4001–1N4007 and 1N4148 datasheets (ratings); syllabus M7.</div>
 
-<!-- page: LEDs: polarity, forward voltage, resistor calculation | rule: R3.c.vii, R-II.c.iii | index: LED; light-emitting diode; LED polarity; LED long leg; LED flat edge; LED forward voltage; LED forward voltage by colour; LED current; LED resistor; current-limiting resistor; LED resistor table; LEDs in series; LEDs in parallel; equal brightness LEDs; LED colour and wavelength; LED colour and energy; blue LED; white LED -->
+<!-- page: LEDs: polarity, V_f, resistor | rule: R3.c.vii, R-II.c.iii | index: LED; light-emitting diode; LED polarity; LED long leg; LED flat edge; LED forward voltage; LED forward voltage by colour; LED current; LED resistor; current-limiting resistor; LED resistor table; LEDs in series; LEDs in parallel; equal brightness LEDs; LED colour and wavelength; LED colour and energy; blue LED; white LED -->
 
 :::grid2
 {{gen:svg_led}}
@@ -98,8 +98,7 @@ Pure (intrinsic) Si is a poor conductor; doping adds free carriers → conducts 
 ### Formula
 **R = (V_s − V_f) / I_f**  (n LEDs in series: V_s − n·V_f)
 - Round **up** to a standard value → current slightly less than target (safe).
-- Resistor power **P = I²R**; 1/4 W is fine for one LED.
-- Actual current with the chosen R: **I = (V_s − V_f)/R**.
+- Resistor power **P = I²R** (1/4 W fine for one LED). Actual I = (V_s − V_f)/R_chosen.
 
 ### Two LEDs equally bright (LAB 3)
 - **Best:** put them **in series** → same current → equal brightness (identical LEDs). Needs V_s > 2V_f + resistor drop.

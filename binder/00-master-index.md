@@ -447,7 +447,7 @@
 <div class="ie">LEDs equally bright <span class="it">LAB</span> <span class="ip"><b>53</b></span></div>
 <div class="ie">LEDs in parallel <span class="it">M7</span> <span class="ip"><b>37</b></span></div>
 <div class="ie">LEDs in series <span class="it">M7/LAB</span> <span class="ip"><b>37</b>, <b>53</b></span></div>
-<div class="ie">LEDs: polarity, forward voltage, resistor calculation <span class="it">M7</span> <span class="ip"><b>37</b></span></div>
+<div class="ie">LEDs: polarity, V<sub>f</sub>, resistor <span class="it">M7</span> <span class="ip"><b>37</b></span></div>
 <div class="ie">let-go current <span class="it">M3</span> <span class="ip"><b>21</b></span></div>
 <div class="ie">light-emitting diode <span class="it">M7</span> <span class="ip"><b>37</b></span></div>
 <div class="ie">lightning <span class="it">M2</span> <span class="ip"><b>18</b></span></div>

@@ -214,7 +214,7 @@ def t_constructions():
 
 def t_led():
     supplies = [3.0, 4.5, 5.0, 6.0, 9.0, 12.0]
-    head = ["LED colour", "V<sub>f</sub> (typ.)"] + [f"{v:g} V" for v in supplies]
+    head = ["LED colour", "V<sub>f</sub> (typ.)"] + [f"R (Ω) at V<sub>s</sub> = {v:g} V" for v in supplies]
     rows = []
     for name, vf in LEDS:
         r = [f"<b>{name}</b>", f"{vf:.1f} V"]
@@ -223,7 +223,7 @@ def t_led():
                 r.append("—")
             else:
                 exact = (vs - vf) / 0.020
-                r.append(f"{eng(exact, 'Ω', 3)} → <b>{eng(e12_at_or_above(exact), 'Ω', 2)}</b>")
+                r.append(f"{eng(exact, '', 3).strip()} → <b>{eng(e12_at_or_above(exact), '', 2).strip()}</b>")
         rows.append(r)
     return _table(head, rows, "gen full small")
 
@@ -696,7 +696,7 @@ def g_led():
     s += T(65, -2, "LED", 10, bold=True)
     s += P("M180,60 h70", w=1.6) + P("M200,52 h30 v16 h-30 Z", "#fff") + P("M200,52 h-0", w=1) + P("M220,52 v16", w=5)
     s += T(215, 90, "diode: BAND = cathode", 9, bold=True)
-    return svg(300, 170, s, 1.0)
+    return svg(300, 170, s, 0.8)
 
 
 # ---------------------------------------------------------------------------- breadboard + ICs

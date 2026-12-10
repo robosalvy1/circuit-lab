@@ -183,7 +183,7 @@
   {
    "pno": 37,
    "tab": "M7",
-   "title": "LEDs: polarity, forward voltage, resistor calculation"
+   "title": "LEDs: polarity, V_f, resistor"
   },
   {
    "pno": 38,
