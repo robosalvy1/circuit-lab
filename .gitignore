@@ -1,0 +1,22 @@
+# Official slide decks over GitHub's 50 MB limit — re-download with scripts/fetch-large-resources.sh
+resources/official/training-slides/01-introduction-terms-ohms-law.ppt
+resources/official/training-slides/02-static-electricity-conductors-measurements.ppt
+*.part
+
+# Secrets never belong in this repo
+.env
+.env.*
+*.pem
+*.key
+
+# Personal Claude Code overrides
+.claude/settings.local.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+__pycache__/
+*.pyc
+~$*

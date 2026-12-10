@@ -1,0 +1,462 @@
+                         CircuitLab
+                     ScienceOlympiad@Berkeley2026
+                              February28,2026
+                                 Writtenby:
+                          AidanShiu(aidanshiu@berkeley.edu)
+                              Solution
+        February28,2026                                                                                          Solution
+        1 MultipleChoice[55points]
+                MultipleChoice: Foreachofthequestions,selectthebestresponsefromthechoicesgiven.
+         1. [1 point] Which   scientist is  credited  with  the    6. [1 point] Who formulated the law that states the
+            development of alternating current (AC) power            currentthroughaconductorisdirectlyproportionalto
+            generationandtransmission?                               thevoltageacrossit(V=IR)?
+                 A. André-MarieAmpère                                      A. GustavKirchhoff
+                 B. MichaelFaraday                                         B. AlessandroVolta
+                 C. GeorgOhm                                               C. GeorgSimonOhm
+                                                                           D. HeinrichLenz
+                 D. NikolaTesla
+                                                                   7. [1 point] A negative charge is placed at the origin.
+         2. [1 point] Which scientist is credited with inventing a   What is the direction of its electric field lines in the
+            cagethatblocksElectromagneticradiation?                  secondquadrant?
+                 A. André-MarieAmpère                                      A. left and up
+                 B. MichaelFaraday                                         B. left and down
+                 C. GeorgOhm                                               C. rightandup
+                                                                           D. rightanddown
+                 D. NikolaTesla
+                                                                   8. [1 point] A positive charge is placed on the +x axis,
+         3. [1 point] When you rub yarn and plastic, electrons       next to the negative charge. What direction does the
+            transfer from the yarn to the plastic. What is the sign  positive chargemove?
+            of the charge of the yarn and plastic respectively?            A. left
+                 A. positive, zero                                         B. right
+                 B. positive,negative                                      C. up
+                 C. negative,zero                                          D. down
+                 D. negative,positive                              9. [1 point] In a step-up transformer, the secondary coil
+                                                                     has:
+         4. [2 points] Whatisthenameoftheeffectinquestion3?                A. Fewerturnsandhighervoltage
+                 A. Photoelectriceffect                                    B. Moreturnsandhighervoltage
+                 B. Piezoelectriceffect                                    C. The same number of turns and the same
+                                                                              voltage
+                 C. Triboelectriceffect                                    D. Moreturnsandlowervoltage
+                 D. Thermoelectriceffect
+                                                                  10. [2points] Antransformerhas200turnsontheprimary
+         5. [1 point] To the nearest order of magnitude, what is     coil and 800 on the secondary coil. The primary is
+            thevalueoftheelementarychargeinCoulombs?                 connectedtoa120Vsourceanddrawsacurrentof2A.
+                                                                     Whatarethevoltageandcurrentinthesecondarycoil?
+                 A. 10−17                                                  A. 120V,8A
+                 B. 10−19                                                  B. 480V,8A
+                 C. 10−21                                                  C. 480V,0.50A
+                 D. 10−23                                                  D. 30V,0.50A
+        Circuit Lab                                        Page1of15                    ScienceOlympiad@Berkeley2026
+        February28,2026                                                                                            Solution
+        11. [1point] What is the name of a resistor that changes   16. [1point] Why is a Van de Graff generator not
+            resistanceduetochangesintemperature?                       dangerous?
+                  A. Varistor                                               A. Ithasalowcurrent
+                  B. Photoresistor                                          B. It has a low voltage
+                  C. Rheostat                                               C. It is grounded, so excess charge flows safely
+                 D. Thermistor                                                 intotheEarth.
+                                                                            D. Theelectric field is confined inside the metal
+        12. [1point] Which of the following correctly gives                    dome.
+            standard AC frequency and voltage in the United 17. [1point] Kirchhoff’s Node Law is fundamentally a
+            States?                                                    statementof:
+                  A. 50Hz,100V                                              A. Conservationofmass
+                  B. 50Hz,120V                                              B. Conservationofenergy
+                  C. 60Hz,100V                                              C. Conservationofmomentum
+                 D. 60Hz,120V                                               D. Conservationofcharge
+        13. [1point] Which of the following is a true difference   18. [1point] Kirchhoff’s Voltage Law is fundamentally a
+            betweenfusesandcircuitbreakers?                            statementof:
+                  A. A fuse responds faster to overcurrent than a           A. Conservationofmass
+                     circuit breaker in all cases.                          B. Conservationofenergy
+                  B. Circuit breakers protect against voltage               C. Conservationofmomentum
+                     surges, while fuses protect against current
+                     surges.                                                D. Conservationofcharge
+                 C. Afusemustbereplacedafteritblows,while 19. [1point] Anodehas2wiresgoingin,onewith4Amps
+                     acircuitbreakercanbereset.                        of current. The node also has 1 node going out, with 7
+                 D. Circuit breakers operate by melting a wire,        Ampsofcurrent. Whatisthecurrentintheotherwire
+                     whereasfusesuseamechanicalswitch.                 goingin?
+                                                                            A. 3
+        14. [2points] A solid conducting sphere carries a net               B. 4
+            positive charge. What is the electric field inside the
+            conductoratelectrostaticequilibrium?                            C. 7
+                  A. Maximumatthecenter                                     D. 11
+                  B. Decreases linearly from the surface to the    20. [1point] A wire carries a current of 30 mA. How much
+                     center                                            chargepassesthroughthewirein2minutes?
+                 C. Zeroeverywhereinside                                    A. 0.06C
+                 D. Nonzerobutconstant                                      B. 0.36C
+                                                                            C. 3.6C
+        15. [1point] Why is AC generally considered more                    D. 36C
+            dangerous than the same RMS voltage of DC for
+            electrocution?                                         21. [2points] An AC signal has a frequency of 20 Hz. How
+                  A. ACcausesgreaterheating                            longdoes10cyclestake?
+                  B. ACcan“letgo”moreeasily                                 A. 0.05s
+                  C. DCdoesnotpassthroughskinresistance                     B. 0.50s
+                 D. The frequency is particularly effective at              C. 2.0s
+                     causingventricularfibrillation                         D. 200s
+        Circuit Lab                                         Page2of15                     ScienceOlympiad@Berkeley2026
+        February28,2026                                                                                               Solution
+        22. [1point] A 60 W lightbulb operates at a voltage of 120   27. [2points] Youaregivenresistorsof1,2,3,4,5Ω. Ifyou
+            V. Whatistheresistanceofthelightbulb?                        are required to make a circuit using 3 of the resistors,
+                  A. 120Ω                                                whatistheminimumequivalentresistance?
+                  B. 180Ω                                                     A. 0.33Ω
+                  C. 240Ω                                                     B. 0.55Ω
+                  D. 720Ω                                                     C. 0.83Ω
+                                                                              D. 1.00Ω
+        23. [1point] InU.S.householdwiring,thehotwirecanbe
+            identified by whichcolor?                                28. [2points] You are given capacitors of 1, 2, 3, 4, and
+                                                                         5 F. If you are required to use exactly three capacitors,
+                  A. Gray                                                whatisthemaximumequivalentcapacitancethatcan
+                  B. Green                                               beobtained?
+                  C. Black                                                    A. 2F
+                  D. Blue                                                     B. 5F
+                                                                              C. 9F
+        24. [1point] A device has a switch that switches off a red            D. 12F
+            LEDandturns on a green LED when pushed. Which
+            typeofswitchisusedinthissystem?                          29. [2points] Youaregivencapacitorsof1,2,3,4,5F. You
+                  A. SinglePoleSingleThrow                               wanttomakeacircuitof7.75Faradsusing4capacitors.
+                  B. SinglePoleDoubleThrow                               Whatconfigurationaretheresistorsin?
+                  C. DoublePoleSingleThrow                                    A. 4inSeries
+                  D. DoublePoleDoubleThrow                                    B. 2inseries,2inparallel
+                                                                              C. 1inseries,3inparallel
+        25. [2points] Inahallway,flippingeitherSPDTswitchcan                  D. 4inparallel
+            turn the light on. Which of the following best explains
+            this observation?                                        30. [1point] Which direction of magnetic field through a
+                  A. Each switch independently completes the             current loop is generated by a loop oriented in the xy
+                     circuit to the light.                               plane with current flowing counterclockwise around
+                                                                         the z axis?
+                  B. The light is on only when both switches
+                     connecttothesametravelerwire.                            A. +y
+                  C. The switches are wired in parallel so either             B. −y
+                     onecansupplypower.                                       C. +z
+                  D. One switch controls the voltage while the                D. −z
+                     othercontrolsthecurrent.
+                                                                     31. [1point] In the previous question, if the current is
+        26. [1point] Which color of LED typically has the lowest         doubled, what happens to the magnitude of the
+            voltagedrop?                                                 magneticfieldthroughtheloop?
+                  A. Red                                                      A. 1
+                                                                                  2
+                  B. Yellow                                                   B. 1
+                  C. Green                                                    C. 2
+                  D. Blue                                                     D. 4
+        Circuit Lab                                           Page3of15                     ScienceOlympiad@Berkeley2026
+        February28,2026                                                                                          Solution
+        32. [1point] What happens to the magnetic field through   37. [2points] During the charging of an RC circuit, which
+            asolenoidwhenyouincreasetheradiusofthecoilsby            quantitystartsatamaximumanddecaystozero?
+            afactorof2?                                                    A. Chargeovercapacitor
+                 A. 1/2                                                    B. Currentthroughcapacitor
+                 B. 1                                                      C. Voltageovercapacitor
+                 C. 2                                                      D. Resistanceovercapacitor
+                 D. 4
+                                                                  38. [1point] ThemagneticfieldlinesoftheEarthgofrom
+        33. [2points] A wire loop is pushed into the open end of     (edit: not specified if it was inside or outside of earth,
+            a long solenoid carrying a constant current. As the      bothanswerswereaccepted)
+            loop enters the solenoid, which of the following best          A. Geographicnorthtogeographicsouth
+            describestheforceontheloop?
+                 A. The loop is pulled into the solenoid because           B. Magneticnorthtomagneticsouth
+                    themagneticfieldinsideisstronger                       C. Geographicsouthtogeographicnorth
+                 B. Theloopexperiencesaforcethatopposesits                 D. Magneticsouthtomagneticnorth
+                    motionandresistsenteringthesolenoid           39. [1point] An LED releases which of the following
+                 C. Theloopisunaffectedbecausethesolenoid’s          particles as light
+                    currentisconstant                                      A. Electrons
+                 D. The loop is pulled in and then pushed out              B. Polarons
+                    repeatedly
+                                                                           C. Positrons
+        34. [1point] Anelectricandmagneticfieldarebothinthe                D. Photons
+            +xdirection, and an electron starts on the origin, what
+            mostaccuratelydescribeshowittravelswhenreleased 40. [2points] Rank the following LEDs from the smallest
+            fromrest?                                                tothelargestbandgap: Red,blue,infrared
+                 A. Line                                                   A. Red,Infrared,Blue
+                 B. Circle                                                 B. Infrared,Red,Blue
+                 C. Parabola                                               C. Blue,Red,Infrared
+                 D. Helix                                                  D. Blue,Infrared,Red
+        35. [2points] Anelectricisstillinthe+xdirection,andthe    41. [1point] Whichofthefollowingstatementsaboutwhy
+            magnetic field is now in the -y direction. An electron   ACandDCpowerareusedisNOTtrue?
+            starts on the origin again, what most accurately
+            describeshowittravelswhenreleasedfromrest?                     A. ACpowerisstandardinourelectricalgrid
+                 A. Line                                                   B. AC power is easier to produce than DC with
+                 B. Circle                                                    generators
+                 C. Parabola                                               C. DC is easier to step up and down with a
+                                                                              transformer
+                 D. Helix                                                  D. DC power is more compatible for household
+        36. [2points] Timing mechanisms can be done with RC                   electronics
+            circuits.  If you have a circuit with resistance R
+            and capacitance C, which of the following chances 42. [1point] Whichchangewouldincreasethestrengthof
+            increasestimeresponsethemost?                            anelectromagnet?
+                 A. DoublingR                                              A. Increasingthenumberofturnsinthecoil
+                 B. DoublingC,halvingR                                     B. Decreasingthecurrentthroughthecoil
+                 C. HalvingbothRandC                                       C. Removingtheironcorefromthecoil
+                 D. DoublingbothRandC                                      D. Replacingtheironcorewithplastic
+        Circuit Lab                                        Page4of15                    ScienceOlympiad@Berkeley2026
+    February28,2026                                   Solution
+    2 DCCircuitAnalysis[33points]
+     1. Thecircuitbelowshowsa5Vbatteryinserieswith25Ωresistors(R1andR2).
+      (a) [1 point] On the provided diagram on your answer sheet, clearly draw the direction of conventional current
+        flowineachofthecircuit
+         Solution: Shouldbeclockwisearoundtheloop
+      (b) [2points] CalculatethecurrentsthroughbothR1andR2.
+         Solution: Req=5+5I=V/R=5/10=0.5A
+      (c) [2 points] Whatisthepowerdissipatedbythiscircuit?
+         Solution: P=VI=(5V)(0.5A)=2.5W
+      (d) [2points] Two 6 Ω resistors (R3 and R4) are added to the initial circuit. Calculate the equivalent resistance of
+        this configuration.
+    Circuit Lab             Page5of15     ScienceOlympiad@Berkeley2026
+         February28,2026                                                                                                          Solution
+                     Solution:
+                     First combineR3 andR4 inseries:
+                                                                     R34=6+6=12Ω
+                     NowcombineR2=5ΩinparallelwithR34:
+                                                                    Rparallel =µ1 + 1 ¶−1
+                                                                                5   12
+                                                                   µ      ¶
+                                                                = 12+5 −1=60=3.53Ω
+                                                                      60         17
+                     NowaddR1=5Ωinseries:
+                                                                        Req=5+3.53
+                                                                        Req=8.53Ω
+               (e) [2 points] Calculate the current throughresistorR1.
+                     Solution:
+                     UsingOhm’sLaw:
+                                                                           I = V
+                                                                               Req
+                                                                          I =   5
+                                                                               8.53
+                                                                    I =0.586A=586mA
+                     SinceR1 isinseries,itcarriesthetotalcurrent.
+               (f) [2 points] Calculate the current through resistor R3.
+                     Solution:
+                     Usecurrentdivision:
+                                                                    IR3 =Itotalµ   R2    ¶
+                                                                                R2+R34
+                                                                      IR3 =0.586µ 5 ¶
+                                                                                    17
+                                                                   IR3 =0.172A=172mA
+               (g) [2 points] Calculate the powerdissipatedbyresistorR3.
+         Circuit Lab                                                Page6of15                        ScienceOlympiad@Berkeley2026
+        February28,2026                                                                                           Solution
+                   Solution:
+                                                                  P=I2R
+                                                                         2
+                                                              P=(0.172) (6)
+                                                           P=0.178W=178mW
+             (h) [1 point] CalculatethepowerdissipatedbyresistorR4.
+                   Solution:
+                   SinceR3 andR4 areinseries,theycarrythesamecurrent.
+                                                             PR =(0.172)2(6)
+                                                                4
+                                                               PR4 =178mW
+             (i) [2 points] Whatisthepotentialmeasuredatpoint1?
+                   Solution:
+                   VoltagedropacrossR1:
+                                                                 ∆V =IR
+                                                              ∆V =(0.586)(5)
+                                                                ∆V =2.93V
+                                                               V1=5−2.93
+                                                                V1=2.07V
+             (j) [2 points] Whatisthepotentialmeasuredatpoint2?
+                   Solution:
+                   Theparallelnetworkmustdrop2.07V.
+                   SinceR3 andR4 areequalandinseries,theysplitthevoltageequally:
+                                                             V =V =2.07
+                                                               R3   R4    2
+                                                               V2=1.035V
+        Circuit Lab                                        Page7of15                     ScienceOlympiad@Berkeley2026
+          February28,2026                                                                                                                         Solution
+            2. Nowtherearethree7Ωresistors(R5,R6,R7)addedtothecircuitasshownabove. Calculatethefollowing:
+                (a) [3 points] Theequivalentresistanceofthecircuit
+                        Solution:
+                        First combinetheinnermostparallelbranch(R4 inparallelwithR5+R6+R7).
+                                                                            R567 =7+7+7=21Ω
+                                                                                       µ         ¶
+                                                                             R       = 1+ 1 −1
+                                                                               inner     6    21
+                                                                          µ        ¶
+                                                                        = 21+6 −1=126=4.67Ω
+                                                                             126           27
+                        ThisisinserieswithR3:
+                                                                        R3−inner =6+4.67=10.67Ω
+                        ThisentirebranchisinparallelwithR2=5Ω:
+                                                                                      µ             ¶
+                                                                          R         =     1    +1 −1
+                                                                            parallel    10.67     5
+                                                                                    =3.40Ω
+                        Finally, this is in series with R1 =5 Ω:
+                                                                           Req=5+3.40=8.40Ω
+                (b) [3points] ThecurrentthroughresistorR3
+                        Solution:
+                        Total current:
+          Circuit Lab                                                       Page8of15                             ScienceOlympiad@Berkeley2026
+            February28,2026                                                                                                                                                 Solution
+                                                                                                I      = 5
+                                                                                                 total     8.40
+                                                                                       Itotal = 0.595 A=595mA
+                            Usingcurrentdivisionbetweenthe5Ωbranchandthe10.67Ωbranch:
+                                                                                       IR3 =595mAµ               5      ¶
+                                                                                                           5+10.67
+                                                                                               IR3 =190mA
+                   (c) [3 points] ThepotentialdropoverresistorR6
+                            Solution:
+                            The190mAcurrentsplitsbetween:
+                                  • R4=6Ω
+                                  • R567 =21Ω
+                            Usingcurrentdivision:
+                                                                                         I567 =190mAµ            6     ¶
+                                                                                                              6+21
+                                                                                                I567 =42mA
+                            SinceR5,R6,R7 areinseries,thesamecurrentflowsthroughR6.
+                            VoltagedropacrossR6:
+                                                                                                  VR6 =IR
+                                                                                             VR6 =(0.042)(7)
+                                                                                               VR6 =0.294V
+                   (d) [3points] Thepotentialatpoint1
+                            Solution:
+                            VoltagedropacrossR1:
+                                                                                                  ∆V =IR
+                                                                                             ∆V =(0.595)(5)
+                                                                                                ∆V =2.98V
+                            Therefore,thepotentialatpoint1is:
+            Circuit Lab                                                                   Page9of15                                   ScienceOlympiad@Berkeley2026
+       February28,2026                                                                         Solution
+                                                     V1=5−2.98
+                                                      V1=2.02V
+                This2.02VisthevoltageacrosstheentireparallelnetworkcontainingR2 throughR7.
+                Usingcurrentdivision:
+                                                     IR2 =405mA
+                                                    IR3−7 =190mA
+                VoltagedropacrossR3:
+                                                    VR3 =(0.19)(6)
+                                                     VR3 =1.14V
+                ThepotentialatthenodebetweenR3,R4,andR5is:
+                                                   Vnode=2.02−1.14
+                                                     Vnode=0.88V
+                This0.88Visdroppedacrossthethree7Ωresistorsinseries.
+                Sincetheyareequal,thevoltagedividesequally:
+                                                     V    =0.88
+                                                      each   3
+                                                Veach =0.294V=294mV
+           (e) [3 points] If the circuit runs for 2 hours, how much energy is dissipated?
+                Solution:
+                                                       E=Pt
+                                                  E=(2.98W)(7200s)
+                                                    E=2.15×104J
+                                                      E=21.5kJ
+       Circuit Lab                               Page10of15               ScienceOlympiad@Berkeley2026
+    February28,2026                                   Solution
+    3 Electrostatics[32points]
+     1. For this configuration, calculate the following. The units of distance are meters and units of charge are Coulombs.
+      Assumethatthe-3chargeatx=+1isheldinplace.
+      (a) [1 point] If a positive charge is held at x =−2, how does it move once it is released?
+         Solution: Movestotheright
+      (b) [1point] Ifapositivechargeisheldatx =+2,howdoesitmoveonceitisreleased?
+         Solution: Movestotheleft
+      (c) [2 points] Whathowmanytimeslargeristheinitialforcefeltbythepositivechargein(b)than(a)?
+         Solution: 9
+      (d) [1point] Ifthemagnitudeofthechargewastripledin(b),howdoestheinitialforceonitchange?
+         Solution: Triples
+     2. Forthisconfiguration,wherethereare2positivechargesof2Coulombseachlocatedatx=−2and+2,calculatethe
+      following. Theunitsofdistancearemeters.
+      (a) [2 points] Whatisthemagnitudeanddirectionofforcefeltbythechargeontheleft?
+         Solution:
+                           F=kq1q2 =k(2)(2) = k
+                              r2  42  4
+      (b) [2points] Whatistheelectricpotentialenergystoredinthe2positivecharges?
+         Solution:
+                           U=kq1q2 =k(2)(2) = k
+                              r    4
+    Circuit Lab             Page11of15    ScienceOlympiad@Berkeley2026
+        February28,2026                                                                                           Solution
+             (c) [1 point] Whatisthemagnitudeofelectricfieldfeltat x =0ontheline?
+                   Solution: 0 ,theycanceloutastheyareequalinmagnitudebutoppositeindirection
+             (d) [1point] A−2Cchargeisplacedatx=0ontheline. Howdoesittravelafteritisreleasedfromrest?
+                   Solution: Itwillnotmove,asthereisnonetelectricfieldatx =0
+             (e) [2 points] Whatisthemagnitudeofelectricfieldfeltat x =1ontheline?
+                   Solution: The electric field of at x = 1 is the sum of a positive contribution from the left charge and the
+                   negativecontributionfromtherightcharge.
+                                             E=kq1+kq2 =k(2)−k(2)= −16k (totheleft)
+                                                  r2    r2    (3)2  (1)2      9
+             (f) [2 points] Nowconsidera3rdpositivechargeisplaced1meterabovethebluelineatx=0. Whenreleasedfrom
+                 rest, which direction does it travel?
+                   Solution: Thex-componentoftheelectricfieldscancelout,whilethey-componentsadduptopointvertically.
+                   Theelectricfieldpointsstraightup,andbyF =qE,thepositivechargemoves verticallyup .
+         3. The+2Cchargeontheleftisturnedintoa−2Ccharge,calculatethefollowing:
+             (a) [2 points] A −2Cchargeisplacedatx =0ontheline. Howdoesittravelafteritisreleasedfromrest?
+                   Solution:
+                                               E=kq1+kq2 =k(−2)−k(2)=−k (totheleft)
+                                                   r2    r2     (2)2   (2)2
+                   Becausetheelectricfieldistotheleft,thenegativechargeisacceleratedtotheright.
+             (b) [2points] Whatisthemagnitudeofelectricfieldfeltatx =1ontheline?
+                   Solution:
+                                             E=kq1+kq2 =k(−2)−k(2)= −20k (totheleft)
+                                                 r2    r2     (3)2   (1)2      9
+             (c) [2 points] Now consider a positive charge is placed 1 meter above the blue line at x = 0. When released from
+                 rest, howdoesittravelinitially?
+        Circuit Lab                                        Page12of15                    ScienceOlympiad@Berkeley2026
+       February28,2026                                                                      Solution
+               Solution: Now,they-componentsofthefieldcancelout,whilethex-componentsofbothchargespointto
+               theleft. This makesthepositivechargetravel horizontallyleft .
+          (d) [3points] Wherewouldyouplaceanegativechargesuchthatithasapotentialenergyof0?
+               Solution:
+                                         0=U=kq1q+kq2q =k(−2q)+k(2q)
+                                                r     r     2−x    x+2
+                                           onlytrueif: 2−x =x+2→ x=0
+        4. Inthisconfiguration,therearenow2charges,a−3Cchargeatx=−2,anda+1Cchargeatx=2.Solvethefollowing
+          questionsbelow
+          (a) [2 points] A +2Cchargeisplacedatx =2. WhatisthemagnitudeofthenetCoulombforceonthecharge?
+               Solution: Theforceonthe+2Cchargeatx=2isduetobothcharges.
+               Forcedueto−4C:                       (2)(4)  8
+                                               F1=k 22 =k4=2k
+               Thisforceisattractive(toward x =0),soitpointstotheleft.
+               Forcedueto+1C:                         (2)(1)
+                                                 F2=k 12 =2k
+               Thisforceisrepulsive(awayfromx=3),soitalsopointstotheleft.
+               Sincebothforcespointleft,themagnitudesadd:
+                                            Fnet =4k (negativex direction)
+          (b) [3points] Atwhatposition(s)alongthex-axisistheelectricfieldequaltozero? Showyourwork.
+               Solution: Forx >3,theelectricfieldsfromthetwochargesareoppositeindirection. Setmagnitudesequal:
+                                                    4 =   1
+                                                    2       2
+                                                   x   (x−3)
+               Crossmultiply:
+                                                         2  2
+                                                   4(x−3) =x
+                                                 4(x2−6x+9)=x2
+       Circuit Lab                              Page13of15              ScienceOlympiad@Berkeley2026
+         February28,2026                                                                                                      Solution
+                                                                   4x2−24x+36=x2
+                                                                   3x2−24x+36=0
+                     Divideby3:
+                                                                     x2−8x+12=0
+                                                                    (x−6)(x−2)=0
+                     Onlyx=6liesinthevalidregionx>3.
+                                                                          x=6
+              (c) [3 points] At whatposition(s)alongthex-axisistheelectricpotentialequaltozero? Showyourwork.
+                     Solution: Electricpotentialisscalar:
+                                                                    V =kµ−4+ 1¶
+                                                                            r1    r2
+                     Betweenthecharges(0<x<3):
+                                                                     −4+ 1 =0
+                                                                      x    3−x
+                                                                          1   =4
+                                                                        3−x     x
+                                                                       x=4(3−x)
+                                                                       x=12−4x
+                                                                         5x=12
+                                                                      x=12=2.4
+                                                                           5
+                     Noothersolutionsexistoutsideofthecharges. (x <0orx>3)
+         Circuit Lab                                             Page14of15                       ScienceOlympiad@Berkeley2026
+     February28,2026                                                 Solution
+     4 HandsOn[40points]
+          Welcometothehands-onportionofthistest.
+          Inthisportion,youaregiventhefollowingmaterials:
+            • 9VBattery
+            • BatteryClip
+            • Breadboard
+            • AssortedWires
+            • Resistors: 1 × 10Ω, 1 × 100Ω, 2 × 220Ω, 1 × 330Ω,1×1kΩ,1×2kΩ,1×10kΩ,1×100kΩ
+            • 3LEDs
+            • 1BlueLED
+          Yourtaskistolight3LEDsatvariousbrightnesslevelswhilekeepingtheBlueLEDconnectedbutunlit.
+          Constructacircuitonyourbreadboardsuchthat:
+            • TwoLEDsaredimbutequalbrightness
+            • OneLEDisbright
+     34. DrawacircuitdiagramoftheLEDcircuityouconstructed,andbrieflydescribeyourdesignchoicesforachievingthe
+       specifiedLEDbrightnesslevels.
+     Circuit Lab                    Page15of15        ScienceOlympiad@Berkeley2026

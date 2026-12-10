@@ -1,0 +1,264 @@
+                     ScienceOlympiad@Berkeley2026
+                              February28,2026
+                          CircuitLab
+                                 Writtenby:
+                          AidanShiu(aidanshiu@berkeley.edu)
+                           ExamBooklet
+         Instructions:
+                 DONOTWRITEONTHISEXAMBOOKLET
+          • Thisexamhas4sections,includinghands-on,(totalof160points)tobecompletedwithin50minutes.
+          • You should attempt all problems. Some parts in one question are not dependent on each other, so even if
+           youcannotdosomeoftheearlierparts,youmaybeabletogetfull/partialcreditinsomelaterparts.
+          • Throughoutthisexam,donotworryaboutsignificantfigures.
+          • Generally,youshouldshowworkunlessotherwisenoted. Partialcreditmaybeawardedforsomeproblems.
+          • Youmaytakeexamsandanswersheetsapart,butmakesuretorestaplethembacktogetherattheend.
+          • Thefinalpageisthehands-ontask,worth40points.
+         February28,2026                           DONOTWRITEONTHISEXAM                                            ExamBooklet
+         1 MultipleChoice[55points]
+                  MultipleChoice: Foreachofthequestions,selectthebestresponsefromthechoicesgiven.
+          1. [1 point] Which scientist is credited with the develop-   6. [1 point] Who formulated the law that states the cur-
+             mentofalternatingcurrent(AC)powergenerationand               rentthroughaconductorisdirectlyproportionaltothe
+             transmission?                                                voltageacrossit(V=IR)?
+                   A. André-MarieAmpère                                         A. GustavKirchhoff
+                   B. MichaelFaraday                                            B. AlessandroVolta
+                  C. GeorgOhm                                                   C. GeorgSimonOhm
+                                                                                D. HeinrichLenz
+                  D. NikolaTesla
+                                                                       7. [1 point] A negative charge is placed at the origin.
+          2. [1 point] Which scientist is credited with inventing a       Whatisthedirectionofitselectricfieldlinesinthesec-
+             cagethatblocksElectromagneticradiation?                      ondquadrant?
+                   A. André-MarieAmpère                                         A. left and up
+                   B. MichaelFaraday                                            B. left and down
+                  C. GeorgOhm                                                   C. rightandup
+                                                                                D. rightanddown
+                  D. NikolaTesla
+                                                                       8. [1 point] A positive charge is placed on the +x axis,
+          3. [1 point] When you rub yarn and plastic, electrons           next to the negative charge. What direction does the
+             transfer from the yarn to the plastic. What is the sign      positive chargemove?
+             of the charge of the yarn and plastic respectively?                A. left
+                   A. positive, zero                                            B. right
+                   B. positive, negative                                        C. up
+                  C. negative,zero                                              D. down
+                  D. negative,positive                                 9. [1 point] In a step-up transformer, the secondary coil
+                                                                          has:
+          4. [2 points] Whatisthenameoftheeffectinquestion3?                    A. Fewerturnsandhighervoltage
+                   A. Photoelectriceffect                                       B. Moreturnsandhighervoltage
+                   B. Piezoelectriceffect                                       C. Thesamenumberofturnsandthesamevolt-
+                                                                                   age
+                  C. Triboelectriceffect                                        D. Moreturnsandlowervoltage
+                  D. Thermoelectriceffect
+                                                                      10. [2points] Antransformerhas200turnsontheprimary
+          5. [1 point] To the nearest order of magnitude, what is         coiland800onthesecondarycoil. Theprimaryiscon-
+             thevalueoftheelementarychargeinCoulombs?                     nected to a 120V source and draws a current of 2A.
+                                                                          Whatarethevoltageandcurrentinthesecondarycoil?
+                   A. 10−17                                                     A. 120V,8A
+                   B. 10−19                                                     B. 480V,8A
+                  C. 10−21                                                      C. 480V,0.50A
+                  D. 10−23                                                      D. 30V,0.50A
+         Circuit Lab                                            Page1of9                      ScienceOlympiad@Berkeley2026
+        February28,2026                         DONOTWRITEONTHISEXAM                                          ExamBooklet
+        11. [1point] What is the name of a resistor that changes   16. [1point] Why is a Van de Graff generator not danger-
+            resistanceduetochangesintemperature?                       ous?
+                  A. Varistor                                               A. It has a low current
+                  B. Photoresistor                                          B. It has a low voltage
+                  C. Rheostat                                               C. It is grounded, so excess charge flows safely
+                                                                               intotheEarth.
+                 D. Thermistor                                              D. Theelectric field is confined inside the metal
+        12. [1point] Which of the following correctly gives stan-              dome.
+            dardACfrequencyandvoltageintheUnitedStates?            17. [1point] Kirchhoff’s Node Law is fundamentally a
+                  A. 50Hz,100V                                         statementof:
+                  B. 50Hz,120V                                              A. Conservationofmass
+                  C. 60Hz,100V                                              B. Conservationofenergy
+                 D. 60Hz,120V                                               C. Conservationofmomentum
+                                                                            D. Conservationofcharge
+        13. [1point] Whichofthefollowingisatruedifferencebe-
+            tweenfusesandcircuitbreakers?                          18. [1point] Kirchhoff’s Voltage Law is fundamentally a
+                  A. A fuse responds faster to overcurrent than a      statementof:
+                     circuit breaker in all cases.                          A. Conservationofmass
+                  B. Circuit breakers protect against voltage               B. Conservationofenergy
+                     surges, while fuses protect against current            C. Conservationofmomentum
+                     surges.                                                D. Conservationofcharge
+                  C. Afusemustbereplacedafteritblows,whilea 19. [1point] Anodehas2wiresgoingin,onewith4Amps
+                     circuit breaker can be reset.                     of current. The node also has 1 node going out, with 7
+                 D. Circuit breakers operate by melting a wire,        Ampsofcurrent. Whatisthecurrentintheotherwire
+                     whereasfusesuseamechanicalswitch.                 goingin?
+        14. [2points] Asolidconductingspherecarriesanetpos-                 A. 3
+            itive charge. What is the electric field inside the con-        B. 4
+            ductoratelectrostaticequilibrium?                               C. 7
+                  A. Maximumatthecenter                                     D. 11
+                  B. Decreases linearly from the surface to the    20. [1point] A wire carries a current of 30 mA. How much
+                     center                                            chargepassesthroughthewirein2minutes?
+                  C. Zeroeverywhereinside                                   A. 0.06C
+                 D. Nonzerobutconstant                                      B. 0.36C
+        15. [1point] WhyisACgenerallyconsideredmoredanger-                  C. 3.6C
+            ous than the same RMS voltage of DC for electrocu-              D. 36C
+            tion?                                                  21. [2points] An AC signal has a frequency of 20 Hz. How
+                  A. ACcausesgreaterheating                            longdoes10cyclestake?
+                  B. ACcan“letgo”moreeasily                                 A. 0.05s
+                  C. DCdoesnotpassthroughskinresistance                     B. 0.50s
+                 D. Thefrequencyisparticularlyeffectiveatcaus-              C. 2.0s
+                     ingventricularfibrillation                             D. 200s
+        Circuit Lab                                         Page2of9                      ScienceOlympiad@Berkeley2026
+        February28,2026                           DONOTWRITEONTHISEXAM                                           ExamBooklet
+        22. [1point] A 60 W lightbulb operates at a voltage of 120   27. [2points] You are given resistors of 1, 2, 3, 4, 5 Ω. If
+            V. Whatistheresistanceofthelightbulb?                        youarerequired to make a circuit using 3 of the resis-
+                  A. 120Ω                                                tors, what is the minimumequivalentresistance?
+                  B. 180Ω                                                     A. 0.33Ω
+                  C. 240Ω                                                     B. 0.55Ω
+                  D. 720Ω                                                     C. 0.83Ω
+                                                                              D. 1.00Ω
+        23. [1point] InU.S.householdwiring,thehotwirecanbe
+            identified by whichcolor?                                28. [2points] You are given capacitors of 1, 2, 3, 4, and
+                                                                         5 F. If you are required to use exactly three capacitors,
+                  A. Gray                                                whatisthemaximumequivalentcapacitancethatcan
+                  B. Green                                               beobtained?
+                  C. Black                                                    A. 2F
+                  D. Blue                                                     B. 5F
+                                                                              C. 9F
+        24. [1point] A device has a switch that switches off a red            D. 12F
+            LEDandturns on a green LED when pushed. Which
+            typeofswitchisusedinthissystem?                          29. [2points] Youaregivencapacitorsof1,2,3,4,5F. You
+                  A. SinglePoleSingleThrow                               wanttomakeacircuitof7.75Faradsusing4capacitors.
+                  B. SinglePoleDoubleThrow                               Whatconfigurationaretheresistorsin?
+                  C. DoublePoleSingleThrow                                    A. 4inSeries
+                  D. DoublePoleDoubleThrow                                    B. 2inseries,2inparallel
+                                                                              C. 1inseries,3inparallel
+        25. [2points] Inahallway,flippingeitherSPDTswitchcan                  D. 4inparallel
+            turn the light on. Which of the following best explains
+            this observation?                                        30. [1point] Which direction of magnetic field through a
+                  A. Eachswitchindependentlycompletesthecir-             current loop is generated by a loop oriented in the xy
+                     cuit to the light.                                  plane with current flowing counterclockwise around
+                                                                         the z axis?
+                  B. The light is on only when both switches con-
+                     necttothesametravelerwire.                               A. +y
+                  C. The switches are wired in parallel so either             B. −y
+                     onecansupplypower.                                       C. +z
+                  D. One switch controls the voltage while the                D. −z
+                     othercontrolsthecurrent.
+                                                                     31. [1point] In the previous question, if the current is
+        26. [1point] Which color of LED typically has the lowest         doubled, what happens to the magnitude of the mag-
+            voltagedrop?                                                 neticfield throughtheloop?
+                  A. Red                                                      A. 1
+                                                                                  2
+                  B. Yellow                                                   B. 1
+                  C. Green                                                    C. 2
+                  D. Blue                                                     D. 4
+        Circuit Lab                                           Page3of9                      ScienceOlympiad@Berkeley2026
+         February28,2026                             DONOTWRITEONTHISEXAM                                               ExamBooklet
+         32. [1point] What happens to the magnetic field through         37. [2points] During the charging of an RC circuit, which
+             asolenoidwhenyouincreasetheradiusofthecoilsby                   quantitystartsatamaximumanddecaystozero?
+             afactorof2?                                                           A. Chargeovercapacitor
+                   A. 1/2                                                          B. Currentthroughcapacitor
+                   B. 1                                                            C. Voltageovercapacitor
+                   C. 2
+                   D. 4                                                            D. Resistanceovercapacitor
+         33. [2points] A wire loop is pushed into the open end of        38. [1point] ThemagneticfieldlinesoftheEarthgofrom:
+             a long solenoid carrying a constant current. As the                   A. Geographicnorthtogeographicsouth
+             loop enters the solenoid, which of the following best                 B. Magneticnorthtomagneticsouth
+             describestheforceontheloop?                                           C. Geographicsouthtogeographicnorth
+                   A. The loop is pulled into the solenoid because
+                       themagneticfieldinsideisstronger                            D. Magneticsouthtomagneticnorth
+                   B. The loop experiences a force that opposes its      39. [1point] AnLEDreleaseswhichofthefollowingparti-
+                       motionandresistsenteringthesolenoid                   cles as light
+                   C. Theloopisunaffectedbecausethesolenoid’s                      A. Electrons
+                       currentisconstant
+                   D. Theloopispulledinandthenpushedoutre-                         B. Polarons
+                       peatedly                                                    C. Positrons
+         34. [1point] Anelectricandmagneticfieldarebothinthe                       D. Photons
+             +xdirection, and an electron starts on the origin, what     40. [2points] Rank the following LEDs from the smallest
+             mostaccuratelydescribeshowittravelswhenreleased                 tothelargestbandgap: Red,blue,infrared
+             fromrest?                                                             A. Red,Infrared,Blue
+                   A. Line
+                   B. Circle                                                       B. Infrared, Red, Blue
+                   C. Parabola                                                     C. Blue,Red,Infrared
+                   D. Helix                                                        D. Blue,Infrared,Red
+         35. [2points] Anelectricisstillinthe+xdirection,andthe          41. [1point] Whichofthefollowingstatementsaboutwhy
+             magnetic field is now in the -y direction. An electron          ACandDCpowerareusedisNOTtrue?
+             starts on the origin again, what most accurately de-                  A. ACpowerisstandardinourelectricalgrid
+             scribeshowittravelswhenreleasedfromrest?                              B. AC power is easier to produce than DC with
+                   A. Line                                                            generators
+                   B. Circle                                                       C. DCiseasiertostepupanddownwithatrans-
+                   C. Parabola                                                        former
+                   D. Helix                                                        D. DC power is more compatible for household
+         36. [2points] Timing mechanisms can be done with RC                          electronics
+             circuits. If you have a circuit with resistance R and ca-   42. [1point] Whichchangewouldincreasethestrengthof
+             pacitance C, which of the following chances increases           anelectromagnet?
+             timeresponsethemost?
+                   A. DoublingR                                                    A. Increasingthenumberofturnsinthecoil
+                   B. DoublingC,halvingR                                           B. Decreasingthecurrentthroughthecoil
+                   C. HalvingbothRandC                                             C. Removingtheironcorefromthecoil
+                   D. DoublingbothRandC                                            D. Replacingtheironcorewithplastic
+         Circuit Lab                                              Page4of9                        ScienceOlympiad@Berkeley2026
+    February28,2026    DONOTWRITEONTHISEXAM         ExamBooklet
+    2 DCCircuitAnalysis[33points]
+     1. Thecircuitbelowshowsa5Vbatteryinserieswith25Ωresistors(R1andR2).
+      (a) [1 point] On the provided diagram on your answer sheet, clearly draw the direction of conventional current
+        flowineachofthecircuit
+      (b) [2points] CalculatethecurrentsthroughbothR1andR2.
+      (c) [2 points] Whatisthepowerdissipatedbythiscircuit?
+      (d) [2points] Two 6 Ω resistors (R3 and R4) are added to the initial circuit. Calculate the equivalent resistance of
+        this configuration.
+      (e) [2 points] Calculate the current throughresistorR1.
+      (f) [2 points] Calculate the current through resistor R3.
+      (g) [2 points] Calculate the powerdissipatedbyresistorR3.
+      (h) [1 point] CalculatethepowerdissipatedbyresistorR4.
+       (i) [2 points] Whatisthepotentialmeasuredatpoint1?
+       (j) [2 points] Whatisthepotentialmeasuredatpoint2?
+    Circuit Lab              Page5of9     ScienceOlympiad@Berkeley2026
+    February28,2026    DONOTWRITEONTHISEXAM         ExamBooklet
+     2. Nowtherearethree7Ωresistors(R5,R6,R7)addedtothecircuitasshownabove. Calculatethefollowing:
+      (a) [3 points] Theequivalentresistanceofthecircuit
+      (b) [3points] ThecurrentthroughresistorR3
+      (c) [3 points] ThepotentialdropoverresistorR6
+      (d) [3points] Thepotentialatpoint1
+      (e) [3 points] If the circuit runs for 2 hours, how much energy is dissipated?
+    Circuit Lab              Page6of9     ScienceOlympiad@Berkeley2026
+    February28,2026    DONOTWRITEONTHISEXAM         ExamBooklet
+    3 Electrostatics[32points]
+     1. For this configuration, calculate the following. The units of distance are meters and units of charge are Coulombs.
+      Assumethatthe-3chargeatx=+1isheldinplace.
+      (a) [1 point] If a positive charge is held at x =−2, how does it move once it is released?
+      (b) [1point] Ifapositivechargeisheldatx =+2,howdoesitmoveonceitisreleased?
+      (c) [2 points] Whathowmanytimeslargeristheinitialforcefeltbythepositivechargein(b)than(a)?
+      (d) [1point] Ifthemagnitudeofthechargewastripledin(b),howdoestheinitialforceonitchange?
+     2. Forthisconfiguration,wherethereare2positivechargesof2Coulombseachlocatedatx=−2and+2,calculatethe
+      following. Theunitsofdistancearemeters.
+      (a) [2 points] Whatisthemagnitudeanddirectionofforcefeltbythechargeontheleft?
+      (b) [2points] Whatistheelectricpotentialenergystoredinthe2positivecharges?
+      (c) [1 point] Whatisthemagnitudeofelectricfieldfeltat x =0ontheline?
+      (d) [1point] A−2Cchargeisplacedatx=0ontheline. Howdoesittravelafteritisreleasedfromrest?
+      (e) [2 points] Whatisthemagnitudeofelectricfieldfeltat x =1ontheline?
+      (f) [2 points] Nowconsidera3rdpositivechargeisplaced1meterabovethebluelineatx=0. Whenreleasedfrom
+        rest, which direction does it travel?
+     3. The+2Cchargeontheleftisturnedintoa−2Ccharge,calculatethefollowing:
+      (a) [2 points] A −2Cchargeisplacedatx =0ontheline. Howdoesittravelafteritisreleasedfromrest?
+      (b) [2points] Whatisthemagnitudeofelectricfieldfeltatx =1ontheline?
+      (c) [2 points] Now consider a positive charge is placed 1 meter above the blue line at x = 0. When released from
+        rest, howdoesittravelinitially?
+    Circuit Lab              Page7of9     ScienceOlympiad@Berkeley2026
+    February28,2026    DONOTWRITEONTHISEXAM         ExamBooklet
+      (d) [3points] Wherewouldyouplaceanegativechargesuchthatithasapotentialenergyof0?
+     4. Inthisconfiguration,therearenow2charges,a−3Cchargeatx=−2,anda+1Cchargeatx=2.Solvethefollowing
+      questionsbelow
+      (a) [2 points] A +2Cchargeisplacedatx =2. WhatisthemagnitudeofthenetCoulombforceonthecharge?
+      (b) [3points] Atwhatposition(s)alongthex-axisistheelectricfieldequaltozero? Showyourwork.
+      (c) [3 points] At whatposition(s)alongthex-axisistheelectricpotentialequaltozero? Showyourwork.
+    Circuit Lab              Page8of9     ScienceOlympiad@Berkeley2026
+     February28,2026         DONOTWRITEONTHISEXAM                 ExamBooklet
+     4 HandsOn[40points]
+          Welcometothehands-onportionofthistest.
+          Inthisportion,youaregiventhefollowingmaterials:
+            • 9VBattery
+            • BatteryClip
+            • Breadboard
+            • AssortedWires
+            • Resistors: 1 × 10Ω, 1 × 100Ω, 2 × 220Ω, 1 × 330Ω,1×1kΩ,1×2kΩ,1×10kΩ,1×100kΩ
+            • 3LEDs
+            • 1BlueLED
+          Yourtaskistolight3LEDsatvariousbrightnesslevelswhilekeepingtheBlueLEDconnectedbutunlit.
+          Constructacircuitonyourbreadboardsuchthat:
+            • TwoLEDsaredimbutequalbrightness
+            • OneLEDisbright
+     34. DrawacircuitdiagramoftheLEDcircuityouconstructed,andbrieflydescribeyourdesignchoicesforachievingthe
+       specifiedLEDbrightnesslevels.
+     Circuit Lab                    Page9of9          ScienceOlympiad@Berkeley2026

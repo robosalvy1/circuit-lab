@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push)",
+      "Bash(git push origin *)",
+      "Bash(git push -u origin *)",
+      "Bash(git pull *)",
+      "Bash(git fetch*)",
+      "Bash(scripts/autosave.sh*)",
+      "Bash(./scripts/autosave.sh*)",
+      "Bash(scripts/pdf-to-text.sh *)",
+      "Bash(scripts/fetch-large-resources.sh)",
+      "Bash(python3 -I tools/*)",
+      "Bash(python3 tools/*)"
+    ],
+    "deny": [
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(git push * --force*)",
+      "Bash(git push * -f*)",
+      "Bash(gh repo edit *--visibility*)",
+      "Bash(gh repo delete*)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/scripts/autosave.sh claude-agent >/dev/null 2>&1 || true",
+            "timeout": 120,
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}

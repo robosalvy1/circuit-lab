@@ -1,0 +1,108 @@
+                                        BullSO  2026 Invitational 
+                                              Circuit Lab B Answer Key 
+             
+            1.  B                               13.  D                               25. C 
+            2.  C                               14.  C                               26. D 
+            3.  C                               15.  A                               27. D 
+            4.  D                               16. B                                28. B 
+            5.  B                               17. B, D                             29. B, C 
+            6.  A                               18. B                                30. A 
+            7.  A, D                            19. D                                31. B 
+            8.  C                               20. D                                32. C 
+            9.  D                               21. B                                33. C 
+            10.  B                              22. A                                34. B 
+            11.  A                              23. D 
+            12.  B                              24. C 
+             
+         PART 2: Short Answer 
+             1.   
+                 a.  Resistor 
+                 b.  Capacitor 
+                 c.  Battery 
+                 d.  Diode 
+                 e.  Switch or open switch 
+             
+             2.   
+                 a.  0.0018 Amps (A) or 1.8 milliamps (mA) 
+                 b.  0.0162 Watts (W) or 16.2 milliwatts (mW) 
+                 c.  3000 Ohms or 3k Ohms 
+             
+             3.  5.5 Ohms 
+             4.  27 Ohms 
+             5.   
+                 a.  Kirchoff‚Äôs Current Law (KCL) 
+                 b.  Ohm‚Äôs Law 
+                 c.  I  = 2.625 Amps (A), I  = 0.625 Amps (A) 
+                      1                       2
+                     ‚óè  -1 pt if units are missing/incorrect 
+             
+             6. V  = 14.4 Volts (V), V  = 17.6 Volts (V) 
+                  1                     2
+                     ‚óè  +1 pt for correct KVL equation (may be written with Ohm‚Äôs Law substituted in) 
+                     ‚óè  +1 pt for correct current value 
+                     ‚óè  +1 pt for each correct final voltage value 
+                     ‚óè  Max final score of 3 pts if one/both final voltage values have missing/incorrect units 
+                     ‚óè  Example Solution: 
+                            KVL: -20 + V  - 12 + V  = 0 ‚Üí V  + V  = 32 
+                                          1          2          1     2
+                            Ohm‚Äôs Law: I(22) + I(18) = 32 ‚Üí 40I = 32 ‚Üí I = 0.8 Amps (A) 
+                          V = 0.8(18) = 14.4 Volts (V), V  = 0.8(22) = 17.6 Volts (V) 
+                            1                               2
+                         
+              
+              7. V  = 28 Volts (V), V  = 30 Volts (V) 
+                 1                   2
+                    ‚óè  +1 pt for each correct KCL loop equation 
+                    ‚óè  +1 pt for each correct final node voltage value 
+                    ‚óè  Max final score of 3 pts if one/both final node voltage values have missing/incorrect 
+                        units 
+                    ‚óè  Example Solution: 
+                                          Ì†µÌ±â     Ì†µÌ±â ‚àí Ì†µÌ±â
+                                           1      2   1
+                          KCL Node 1:        ‚àí          = 6 ‚Üí 3V  - 2V  = 24 
+                                                                   1     2
+                                          4        2
+                                           Ì†µÌ±â    Ì†µÌ±â ‚àí Ì†µÌ±â
+                                            2      2  1
+                          KCL Node 2:         +          = 6 ‚Üí -3V  + 4V  = 36 
+                                                                     1      2
+                                           6        2
+                          Solve for V , V  
+                                       1  2
+              
+              8. I  = 5 Amps (A), I  = 2.5 Amps (A) 
+                1                 2
+                    ‚óè  +1 pt for each correct KVL loop equation 
+                    ‚óè  +1 pt for each correct final current value 
+                    ‚óè  Max final score of 3 pts if one/both final current values have missing/incorrect units 
+                    ‚óè  Example Solution: 
+                          KVL Loop 1: -25 + 4I  + 2(I  - I ) = 0 ‚Üí 6I  - 2I  = 25 
+                                                 1      1  2           1    2
+                          KVL Loop 2: -15 + 8I  + 2(I  - I ) = 0 ‚Üí -2I  + 10I  = 25 
+                                                 2      2  1            1      2
+                          Solve for I , I  
+                                      1 2
+                           
+            9. Any 5 of the following are acceptable 
+             
+                
+               ‚óè  Infinite Open-Loop Gain (G)                          ‚óè  Infinite Power Supply Reject Ratio 
+               ‚óè  Infinite Input Impedance (Rin)                       ‚óè  Infinite Bandwidth  
+               ‚óè  Infinite Out Voltage Range (vout                     ‚óè  Zero Input Offset Voltage 
+                   max)                                                ‚óè  Zero Output Impedance (Rout) 
+               ‚óè  Infinite Common-Mode Rejection                       ‚óè  Zero Noise 
+                   Ratio                                               ‚óè  Zero Input Current (vin/Rin) 
+             
+            Lab - answers 24 pts - 5 extra points for B given for the total and explanation 
+             
+            A clearly labeled sketch of your circuit. - 8 pts 
+            Make sure they label resistor values - 3pts. Use parallel - 1.5pts. Use series - 1.5 pts.  
+            Proper diagram - resistor images/wire connections - 1 pts. And battery/complete circuit - 1pt 
+             
+            Step-by-step calculations showing intermediate equivalent resistances - 8 pts 
+            2 pts per calculation for at least 3. 2pts for final calculation 
+             
+            A short explanation of why your configuration produces 133.333 Œ©. - 8 pts [13pts for B] 
+            Make sure their total is 133.333 - 6 points [9 for B]. 2 points for explanation [4 for B]. 
+               ‚óè   
+                   Example { series 100, 3 way parallel of 300, 50, and 150} 
