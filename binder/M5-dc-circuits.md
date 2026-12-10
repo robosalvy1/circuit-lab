@@ -2,7 +2,6 @@
 
 {{gen:svg_symbols}}
 
-:::cols2
 ### Reading schematics
 - A **dot** = wires are **connected** (junction/node). Wires that **cross without a dot** are **not** connected (PHI 2026 Q26). Some drawings use a little "hop" for a crossing.
 - **Cell vs battery:** one long/short pair = 1 cell; several = battery. **Long plate = +**.
@@ -10,7 +9,6 @@
 - Arrow **through** a resistor = **variable** (rheostat). Arrow **pointing at** the resistor body = **potentiometer** wiper (3 terminals) (PHI 2026 Q21).
 - **Diode arrow** = direction of conventional current; bar = **cathode**. LED arrows point **out** (emits light), photodiode arrows point **in**.
 - US resistor = **zigzag**; IEC/European = **rectangle**. Lamp = circle with **X** (or loop).
-:::
 
 <div class="src">Sources: IEEE Std 315 / IEC 60617 graphical symbols; <i>Lessons in Electric Circuits</i> Vol. I ch. 1 & 5; BullSO 2026 Part II Q1 (name the component).</div>
 

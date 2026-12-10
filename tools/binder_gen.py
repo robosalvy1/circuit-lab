@@ -577,7 +577,7 @@ def g_symbols():
     s = ""
     for k, (kind, label) in enumerate(SYMBOLS):
         x, y = (k % cols) * cw, (k // cols) * ch
-        s += f'<g transform="translate({x},{y + 12})">{_sym(kind)}</g>' + T(x + 60, y + 66, label, 9.5, bold=True)
+        s += f'<g transform="translate({x},{y + 12})">{_sym(kind)}</g>' + T(x + 61, y + 64, label, 8.2)
         s += f'<rect x="{x + 1}" y="{y + 1}" width="{cw - 2}" height="{ch - 2}" fill="none" stroke="#bbb"/>'
     rows = (len(SYMBOLS) + cols - 1) // cols
     return svg(cols * cw, rows * ch, s, 1.2)

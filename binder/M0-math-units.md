@@ -10,7 +10,7 @@
 | **milli** | m | 0.001 | 10⁻³ | 20 mA = 0.020 A | thousandth |
 | **micro** | µ (u) | 0.000 001 | 10⁻⁶ | 3.3 µA = 3.3×10⁻⁶ A | millionth |
 | **nano** | n | 0.000 000 001 | 10⁻⁹ | 5 ns | billionth |
-| **pico** | p | 10⁻¹² | 10⁻¹² | 1.6×10⁻¹⁹ C is 0.16 attocoulomb | trillionth |
+| **pico** | p | 10⁻¹² | 10⁻¹² | 1 ps = 10⁻¹² s (rare in this event) | trillionth |
 
 :::box Converting in 2 steps
 **To base unit:** multiply by the prefix value. 250 mA = 250 × 10⁻³ A = **0.250 A**.

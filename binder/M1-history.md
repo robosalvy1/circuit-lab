@@ -45,7 +45,7 @@ Birth order: Coulomb 1736, Volta 1745, Ampère 1775, Ohm 1789, Boole 1815, Kirch
 | Nikola Tesla | 1856–1943 · Serbian-American | **AC induction motor, polyphase AC**; unit tesla (magnetic) |
 | Claude Shannon | 1916–2001 · American | 1937 thesis: **Boole's algebra → switching circuits**; "father of information theory" |
 
-:::box 30-second self-quiz (answers upside-down → right column)
+:::box 30-second self-quiz (cover the right column)
 | Question | Answer |
 |---|---|
 | Who invented the first battery? | Volta (voltaic pile, 1800) |
