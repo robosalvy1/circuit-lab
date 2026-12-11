@@ -2,6 +2,7 @@
 
 :::plain In plain words
 A **schematic** is a map of a circuit drawn with symbols instead of pictures. Lines are wires.
+
 - A **dot** where lines meet → they're **connected**.
 - Lines that cross with **no dot** → **not** connected.
 - The test can ask you to name any symbol on this page.
@@ -23,7 +24,9 @@ A **schematic** is a map of a circuit drawn with symbols instead of pictures. Li
 
 :::plain In plain words
 **Series** = one path, like a one-lane road. The **same current** goes through everything, and the voltage gets **shared**.
+
 **Parallel** = paths side by side, like lanes on a highway. Every lane gets the **same voltage**, and the current **splits**.
+
 - Adding a parallel path always makes the total resistance **smaller**: more lanes, easier traffic.
 :::
 
@@ -71,6 +74,7 @@ Make 3.0 V from 9.0 V: R₂/R₁ = 3.0/6.0 = ½ → **R₁ = 2.0 kΩ (top), R₂
 
 :::plain In plain words
 Big circuits are just small series and parallel pieces.
+
 1. **Squash** them into one resistor, step by step.
 2. Find the total current.
 3. **Un-squash** to find each part.
@@ -143,6 +147,7 @@ Example: three 1 kΩ → 333 Ω, 667 Ω, 1.5 kΩ, 3 kΩ. Four 100 Ω can make 25
 
 :::plain In plain words
 The stripes are a **number code**. Each colour is a digit: black 0, brown 1, red 2 … white 9.
+
 - **First stripes** = the digits. **Next stripe** = how many zeros. **Last stripe** (gold/silver) = how accurate.
 - **Example:** yellow-violet-red = 4, 7, then 2 zeros = **4700 Ω**.
 :::
@@ -227,6 +232,7 @@ Let each bulb be R on a source V (P₀ = V²/R = one bulb alone on V).
 
 :::plain In plain words
 A real battery has a small **hidden resistor inside** it. When you pull current, some voltage gets used up inside, so the terminals show **less** than the label.
+
 - **Voltmeters** go **across** a part, like a side-bridge, and take almost no current.
 - **Ammeters** go **in line**: the current must pass through them.
 :::

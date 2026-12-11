@@ -1,4 +1,16 @@
-<!-- page: PN junction physics | rule: R3.c.vii | index: PN junction; semiconductor; silicon; doping; n-type; p-type; donor atoms; acceptor atoms; phosphorus; boron; arsenic; holes; majority carriers; minority carriers; depletion region; built-in potential; barrier voltage; forward bias; reverse bias; breakdown; leakage current; I–V curve, diode; diode models; ideal diode; constant-drop model; knee voltage; germanium; non-ohmic device -->
+<!-- page: PN junction physics | rule: R3.c.vii | index: PN junction; semiconductor; silicon; doping; n-type; p-type; donor atoms; acceptor atoms; phosphorus; boron; arsenic; holes; majority carriers; minority carriers; depletion region; built-in potential; barrier voltage; I–V curve, diode; germanium -->
+
+:::plain In plain words
+**Silicon** alone barely conducts. We add a pinch of other atoms (**doping**):
+
+- **n-type** gets extra electrons.
+- **p-type** gets "holes" (missing electrons).
+
+Join p to n and you get a **PN junction**, a **one-way door** for current.
+
+- **Forward** (+ on the p side) with about **0.7 V** or more → current flows.
+- **Reverse** → almost nothing flows.
+:::
 
 :::grid2
 {{gen:svg_pn}}
@@ -20,6 +32,15 @@ Pure (intrinsic) Si is a poor conductor; doping adds free carriers → conducts 
 - These ions make a **built-in electric field / barrier potential ≈ 0.7 V (Si)**, ≈ 0.3 V (Ge), that stops further diffusion.
 - **p side = anode (A)**, **n side = cathode (K)**.
 
+:::
+
+<!-- page: Forward & reverse bias, diode models | rule: R3.c.vii | index: forward bias; reverse bias; breakdown; leakage current; diode models; ideal diode; constant-drop model; knee voltage; non-ohmic device -->
+
+:::plain In plain words
+**Forward bias** = the door is pushed open: + on the p side, about 0.7 V used up, and current flows. **Reverse bias** = the door is pushed shut: almost no current flows, until it breaks down at a big voltage.
+:::
+
+:::cols2
 ### Bias
 - **Forward bias:** anode **higher** than cathode (+ to p). Depletion region **narrows**; once V ≳ **0.6–0.7 V** (Si) current rises steeply. Voltage across a conducting Si diode stays ≈ 0.7 V. (PHI 2026 Q17: anode at a **higher** potential.)
 - **Reverse bias:** cathode higher. Depletion region **widens**; only a tiny **leakage current** (nA–µA) flows → acts like an **open switch**.
@@ -36,7 +57,18 @@ Pure (intrinsic) Si is a poor conductor; doping adds free carriers → conducts 
 
 <div class="src">Sources: <i>Lessons in Electric Circuits</i> Vol. III ch. 2 "Solid-state device theory" (doping, PN junction, depletion region) and ch. 3 "Diodes and Rectifiers"; soinc.org training deck 14 "PN junctions" (resources/official/training-slides/14-pn-junctions.pptx); OpenStax <i>Physics</i> / <i>University Physics Vol. 3</i> §9.6–9.7 "Semiconductors and Doping", "Semiconductor Devices".</div>
 
-<!-- page: Diode types, uses & circuit calculations | rule: R3.c.vii | index: diode; rectifier diode; 1N4001; 1N4148; Zener diode; Schottky diode; photodiode; solar cell; rectification; half-wave rectifier; full-wave rectifier, bridge; reverse-polarity protection; diode OR; steering diodes; flyback diode; voltage reference; diode identification; cathode band; diode calculations; diode test mode -->
+<!-- page: Diode types, uses & circuit calculations | rule: R3.c.vii | index: diode; rectifier diode; 1N4001; 1N4148; Zener diode; Schottky diode; photodiode; solar cell; rectification; half-wave rectifier; full-wave rectifier, bridge; reverse-polarity protection; diode OR; steering diodes; flyback diode; voltage reference; diode identification; cathode band; diode test mode -->
+
+:::plain In plain words
+Every diode is a **one-way valve** for current, tuned for a different job:
+
+- **Rectifiers** turn AC into DC.
+- **Zeners** hold a steady voltage when used backwards.
+- **LEDs** make light.
+- **Solar cells** make electricity from light.
+
+The **stripe** on the body marks the **cathode**, the side current comes out of.
+:::
 
 | Device (single PN junction) | Works in | Key fact | Uses |
 |---|---|---|---|
@@ -62,6 +94,12 @@ Pure (intrinsic) Si is a poor conductor; doping adds free carriers → conducts 
 - Multimeter **diode-test** mode: red probe on anode → Si reads **≈ 0.5–0.7 V** (the forward drop, shown in V); reversed → **OL**. Both directions OL = open (bad); both ≈ 0 = shorted (bad).
 :::
 
+<!-- page: Diode circuit calculations | rule: R3.c.vii | index: diode calculations -->
+
+:::plain In plain words
+A conducting silicon diode "eats" about **0.7 V**. Take that off the battery first, then use Ohm's law on what's left: **I = (V − 0.7) ÷ R**.
+:::
+
 ### Ex M7-1 · Diode + resistor {{check:M7-1}}
 9.0 V battery, Si diode (forward) and 1.0 kΩ in series: I = (9.0 − 0.7)/1000 = **8.3 mA**; V_R = **8.3 V**. Diode **reversed**: I ≈ **0**, V_R ≈ 0, and the diode has the **full 9.0 V** across it.
 
@@ -76,7 +114,15 @@ Pure (intrinsic) Si is a poor conductor; doping adds free carriers → conducts 
 
 <div class="src">Sources: <i>Lessons in Electric Circuits</i> Vol. III ch. 3 (rectifiers, Zener, Schottky, photodiodes, LEDs, diode meter check); onsemi 1N4001–1N4007 and 1N4148 datasheets (ratings); syllabus M7.</div>
 
-<!-- page: LEDs: polarity, V_f, resistor | rule: R3.c.vii, R-II.c.iii | index: LED; light-emitting diode; LED polarity; LED long leg; LED flat edge; LED forward voltage; LED forward voltage by colour; LED current; LED resistor; current-limiting resistor; LED resistor table; LEDs in series; LEDs in parallel; equal brightness LEDs; LED colour and wavelength; LED colour and energy; blue LED; white LED -->
+<!-- page: LEDs: polarity, V_f, resistor | rule: R3.c.vii, R-II.c.iii | index: LED; light-emitting diode; LED polarity; LED long leg; LED flat edge; LED forward voltage; LED current; LED colour and wavelength; LED colour and energy; blue LED; white LED -->
+
+:::plain In plain words
+An **LED** is a diode that **glows**.
+
+- It only lights when it's the right way round: **long leg to +**.
+- It **needs a resistor** in series, or too much current flows and it burns out.
+- Colours need different voltages: red ≈ 2 V, blue/white ≈ 3 V.
+:::
 
 :::grid2
 {{gen:svg_led}}
@@ -88,6 +134,12 @@ Pure (intrinsic) Si is a poor conductor; doping adds free carriers → conducts 
 - **Shorter wavelength → higher V_f**: V_f ≈ **1240 / λ(nm)**: red 630 nm → **1.97 V**; blue 470 nm → **2.64 V** (real blue LEDs need 3.2–4.0 V at 20 mA — Cree C503B datasheet — because of extra internal losses). {{check:M7-7}}
 - White = blue LED + yellow phosphor. Blue (InGaN): **2014 Nobel Prize**.
 :::
+:::
+
+<!-- page: LED resistor table & two-LED circuits | rule: R3.c.vii, R-II.c.iii | index: LED forward voltage by colour; LED resistor; current-limiting resistor; LED resistor table; LEDs in series; LEDs in parallel; equal brightness LEDs -->
+
+:::plain In plain words
+**Resistor recipe:** R = (battery V − LED V) ÷ current. Then pick the next **bigger** standard resistor, so the LED stays safe.
 :::
 
 ### Forward voltage & resistor (I_f = 20 mA → nearest **E12 at or above** the exact value)

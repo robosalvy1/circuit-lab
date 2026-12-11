@@ -2,6 +2,7 @@
 
 :::plain In plain words
 The test asks "who discovered…?" and "which unit is named after…?". You only need **7 people**. One hook each:
+
 - **Coulomb:** the push and pull between charges.
 - **Volta:** the first battery.
 - **Ampère:** wires carrying current push and pull on each other.
@@ -44,7 +45,7 @@ Birth order: Coulomb 1736, Volta 1745, Ampère 1775, Ohm 1789, Boole 1815, Kirch
 
 <div class="src">Sources: Encyclopaedia Britannica biographies (Coulomb, Volta, Ampère, Ohm, Boole, Kirchhoff, Hertz); syllabus M1 (docs/03-syllabus.md); BIPM SI Brochure (unit names). Rule R3.c.i lists exactly these 7.</div>
 
-<!-- page: History distractors & quick quiz | rule: R3.c.i | index: Franklin, Benjamin; Galvani, Luigi; Faraday, Michael; Tesla, Nikola; Edison, Thomas; Ørsted, Hans Christian; Maxwell, James Clerk; Joule, James; Gilbert, William; Thales; Westinghouse; war of the currents; electrode, coined by Faraday; Faraday cage -->
+<!-- page: History distractors (wrong-answer names) | rule: R3.c.i | index: Franklin, Benjamin; Galvani, Luigi; Faraday, Michael; Tesla, Nikola; Edison, Thomas; Ørsted, Hans Christian; Maxwell, James Clerk; Joule, James; Gilbert, William; Thales; Westinghouse; war of the currents; electrode, coined by Faraday; Faraday cage -->
 
 :::plain In plain words
 These people are **not** on the 2027 list, but test writers use them as **wrong answers**. If Franklin, Faraday, Tesla or Edison shows up as a choice on a question about the 7, it's probably a trap.

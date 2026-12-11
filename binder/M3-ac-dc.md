@@ -2,7 +2,9 @@
 
 :::plain In plain words
 **DC** = current flows **one way**, steady, like a river. Batteries make DC.
+
 **AC** = current **sloshes back and forth**, 60 times a second in the US. Wall outlets give AC.
+
 - AC won the power grid because its voltage is **easy to raise and lower**.
 - **High voltage** on power lines → **less current** → less energy wasted as heat.
 :::
@@ -60,6 +62,7 @@ Transformers (turns ratios), inductance, impedance, phase and 3-phase power are 
 
 :::plain In plain words
 A battery turns **chemical energy into electrical energy**.
+
 - Its voltage depends on the **chemistry** (alkaline = 1.5 V), **not its size**. A D cell has the same voltage as an AA; it just lasts longer.
 - **Series** (end to end): voltages **add**.
 - **Parallel** (side by side): same voltage, but **lasts longer**.
@@ -119,6 +122,7 @@ Count the cells and add the voltages. A cell put in **backwards** subtracts inst
 
 :::plain In plain words
 **Current** is what hurts you, not voltage. Voltage is just the push that drives current through your body.
+
 - Skin resists current. **Dry skin resists a lot**, **wet skin very little**. The same outlet can give a tiny tingle or a deadly shock.
 - Current through the **heart** is the most dangerous.
 :::
@@ -152,6 +156,7 @@ Wet skin, standing in water or on a grounded surface, long contact time, path th
 
 :::plain In plain words
 Wall wiring has 3 wires:
+
 - **Hot** (black): carries the danger.
 - **Neutral** (white): the return path.
 - **Ground** (green or bare): a safety escape route. If something leaks, current takes the ground wire and trips the breaker **instead of going through you**.

@@ -1,5 +1,12 @@
 <!-- page: KVL & KCL: rules, signs, procedure | rule: R3.c.ix (States/Nationals), R3.e.i | index: Kirchhoff's laws; KCL; Kirchhoff's current law; junction rule; node rule; KVL; Kirchhoff's voltage law; loop rule; sign conventions, KVL; conservation of charge; conservation of energy; negative current answer; mesh analysis; loop currents; nodal analysis; node voltage method; branch current method; opposing batteries -->
 
+:::plain In plain words
+Two rules that are really just common sense:
+
+- **KCL (junctions):** current that flows **in** must flow **out**, like cars at an intersection. None disappear.
+- **KVL (loops):** all the way around a loop, the voltage **ups** (batteries) equal the **downs** (resistors). It's like walking up and down hills and ending where you started.
+:::
+
 :::cols2
 ### KCL — current law (junction/node rule)
 **Σ I_in = Σ I_out** at every node. Based on **conservation of charge** (PHI 2026 Q31, Berkeley Q17).
@@ -41,6 +48,10 @@ A loop has a 9.0 V battery and three resistors. Two measured drops are 2.5 V and
 <div class="src">Sources: OpenStax <i>College Physics 2e</i> §21.3 "Kirchhoff's Rules" (sign conventions, procedure); <i>Lessons in Electric Circuits</i> Vol. I ch. 6.6–6.7 (KVL, KCL) and ch. 10 (branch current, mesh, node voltage). Rule R3.c.ix: KVL/KCL tested at States/Nationals; learned anyway (docs/00-event-brief.md).</div>
 
 <!-- page: Two-source circuit solved three ways | rule: R3.c.ix, R3.e.i | index: two-loop circuit; two-source circuit; KVL worked example; mesh current example; node voltage example; charging battery; 2 equations, circuit; multi-source circuit -->
+
+:::plain In plain words
+The same circuit, solved three ways, to show they all give the same answer. Use **node voltage** when you can: it has only **one** unknown.
+:::
 
 ```
               R1 = 4.0 Ω       node X        R2 = 2.0 Ω

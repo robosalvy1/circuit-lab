@@ -1,4 +1,12 @@
-<!-- page: Multimeter how-to | rule: R-II.b, R2.e | index: multimeter; DMM; digital multimeter; measuring voltage; measuring current; measuring resistance; continuity test; diode test mode; OL reading; over limit; range selection; autorange; meter resolution; meter accuracy; COM jack; mA jack; 10 A jack; meter fuse; negative reading; DC voltage V⎓; ammeter in series; voltmeter in parallel -->
+<!-- page: Multimeter how-to | rule: R-II.b, R2.e | index: multimeter; DMM; digital multimeter; measuring voltage; measuring current; measuring resistance; continuity test; diode test mode; COM jack; mA jack; 10 A jack; negative reading; DC voltage V⎓; ammeter in series; voltmeter in parallel -->
+
+:::plain In plain words
+A **multimeter** is 3 tools in one: a voltmeter, an ammeter and an ohmmeter. Turn the dial to what you want.
+
+- **Voltage:** probes **across** the part, circuit **on**.
+- **Current:** **break** the circuit and put the meter **in the gap**.
+- **Resistance:** circuit **off**, part taken out.
+:::
 
 | Measure | Dial | Red lead jack | Connect | Circuit | Notes |
 |---|---|---|---|---|---|
@@ -8,6 +16,12 @@
 | **Continuity** | **)))** / buzzer | VΩ | across wire/switch | **OFF** | **beep** = connected (below the meter's threshold — test yours, box below); silent = open |
 | **Diode test** | **→⊢** | VΩ | red on **anode** | **OFF** | shows forward drop: Si **≈ 0.5–0.7 V**, LED 1.6–3 V (may glow); reversed → **OL** |
 | AC voltage | V~ | VΩ | across | ON | not used in competition (no AC, R-II.d) |
+
+<!-- page: Meter readings, ranges & your meter | rule: R-II.b | index: OL reading; over limit; range selection; autorange; meter resolution; meter accuracy; meter fuse -->
+
+:::plain In plain words
+**OL** means "too big for this setting": switch to a bigger range. Always write down **every digit** and the **unit**.
+:::
 
 :::cols2
 ### Reading the display
@@ -38,7 +52,15 @@ A 9 V battery on a manual meter with ranges 2 V / 20 V / 200 V: the **20 V** ran
 
 <div class="src">Sources: Fluke "How to use a digital multimeter" (fluke.com, Basics); <i>Lessons in Electric Circuits</i> Vol. I ch. 1.3 &amp; Vol. VI ch. 2 "Basic tools and test equipment: using a multimeter"; rules R-II.b (must know breadboards and multimeters), R2.e (own basic multimeter at ES discretion).</div>
 
-<!-- page: Breadboard internal wiring | rule: R-II.b | index: breadboard; solderless breadboard; breadboard internal connections; terminal strips; power rails; split rails; center channel; DIP chip placement; jumper wires; breadboard troubleshooting; tie points -->
+<!-- page: Breadboard internal wiring | rule: R-II.b | index: breadboard; solderless breadboard; breadboard internal connections; terminal strips; power rails; split rails; center channel; DIP chip placement; jumper wires; tie points -->
+
+:::plain In plain words
+A breadboard has **hidden metal strips** inside.
+
+- Each **short column of 5 holes** is connected, so anything in the same column is touching.
+- The long **rails** along the edges are for + and −.
+- Chips sit **across the middle gap**.
+:::
 
 {{gen:svg_breadboard}}
 
@@ -58,6 +80,12 @@ A 9 V battery on a manual meter with ranges 2 V / 20 V / 200 V: the **20 V** ran
 - Continuity mode (power OFF) proves which holes connect.
 :::
 
+<!-- page: Breadboard faults | rule: R-II.b | index: breadboard troubleshooting -->
+
+:::plain In plain words
+If something doesn't work, it's almost always a **wire in the wrong hole**, a **backwards part**, or **no power** reaching it. Find your symptom below.
+:::
+
 ### Common breadboard faults
 | Symptom | Likely cause |
 |---|---|
@@ -71,6 +99,14 @@ A 9 V battery on a manual meter with ranges 2 V / 20 V / 200 V: the **20 V** ran
 <div class="src">Sources: soinc.org "2019 Circuit/Bread Board Resistors" reference (resources/official/tools/breadboard-resistors-reference-2019.pdf); SparkFun tutorial "How to Use a Breadboard" (learn.sparkfun.com); rule R-II.b.</div>
 
 <!-- page: 7400-series logic IC pinouts | rule: R3.c.viii, R-II.c.v | index: 7400 series; IC pinouts; 7400 NAND pinout; 7402 NOR pinout; 7404 inverter pinout; 7408 AND pinout; 7432 OR pinout; 7486 XOR pinout; DIP-14; pin 1 notch; Vcc pin 14; GND pin 7; 74HC vs 74LS; floating inputs; pull-down resistor; logic input switch; LED on logic output; wiring a logic circuit -->
+
+:::plain In plain words
+A logic chip holds several gates.
+
+- Find **pin 1** by the **notch or dot**, then count **counter-clockwise**.
+- Every chip here needs power: **pin 14 to +**, **pin 7 to −**.
+- **Never leave an input unplugged.** It acts randomly.
+:::
 
 {{gen:svg_ics}}
 

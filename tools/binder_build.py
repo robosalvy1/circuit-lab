@@ -49,7 +49,7 @@ SECTIONS = [
     ("HO-hands-on.md",         "LAB",   "Hands-on task cards",           "#1b5e20"),
 ]
 INDEX_FILE = "00-master-index.md"
-INDEX_ENTRIES_PER_PAGE = 172
+INDEX_ENTRIES_PER_PAGE = 134
 PAGE_MAX_IN = 10.2          # printable height on Letter with 0.4 in margins
 
 MARK = re.compile(r"^<!--\s*page:(.*?)-->\s*$", re.M)
@@ -373,7 +373,7 @@ CSS = r"""
 :root { --ink:#1d1d1f; --muted:#6b6b70; --line:#d9d9de; }
 * { box-sizing: border-box; }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { margin:0; font-family: "Liberation Sans", Arial, Helvetica, sans-serif; font-size: 10.5pt; line-height: 1.42;
+body { margin:0; font-family: "Liberation Sans", Arial, Helvetica, sans-serif; font-size: 10.2pt; line-height: 1.36;
        color:var(--ink); background:#888; }
 .page { --tint: color-mix(in srgb, var(--c) 10%, white); --tint2: color-mix(in srgb, var(--c) 22%, white);
         position: relative; width: 7.7in; min-height: 10.2in; margin: 0.3in auto; padding: 0 0.5in 0 0;
@@ -385,22 +385,22 @@ body { margin:0; font-family: "Liberation Sans", Arial, Helvetica, sans-serif; f
 @media print { body { background:#fff; } .page { margin:0; } }
 .thumb { position:absolute; right:0; width:0.36in; height:0.6in; background:var(--c); color:#fff; font-weight:700;
          font-size:9pt; writing-mode: vertical-rl; text-align:center; line-height:0.36in; border-radius:6px 0 0 6px; }
-.rh { display:flex; align-items:center; gap:0.14in; padding:0 0 8px 0; margin-bottom:12px;
+.rh { display:flex; align-items:center; gap:0.14in; padding:0 0 6px 0; margin-bottom:10px;
       border-bottom: 2px solid var(--tint2); }
 .rh .tc { background:var(--c); color:#fff; font-weight:700; padding:2px 9px; font-size:10.5pt; border-radius:5px; }
 .rh .sn { display:none; }
 .rh .pt { font-weight:700; font-size:15pt; flex:1; line-height:1.15; }
 .rh .ru { font-size:7.5pt; color:var(--muted); }
 .rh .pn { font-weight:700; font-size:15pt; color:var(--c); min-width:0.4in; text-align:right; }
-h1 { font-size:15pt; margin:6px 0 6px; } h2 { font-size:12.5pt; margin:14px 0 6px; }
-h3 { font-size:11.5pt; margin:14px 0 5px; padding-left:8px; border-left:4px solid var(--c); line-height:1.2; }
+h1 { font-size:15pt; margin:6px 0 6px; } h2 { font-size:12.5pt; margin:11px 0 5px; }
+h3 { font-size:11.5pt; margin:11px 0 4px; padding-left:8px; border-left:4px solid var(--c); line-height:1.2; }
 h4 { font-size:10.5pt; margin:8px 0 3px; color:var(--muted); }
 .keep > h3:first-child, .cols2 > .keep:first-child > h3:first-child { margin-top:2px; }
 p { margin: 3px 0 7px; } ul, ol { margin:3px 0 8px; padding-left: 1.25em; } li { margin: 0 0 3px; }
 li::marker { color: var(--c); }
 strong { font-weight:700; }
 table { border-collapse: collapse; margin: 5px 0 10px; font-size: 9.5pt; }
-th, td { border: none; border-bottom: 1px solid var(--line); padding: 3px 8px; vertical-align: top; text-align:left; }
+th, td { border: none; border-bottom: 1px solid var(--line); padding: 2px 7px; vertical-align: top; text-align:left; }
 th { background: var(--tint); font-weight:700; border-bottom: 2px solid var(--tint2); }
 tbody tr:nth-child(even) td { background:#f7f7f9; }
 table.full, .full table { width:100%; }
@@ -414,7 +414,7 @@ pre { font-family: "Liberation Mono", "Courier New", monospace; font-size: 8.5pt
 .box, .warn, .ex, .bg, .note { border:none; border-radius:8px; padding:8px 12px; margin:8px 0 10px; break-inside: avoid; }
 .box { background: var(--tint); }
 .plain { background:#eaf4fc; border-left:6px solid #3a86c8; border-radius:0 10px 10px 0; padding:9px 14px;
-         margin:2px 0 12px; font-size:10.5pt; line-height:1.45; break-inside: avoid; }
+         margin:0 0 10px; font-size:10.2pt; line-height:1.4; break-inside: avoid; }
 .plain .bt { color:#1f5f99; font-size:10.5pt; }
 .plain .bt::before { content:"💡 "; }
 .plain p { margin:2px 0 5px; } .plain ul { margin:2px 0 4px; } .plain > :last-child { margin-bottom:0; }
@@ -447,7 +447,7 @@ svg { max-width: 100%; } svg text { font-family: "Liberation Sans", Arial, sans-
 .bin { font-family: "Liberation Mono", monospace; font-size: 7.9pt; line-height: 1.5; }
 .bin td { padding: 0 2px; white-space: nowrap; border-bottom:none; } .bin td.d { font-weight:700; text-align:right; border-left:2px solid var(--tint2); }
 .bin tr:nth-child(4n) td { border-bottom: 1.5px solid var(--line); }
-.cover h1 { font-size: 28pt; margin-top: 0.4in; }
+.cover h1 { font-size: 28pt; margin-top: 0.2in; } .cover table { font-size: 9pt; }
 """
 
 JS = r"""

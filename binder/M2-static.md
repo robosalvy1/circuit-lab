@@ -2,6 +2,7 @@
 
 :::plain In plain words
 Everything is made of atoms. Atoms have **+ protons** stuck in the middle and **− electrons** that can move.
+
 - **Static charge** means electrons moved from one thing to another.
 - **Gained** electrons → **negative**. **Lost** electrons → **positive**.
 - Like charges **push apart**, opposite charges **pull together**, like magnets.
@@ -43,6 +44,7 @@ In a conductor at rest (electrostatic equilibrium): **E = 0 inside**, excess cha
 
 :::plain In plain words
 When you rub two different materials, one **steals electrons** from the other. This list ranks who steals best.
+
 - The one **lower** on the list grabs electrons and becomes **−**.
 - The one **higher** on the list becomes **+**.
 - **Example:** rub a balloon on your hair. The balloon grabs electrons (−). Your hair is left + and stands up.
@@ -67,10 +69,11 @@ A balloon gains 5.0×10¹² electrons. Q = n·e = 5.0×10¹² × 1.602×10⁻¹�
 
 <div class="src">Sources: OpenStax <i>College Physics 2e</i> §18.1–18.3 (charge, conductors, induction, polarization); triboelectric series: AlphaLab Inc. (Bill Lee) TriboElectric Series table, trifield.com (charge affinity, nC/J)</div>
 
-<!-- page: Coulomb's law & electric field | rule: R3.c.ii, R3.e.ii | index: Coulomb's law; electric force; inverse-square law; superposition of forces; net force, charges in a line; net force, charges at right angles; electric field; field lines; field direction; field of a point charge; force on a charge in a field; Newton's third law, charges; equipotential lines -->
+<!-- page: Coulomb's law & electric field | rule: R3.c.ii, R3.e.ii | index: Coulomb's law; electric force; inverse-square law; electric field; field lines; field direction; field of a point charge; force on a charge in a field; Newton's third law, charges; equipotential lines -->
 
 :::plain In plain words
 Two charges push or pull on each other with a force.
+
 - **Bigger charges** → stronger force.
 - **Farther apart** → MUCH weaker. Twice as far → **¼** the force, because distance gets squared.
 - The **electric field** is a "push map" around a charge. Its arrows point **away from +** and **toward −**.
@@ -106,6 +109,12 @@ Two charges push or pull on each other with a force.
 Field at point P from charge Q: draw the line from Q to P. **+Q → arrow points away from Q** (continuing past P). **−Q → arrow points back toward Q.** Berkeley 2026 Q7: negative charge at origin, field in quadrant II points toward origin = **right and down**.
 :::
 
+<!-- page: Coulomb's law: worked examples | rule: R3.c.ii, R3.e.ii | index: superposition of forces; net force, charges in a line; net force, charges at right angles -->
+
+:::plain In plain words
+For several charges, find **each push or pull on its own**, then add them. Same direction → add. Opposite directions → subtract. At right angles → use √(x² + y²).
+:::
+
 ### Ex M2-2 · Two charges {{check:M2-2}}
 q₁ = +6.0 µC and q₂ = −7.0 µC are 0.50 m apart.
 F = 8.99×10⁹ × (6.0×10⁻⁶)(7.0×10⁻⁶) / 0.50² = **1.51 N**, **attractive** (opposite signs). With k = 9×10⁹ → **1.512 N** (BullSO 2026 Q11 lists "−1.512, attractive").
@@ -130,6 +139,7 @@ Net = √(0.20² + 0.20²) = **0.28 N**, pointing **right and down** (quadrant I
 
 :::plain In plain words
 Static builds up when charge has nowhere to go, like in dry air or on insulators.
+
 - **Dangerous** when a **spark** could light **fuel or dust**, or zap a computer chip.
 - **Fix:** give the charge a path away: **grounding** (a wire to the Earth), **bonding** (wire things together), or **humid air**.
 - **Lightning** is giant static: huge voltage and huge current.

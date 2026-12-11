@@ -13,7 +13,7 @@ calculators, and optionally your own multimeter.
 > junctions/diodes/LEDs** are in. Older tests and notes are only partly usable. See
 > [`docs/02-rule-changes-2026-to-2027.md`](docs/02-rule-changes-2026-to-2027.md).
 
-> 📘 **Finished binder (PDF, 58 pages, print single-sided at 100 %):**
+> 📘 **Finished binder (PDF, 83 pages, easy-focus design with "In plain words" boxes; print single-sided at 100 %):**
 > [**Circuit-Lab-B-Binder-HUSO-2027.pdf**](Circuit-Lab-B-Binder-HUSO-2027.pdf) ·
 > [direct download](https://github.com/robosalvy1/circuit-lab/raw/main/Circuit-Lab-B-Binder-HUSO-2027.pdf) ·
 > how to print, tab and test it: [`binder/README.md`](binder/README.md)

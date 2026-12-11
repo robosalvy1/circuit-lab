@@ -1,5 +1,13 @@
 <!-- page: Switch types: poles, throws, NO/NC | rule: R3.c.vi | index: switches; switch types; SPST; SPDT; DPST; DPDT; poles and throws; normally open (NO); normally closed (NC); momentary switch; maintained switch; push button; toggle switch; slide switch; rocker switch; DIP switch; rotary switch; limit switch; reed switch; break-before-make; contact rating; COM terminal -->
 
+:::plain In plain words
+A switch opens or closes a path.
+
+- **Poles** = how many separate circuits it controls.
+- **Throws** = how many places each one can connect to.
+- **SPST** = simple on/off. **SPDT** = one input, choose between two outputs, like a railroad track switch.
+:::
+
 {{gen:svg_switches}}
 
 :::cols2
@@ -34,6 +42,13 @@
 
 <!-- page: 3-way & 4-way switch wiring | rule: R3.c.vi, R-II.c.vii | index: 3-way switch; three-way switch; 4-way switch; four-way switch; travelers; staircase switch; hallway light; 3-way switch logic, XOR; 3-way switch truth table; control light from two places -->
 
+:::plain In plain words
+A **3-way** setup lets **two switches** control **one light**, like at the top and bottom of the stairs.
+
+- Flipping **either** switch always changes the light.
+- The light is on when both switches point to the **same** traveler wire.
+:::
+
 {{gen:svg_threeway}}
 
 :::cols2
@@ -61,6 +76,12 @@ Each 4-way (DPDT) is wired between the travelers. Position 1 passes them straigh
 <div class="src">Sources: <i>Lessons in Electric Circuits</i> Vol. IV ch. 4 & Vol. I ch. 5; rule R-II.c.vii (wire a 3-way switch using SPDT switches); truth table checked by tools/binder_checks.py (circuit path simulation).</div>
 
 <!-- page: Relays, fuses, breakers, GFCI, AFCI | rule: R3.c.vi | index: relay; relay contacts COM NO NC; flyback diode; solid-state relay; fuse; fast-blow fuse; slow-blow fuse; time-delay fuse; fuse rating; circuit breaker; thermal breaker; magnetic breaker; GFCI; ground fault circuit interrupter; ground fault; AFCI; arc fault; surge protector; fuse vs breaker vs GFCI; overcurrent protection; wire gauge ampacity; tripping -->
+
+:::plain In plain words
+- **Fuses and breakers** protect the **wires** from too much current, which could start a fire. A fuse melts once; a breaker can be reset.
+- A **GFCI** protects **people**: it trips when even a tiny bit of current leaks where it shouldn't, like through you.
+- A **relay** is a switch flipped by an electromagnet, so a small current can control a big one.
+:::
 
 ### Fuse vs breaker vs GFCI vs AFCI
 | | **Fuse** | **Circuit breaker** | **GFCI** | **AFCI** |
@@ -90,6 +111,12 @@ Each 4-way (DPDT) is wired between the travelers. Position 1 passes them straigh
 - **Flyback diode** across the coil (reverse-biased) absorbs the **voltage spike** when the coil is switched off, protecting the driver (M7).
 - **Solid-state relay** (SSR): no moving parts, silent, fast.
 - Relays were the first digital logic (Shannon 1937, M1).
+:::
+
+<!-- page: Fuse & breaker calculations | rule: R3.c.vi -->
+
+:::plain In plain words
+**Will it blow?** Find the current with **I = P ÷ V** and compare it to the rating. Only **more than** the rating trips it.
 :::
 
 ### Ex M6-2 · Will the fuse blow? (PHI 2026 Q29) {{check:M6-2}}

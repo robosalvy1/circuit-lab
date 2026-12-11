@@ -88,7 +88,7 @@ WS-9 monitoring (weekly, independent)
 - **Done when:** all 8 procedures exist and each has been dry-run by a human at least once (record the date in the
   file).
 
-## WS-6 · Competition binder  ✅ (v1 built 2026-12-10; human print + lookup test pending)
+## WS-6 · Competition binder  ✅ (v1 built 2026-12-10; v2 easy-focus redesign + "In plain words" boxes 2026-12-11, 83 pages; human print + lookup test pending)
 
 - **Why:** unlimited notes are allowed (R2.c), so a fast, well-indexed binder is worth points.
 - **Inputs:** WS-2 notes, WS-3 hardest questions as worked examples, lookup tables.

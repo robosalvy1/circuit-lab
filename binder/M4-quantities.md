@@ -1,4 +1,14 @@
-<!-- page: Charge, current, voltage, resistance, resistivity | rule: R3.c.iv | index: current, definition; voltage, definition; resistance, definition; conventional current; electron flow; EMF; potential difference; resistivity; resistivity table; wire resistance; wire length and area; wire gauge; temperature and resistance; Ohm's law; ohmic vs non-ohmic; I–V graph; superconductor; drift of electrons; conductance -->
+<!-- page: Charge, current, voltage, resistance, resistivity | rule: R3.c.iv | index: current, definition; voltage, definition; resistance, definition; conventional current; electron flow; EMF; potential difference; Ohm's law; ohmic vs non-ohmic; I–V graph; drift of electrons; conductance -->
+
+:::plain In plain words
+Think of a circuit like **water in pipes**:
+
+- **Voltage** = the push (water pressure).
+- **Current** = how much flows past each second.
+- **Resistance** = how narrow the pipe is.
+
+**Ohm's law V = I × R** ties them together. More push → more flow. Narrower pipe → less flow.
+:::
 
 :::cols2
 ### Definitions
@@ -19,6 +29,15 @@
 - I vs V graph: **slope = 1/R** (steeper = smaller R).
 - V vs I graph: **slope = R**.
 - **Non-ohmic:** diode/LED (no current until ~0.7 V / V_f, M7); **light-bulb filament** (R rises as it heats → curve bends); thermistor; LDR.
+:::
+
+<!-- page: Resistivity & wire resistance | rule: R3.c.iv | index: resistivity; resistivity table; wire resistance; wire length and area; wire gauge; temperature and resistance; superconductor -->
+
+:::plain In plain words
+Some materials let current through easily (copper), others barely (rubber). That is **resistivity**.
+
+- A **longer** wire has more resistance: a longer pipe.
+- A **thicker** wire has less: a wider pipe.
 :::
 
 ### Resistivity: **R = ρ·L/A**
@@ -53,6 +72,14 @@ Length ×3, area ×½ → R × 3 ÷ ½ = **6R** (BullSO 2026 Q9). Same wire, dia
 <div class="src">Sources: OpenStax <i>College Physics 2e</i> §20.1 (current, drift), §20.2 (Ohm's law, ohmic vs non-ohmic), §20.3 Table 20.1 (resistivities; other tables give Cu = 1.68×10⁻⁸); <i>Lessons in Electric Circuits</i> Vol. I ch. 2 & 12 (wire gauge, temperature coefficient).</div>
 
 <!-- page: Power, energy, cost, battery capacity | rule: R3.c.iv | index: power; energy; kilowatt-hour; electricity cost; battery capacity; mAh; watt-hours; battery runtime; efficiency; power rating of appliances; heater calculation; bulb resistance from rating; joule heating; power wheel -->
+
+:::plain In plain words
+**Power** = how **fast** energy is used, in watts. A 100 W bulb uses energy twice as fast as a 50 W bulb.
+
+- **Energy = power × time.**
+- The electric bill counts energy in **kWh**: 1000 W running for 1 hour.
+- A battery's **mAh** = how much charge it holds. More mAh → lasts longer.
+:::
 
 :::cols2
 ### Power = rate of energy use
@@ -95,6 +122,15 @@ A charger draws 12 W from the wall and delivers 10 W to the phone: η = 10/12 = 
 <div class="src">Sources: OpenStax <i>College Physics 2e</i> §20.4 "Electric Power and Energy" (P = IV = I²R = V²/R; kWh cost examples); Battery University BU-402 (capacity, Wh). Typical wattages: US DOE Energy Saver, "Estimating Appliance and Home Electronic Energy Use" (energy.gov) and Virginia Tech Extension BSE-301.</div>
 
 <!-- page: Ratio questions & ranking power | rule: R3.c.iv | index: ratio questions, power; doubling voltage; halving resistance; bulb brightness ranking; ranking power; which formula to use; proportional reasoning, circuits; I–V graph, reading slope -->
+
+:::plain In plain words
+"What if it doubles?" questions:
+
+1. Pick the formula with the thing that **changes** and the thing that **stays the same**.
+2. Multiply by the change.
+
+**Brightness = power.** In **series**, the **bigger** resistor glows brighter. In **parallel**, the **smaller** one does.
+:::
 
 ### "What happens if…" — the fast table (resistance constant unless stated)
 | Change | I | P | Reason |

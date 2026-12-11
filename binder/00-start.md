@@ -31,7 +31,7 @@
 **NOT tested:** capacitance, inductance, magnetism (incl. field around a wire — clarification 10/28/2026), transistors, op-amps, Thévenin/Norton, sequential logic/flip-flops/clocks, AC circuit theory, frequency analysis, 3-phase, oscilloscopes, trig, calculus, matrices, negative binary. Max **2** simultaneous equations. If a question seems to need these, re-read it — there is a simpler way.
 :::
 
-**Conventions in this binder:** ✔ verified ID = the worked example was recomputed by `tools/binder_checks.py` when the binder was built. ⚠️ = could not be fully verified; trust the measurement or the question's given data over the binder. Sources are listed at the bottom of pages.
+**Conventions in this binder:** 💡 **In plain words** (blue box at the top of each page) = the simple explanation, so read it first. ✔ verified ID = the worked example was recomputed by `tools/binder_checks.py` when the binder was built. ⚠️ = could not be fully verified; trust the measurement or the question's given data over the binder. Sources are listed at the bottom of pages.
 
 <!-- page: Test-day strategy | rule: R2, R3.b, R4 | index: strategy, test-day; partner roles; time plan; answer checklist; units checklist; sig figs checklist; tiebreakers -->
 

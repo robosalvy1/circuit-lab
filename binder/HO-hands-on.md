@@ -1,5 +1,9 @@
 <!-- page: LAB 1 · Mystery resistor (voltage only) | rule: R-II.c.i | index: mystery resistor; unknown resistor; voltage-only measurement; LAB 1; series reference resistor; ratio method, resistor -->
 
+:::plain In plain words
+Two resistors in series carry the **same current**, so the **bigger resistor gets the bigger share of the voltage**. Measure both voltages. The mystery resistor = the known one × the voltage ratio.
+:::
+
 **Task:** find R_x using **only voltage measurements** (no ohmmeter, no ammeter).
 
 :::cols2
@@ -42,6 +46,10 @@ R_k = 470 Ω, V_s = 5.00 V, V_k = 1.62 V → V_x = 5.00 − 1.62 = **3.38 V** �
 
 <!-- page: LAB 2 · Power supplied to a circuit | rule: R-II.c.ii | index: power supplied; measuring power; LAB 2; sense resistor; ammeter method; power check -->
 
+:::plain In plain words
+**Power = voltage × current.** Measure the battery's real voltage and the total current, then multiply. **Check:** the parts' powers should add up to the same number.
+:::
+
 **Task:** find the power the source delivers to a circuit.
 
 :::cols2
@@ -83,6 +91,10 @@ Measured V_s = 8.74 V (label says 9 V) and I = 23.6 mA (meter in series): **P = 
 
 <!-- page: LAB 3 · Two LEDs equally bright | rule: R-II.c.iii | index: LEDs equally bright; equal brightness; LAB 3; LEDs in series; LED current sharing -->
 
+:::plain In plain words
+LED brightness depends on **current**. Put both LEDs **in a line (series)**. With only one path, they must get the **same current**, so they glow the same.
+:::
+
 **Task:** with wires, batteries, resistors and 2 LEDs, make the LEDs **equally bright**.
 
 :::cols2
@@ -117,6 +129,10 @@ Measured V_s = 8.74 V (label says 9 V) and I = 23.6 mA (meter in series): **P = 
 :::
 
 <!-- page: LAB 4 · USB charger label & charge time | rule: R-II.c.iv | index: USB charger; charger label; USB power delivery; USB-PD; USB output power levels; charge time; LAB 4; power bank; mAh vs Wh; 5V 2A; label symbols input output; charging efficiency -->
+
+:::plain In plain words
+The label gives volts and amps. **Watts = volts × amps.** Charge time ≈ how much the battery holds ÷ how fast the charger fills it.
+:::
 
 **Task:** read a USB charger label, list its output power levels, calculate a charge time.
 
@@ -161,6 +177,10 @@ Phone battery 4500 mAh, 3.85 V: E = 3.85 × 4.500 = **17.3 Wh**.
 
 <!-- page: LAB 5 · Logic circuit from a truth table | rule: R-II.c.v | index: logic circuit from truth table; building logic circuits; LAB 5; XOR from NAND wiring; 7400 wiring example; testing logic circuits -->
 
+:::plain In plain words
+Turn the truth table into gates: find the rows that give 1, build them, then test **every row** with the LED.
+:::
+
 **Task:** build a gate circuit that matches a given truth table.
 
 :::cols2
@@ -184,6 +204,12 @@ Floating inputs; chip backwards; 7402 pin order; forgetting chip power; LED back
 | 1 | 0 | 1 | 1 | 0 | 1 | **1** |
 | 1 | 1 | 0 | 0 | 1 | 1 | **0** |
 **Pin plan (7400):** A → pins 1 & 4; B → pins 2 & 9; gate 1 output **pin 3 (N)** → pins 5 & 10; gate 2 out **pin 6 (P)** → pin 12; gate 3 out **pin 8 (Q)** → pin 13; **Y = pin 11** → LED. Pin 14 +5 V, pin 7 GND.
+
+<!-- page: LAB 5b · Name any 2-input truth table + observation table | rule: R-II.c.v -->
+
+:::plain In plain words
+Read your output column top to bottom (for AB = 00, 01, 10, 11) and find it below to see which gate it is.
+:::
 
 ### Recognize any 2-input truth table (all 16) {{check:LAB-5T}}
 | Y for AB = 00 01 10 11 | Expression | Build |
@@ -215,6 +241,13 @@ Floating inputs; chip backwards; 7402 pin order; forgetting chip power; LED back
 
 
 <!-- page: LAB 6 · Troubleshoot a faulty circuit | rule: R-II.c.vi | index: troubleshooting; faulty circuit; finding faults; LAB 6; open fault; short fault; node voltage tracing; half-splitting -->
+
+:::plain In plain words
+Be a detective. Check the obvious stuff first, then measure voltages step by step from + to −.
+
+- **Full voltage** across one part, ~0 across the others → that part is **open** (broken path).
+- **Zero** across a part that should have some → that part is **shorted**.
+:::
 
 **Task:** find (and usually fix and explain) what's wrong with a circuit.
 
@@ -253,6 +286,15 @@ Floating inputs; chip backwards; 7402 pin order; forgetting chip power; LED back
 
 <!-- page: LAB 7 · 3-way switch with SPDT switches | rule: R-II.c.vii | index: 3-way switch, building; wiring SPDT switches; LAB 7; identify SPDT common pin; travelers, wiring -->
 
+:::plain In plain words
+Two switches, one light, like on a staircase.
+
+1. Find each switch's middle (**COM**) pin first.
+2. Battery + → COM of switch 1.
+3. Wire switch 1's two outer pins to switch 2's two outer pins.
+4. COM of switch 2 → LED → resistor → battery −.
+:::
+
 **Task:** wire a lamp/LED so **either of two SPDT switches** turns it on or off. (Diagram: M6 "3-way & 4-way" page.)
 
 :::cols2
@@ -285,6 +327,14 @@ Wiring the battery to an **outer** pin of SW1: the lamp then works only with SW1
 :::
 
 <!-- page: LAB 8 · Build a specified equivalent resistance | rule: R-II.c.viii | index: build an equivalent resistance; specified resistance; LAB 8; resistor network design; using all resistors; target resistance; R_eq search -->
+
+:::plain In plain words
+A puzzle: combine resistors to hit a target.
+
+- **Series** adds up (bigger).
+- **Parallel** gives less than the smallest.
+- Try combinations on paper, then **measure** with the ohmmeter to prove it.
+:::
 
 **Task:** connect given resistors so the network between two terminals equals a target R.
 
