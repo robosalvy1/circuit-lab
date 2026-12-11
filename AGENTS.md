@@ -33,8 +33,9 @@ Also useful: [`docs/02-rule-changes-2026-to-2027.md`](docs/02-rule-changes-2026-
 6. **Follow the formats.** Notes: [`notes/README.md`](notes/README.md). Questions:
    [`question-bank/README.md`](question-bank/README.md). Hands-on: [`hands-on/README.md`](hands-on/README.md).
    Logs: [`practice-log/README.md`](practice-log/README.md).
-7. **Keep the repo private.** It contains copyrighted tests and rules shared for team study. Never change its
-   visibility, and never paste copyrighted material into public places.
+7. **Repo visibility is the owner's choice.** The repo may be public or private; the owner decides. Note that
+   `resources/` may contain copyrighted tests and rules shared for team study — do not paste copyrighted material
+   from `resources/` into other public places.
 8. **Don't bypass site protections.** scioly.org blocks bots. Leave it for humans.
 9. **Update the board.** When you start or finish a workstream (or a slice of one), update its status in
    `docs/06-agent-workstreams.md` in the same commit.
