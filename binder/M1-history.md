@@ -1,4 +1,17 @@
-<!-- page: History one-pager: the 7 tested scientists | rule: R3.c.i | index: history; Ampère, André-Marie; Coulomb, Charles-Augustin de; Kirchhoff, Gustav; Volta, Alessandro; Ohm, Georg Simon; Hertz, Heinrich; Boole, George; voltaic pile; torsion balance; Newton of electricity; Laws of Thought; Die galvanische Kette; electromagnetic waves, discovery; photoelectric effect; Galvani vs Volta; Shannon, Claude; spectroscopy; black body -->
+<!-- page: History one-pager: the 7 tested scientists | rule: R3.c.i | index: history; Ampère, André-Marie; Coulomb, Charles-Augustin de; Volta, Alessandro; Ohm, Georg Simon; voltaic pile; torsion balance; Newton of electricity; Die galvanische Kette; Galvani vs Volta -->
+
+:::plain In plain words
+The test asks "who discovered…?" and "which unit is named after…?". You only need **7 people**. One hook each:
+- **Coulomb:** the push and pull between charges.
+- **Volta:** the first battery.
+- **Ampère:** wires carrying current push and pull on each other.
+- **Ohm:** V = I·R.
+- **Kirchhoff:** the loop and junction rules.
+- **Boole:** logic using only 1 and 0.
+- **Hertz:** made the first radio waves.
+
+Five of them have a unit named after them: **C, V, A, Ω, Hz**.
+:::
 
 | Scientist | Life · Nationality | Key discovery (year) | Unit / law | Famous facts (common test hooks) |
 |---|---|---|---|---|
@@ -6,6 +19,14 @@
 | **Alessandro VOLTA** | **1745–1827** · **Italian** (Como) | **Voltaic pile (1800)** — first **battery** / steady current source: stacked zinc + copper (or silver) discs with brine-soaked cloth/cardboard | **volt (V)** | Argued with **Luigi Galvani** about "animal electricity" (frog legs): Volta said the metals made the current. Improved the **electrophorus** (1775); discovered/isolated **methane** (1776–78). Made a **count by Napoleon** (1810). |
 | **André-Marie AMPÈRE** | **1775–1836** · **French** (Lyon) | **1820:** current-carrying wires exert forces — parallel currents **attract**, opposite currents **repel**; founded **electrodynamics** (coined the word) | **ampere (A)** — SI base unit; **Ampère's law** | Called **"the Newton of electricity"** by **James Clerk Maxwell**. Mostly **self-taught**; father executed in the French Revolution (1793). Coined "solenoid". Built on **Ørsted's** 1820 compass discovery. |
 | **Georg Simon OHM** | **1789–1854** · **German** (Erlangen, Bavaria) | **Ohm's law** V = IR, published **1827** in *Die galvanische Kette, mathematisch bearbeitet* ("The Galvanic Circuit Investigated Mathematically") | **ohm (Ω)**; **mho (℧)** = ohm backwards (now siemens) | A **school teacher**; work was first **poorly received** in Germany; later won the Royal Society's **Copley Medal (1841)**. |
+<!-- page: History one-pager (2/2): Boole, Kirchhoff, Hertz | rule: R3.c.i | index: Boole, George; Laws of Thought; Kirchhoff, Gustav; Hertz, Heinrich; electromagnetic waves, discovery; photoelectric effect; Shannon, Claude; spectroscopy; black body -->
+
+:::plain In plain words
+**Boole → computers:** in 1937 **Shannon** showed Boole's 1-and-0 logic works with switches. That is how every computer works today.
+:::
+
+| Scientist | Life · Nationality | Key discovery (year) | Unit / law | Famous facts (common test hooks) |
+|---|---|---|---|---|
 | **George BOOLE** | **1815–1864** · **English** (Lincoln); professor in **Cork, Ireland** | **Boolean algebra**: logic as algebra with 0/1, AND, OR, NOT — *The Mathematical Analysis of Logic* (**1847**) and *An Investigation of the Laws of Thought* (**1854**) | none (Boolean logic, "Boolean") | **Self-taught**; first math professor at **Queen's College Cork** (1849). **Claude Shannon** (MIT thesis, **1937**) showed Boolean algebra describes **switching/relay circuits** → basis of all digital logic & computers. |
 | **Gustav KIRCHHOFF** | **1824–1887** · **German** (Königsberg, Prussia) | **Circuit laws (1845)** — current law **KCL** (junctions) & voltage law **KVL** (loops) — written while still a **student** (age ~21) | **Kirchhoff's laws** (no unit) | With **Robert Bunsen**: **spectroscopy** (1859–60), discovered **cesium** and **rubidium**; laws of thermal radiation; coined **"black body"** (1862). |
 | **Heinrich HERTZ** | **1857–1894** · **German** (Hamburg) | **1886–1889:** first to **generate and detect electromagnetic (radio) waves** (spark-gap transmitter + loop receiver), proving **Maxwell's** theory; noticed the **photoelectric effect (1887)** | **hertz (Hz)** = cycles per second (frequency) | Died young (**36**). Showed radio waves reflect, refract, and travel at the speed of light. His work led to radio (Marconi). |
@@ -23,7 +44,11 @@ Birth order: Coulomb 1736, Volta 1745, Ampère 1775, Ohm 1789, Boole 1815, Kirch
 
 <div class="src">Sources: Encyclopaedia Britannica biographies (Coulomb, Volta, Ampère, Ohm, Boole, Kirchhoff, Hertz); syllabus M1 (docs/03-syllabus.md); BIPM SI Brochure (unit names). Rule R3.c.i lists exactly these 7.</div>
 
-<!-- page: History distractors & quick quiz | rule: R3.c.i | index: Franklin, Benjamin; Galvani, Luigi; Faraday, Michael; Tesla, Nikola; Edison, Thomas; Ørsted, Hans Christian; Maxwell, James Clerk; Joule, James; Gilbert, William; Thales; Westinghouse; war of the currents; electrode, coined by Faraday; Faraday cage; who invented the battery -->
+<!-- page: History distractors & quick quiz | rule: R3.c.i | index: Franklin, Benjamin; Galvani, Luigi; Faraday, Michael; Tesla, Nikola; Edison, Thomas; Ørsted, Hans Christian; Maxwell, James Clerk; Joule, James; Gilbert, William; Thales; Westinghouse; war of the currents; electrode, coined by Faraday; Faraday cage -->
+
+:::plain In plain words
+These people are **not** on the 2027 list, but test writers use them as **wrong answers**. If Franklin, Faraday, Tesla or Edison shows up as a choice on a question about the 7, it's probably a trap.
+:::
 
 **Not tested as subjects in 2027** (Tesla and Faraday were removed), but they show up as **wrong answer choices**. Know them so you can eliminate them.
 
@@ -44,6 +69,12 @@ Birth order: Coulomb 1736, Volta 1745, Ampère 1775, Ohm 1789, Boole 1815, Kirch
 | George Westinghouse | 1846–1914 · American | Backed **AC** with Tesla's patents (War of the Currents — AC side) |
 | Nikola Tesla | 1856–1943 · Serbian-American | **AC induction motor, polyphase AC**; unit tesla (magnetic) |
 | Claude Shannon | 1916–2001 · American | 1937 thesis: **Boole's algebra → switching circuits**; "father of information theory" |
+
+<!-- page: History quick quiz | rule: R3.c.i | index: who invented the battery -->
+
+:::plain In plain words
+Cover the right column with your hand and say each answer out loud. If you get **9/9 twice**, you're done with history.
+:::
 
 :::box 30-second self-quiz (cover the right column)
 | Question | Answer |

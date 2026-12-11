@@ -1,5 +1,12 @@
 <!-- page: Schematic symbol chart | rule: R3.c.v | index: schematic symbols; symbols, circuit; circuit diagram; resistor symbol; battery symbol; cell symbol; lamp symbol; fuse symbol; switch symbol; diode symbol; LED symbol; Zener symbol; ground symbol; voltmeter symbol; ammeter symbol; potentiometer symbol; rheostat; relay symbol; thermistor symbol; LDR symbol; wires crossing vs joined; junction dot -->
 
+:::plain In plain words
+A **schematic** is a map of a circuit drawn with symbols instead of pictures. Lines are wires.
+- A **dot** where lines meet → they're **connected**.
+- Lines that cross with **no dot** → **not** connected.
+- The test can ask you to name any symbol on this page.
+:::
+
 {{gen:svg_symbols}}
 
 ### Reading schematics
@@ -13,6 +20,12 @@
 <div class="src">Sources: IEEE Std 315 / IEC 60617 graphical symbols; <i>Lessons in Electric Circuits</i> Vol. I ch. 1 & 5; BullSO 2026 Part II Q1 (name the component).</div>
 
 <!-- page: Series & parallel rules, dividers | rule: R3.c.v | index: series circuit; parallel circuit; equivalent resistance; R_eq; product over sum; voltage divider; current divider; series rules; parallel rules; combination circuit, procedure; voltage divider design; Christmas lights -->
+
+:::plain In plain words
+**Series** = one path, like a one-lane road. The **same current** goes through everything, and the voltage gets **shared**.
+**Parallel** = paths side by side, like lanes on a highway. Every lane gets the **same voltage**, and the current **splits**.
+- Adding a parallel path always makes the total resistance **smaller**: more lanes, easier traffic.
+:::
 
 | | **SERIES** (one path) | **PARALLEL** (several paths, same two nodes) |
 |---|---|---|
@@ -56,6 +69,15 @@ Make 3.0 V from 9.0 V: R₂/R₁ = 3.0/6.0 = ½ → **R₁ = 2.0 kΩ (top), R₂
 
 <!-- page: Worked combination circuits (full V, I, P tables) | rule: R3.c.v | index: combination circuit, worked example; series-parallel example; V I P table; power in each resistor; total power check -->
 
+:::plain In plain words
+Big circuits are just small series and parallel pieces.
+1. **Squash** them into one resistor, step by step.
+2. Find the total current.
+3. **Un-squash** to find each part.
+
+**Check:** the voltages around any loop add up to the battery.
+:::
+
 ### Ex M5-4 · Series + parallel (PHI 2026 Q1–3) {{check:M5-4}}
 ```
   +12 V ──[ A 4 Ω ]──┬──[ B 6 Ω ]──┬── back to −
@@ -95,6 +117,10 @@ Resistors 1, 2, 3, 4, 5 Ω; use exactly 3. **Minimum** = the 3 smallest all in *
 
 <!-- page: Equivalent-resistance lookup tables | rule: R3.c.v, R-II.c.viii | index: equivalent resistance table; parallel resistance table; R1 parallel R2 table; identical resistors, all combinations; combinations of equal resistors; building a resistance; quick R_eq shortcuts -->
 
+:::plain In plain words
+Don't calculate if you can **look it up**. Find your two resistors as a row and a column. The box where they meet is the value of the two in parallel.
+:::
+
 ### R₁ ‖ R₂ (Ω; k = ×1000) — row ‖ column
 {{gen:parallel}}
 
@@ -113,7 +139,13 @@ Example: three 1 kΩ → 333 Ω, 667 Ω, 1.5 kΩ, 3 kΩ. Four 100 Ω can make 25
 
 <div class="src">Tables generated and checked by tools/binder_gen.py (exact fractions for identical-resistor networks; 3 sig figs for the grid).</div>
 
-<!-- page: Resistor colour code, E-series, markings | rule: R3.c.v | index: resistor color code; colour code; 4-band resistor; 5-band resistor; tolerance; tolerance band; E12 values; E24 values; standard resistor values; SMD resistor code; 4R7 notation; resistor mnemonic; power rating, resistor; reading resistor bands -->
+<!-- page: Resistor colour code, E-series, markings | rule: R3.c.v | index: resistor color code; colour code; 4-band resistor; 5-band resistor; tolerance; tolerance band; resistor mnemonic; reading resistor bands -->
+
+:::plain In plain words
+The stripes are a **number code**. Each colour is a digit: black 0, brown 1, red 2 … white 9.
+- **First stripes** = the digits. **Next stripe** = how many zeros. **Last stripe** (gold/silver) = how accurate.
+- **Example:** yellow-violet-red = 4, 7, then 2 zeros = **4700 Ω**.
+:::
 
 {{gen:colorcode}}
 
@@ -137,6 +169,12 @@ Example: three 1 kΩ → 333 Ω, 667 Ω, 1.5 kΩ, 3 kΩ. Four 100 Ω can make 25
 | green blue gold gold | 5 6 ×0.1 ±5 % | **5.6 Ω** | 5.32 – 5.88 Ω |
 | To make **680 Ω** (4-band, 5 %) | 6 8 ×10 | **blue grey brown gold** | |
 
+<!-- page: Standard values & resistor markings | rule: R3.c.v | index: E12 values; E24 values; standard resistor values; SMD resistor code; 4R7 notation; power rating, resistor -->
+
+:::plain In plain words
+Resistors only come in **certain values** (10, 12, 15, 18, 22…). If a task asks for 300 Ω, pick the closest one you have, or combine two.
+:::
+
 ### Standard values
 {{gen:eseries}}
 E12 is what kits contain (10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82 Ω and ×10ⁿ). **SMD 3-digit code:** "472" = 47 × 10² = 4.7 kΩ; "100" = 10 Ω; "4R7" = 4.7 Ω (R = decimal point); "1K5" = 1.5 kΩ.
@@ -145,6 +183,12 @@ E12 is what kits contain (10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82 Ω and 
 <div class="src">Sources: IEC 60062:2016 (colour code, letter-code "4R7"); IEC 60063 (E-series values); <i>Lessons in Electric Circuits</i> Vol. V ch. 2 "Resistor colour codes".</div>
 
 <!-- page: Open & short circuits, bulb brightness | rule: R3.c.v | index: open circuit; short circuit; bulb brightness; bulb burns out; switch closing effects; predicting brightness; dead battery short; fuse and short circuit; continuity -->
+
+:::plain In plain words
+- **Open** = a **gap** in the path, like a broken bridge. **No current** gets through.
+- **Short** = a **shortcut** with almost no resistance. Current rushes through it and **skips** the parts it bypasses. That can overheat things.
+- A bulb's brightness = its **power**. More current through it → brighter.
+:::
 
 :::cols2
 ### Open circuit (a break)
@@ -179,7 +223,13 @@ Let each bulb be R on a source V (P₀ = V²/R = one bulb alone on V).
 
 <div class="src">Sources: OpenStax <i>College Physics 2e</i> §21.1 (series/parallel bulbs), §20.6 (short circuits); PHI 2026 Q22, Q24.</div>
 
-<!-- page: Internal resistance, meters, Wheatstone bridge | rule: R3.c.v | index: internal resistance; terminal voltage; EMF and internal resistance; short-circuit current; ideal voltmeter; ideal ammeter; meter loading; voltmeter loading; ammeter placement; Wheatstone bridge; balanced bridge; resistor types; thermistor; LDR; photoresistor; varistor; potentiometer; rheostat; passive components; active components -->
+<!-- page: Internal resistance, meters, Wheatstone bridge | rule: R3.c.v | index: internal resistance; terminal voltage; EMF and internal resistance; short-circuit current; ideal voltmeter; ideal ammeter; meter loading; voltmeter loading; ammeter placement -->
+
+:::plain In plain words
+A real battery has a small **hidden resistor inside** it. When you pull current, some voltage gets used up inside, so the terminals show **less** than the label.
+- **Voltmeters** go **across** a part, like a side-bridge, and take almost no current.
+- **Ammeters** go **in line**: the current must pass through them.
+:::
 
 :::cols2
 ### Internal resistance
@@ -204,6 +254,12 @@ Real source = ideal EMF **ε** + series **r**.
 
 ### Ex M5-11 · Voltmeter loading {{check:M5-11}}
 9.0 V across two 1.0 MΩ resistors in series. True voltage across one = **4.5 V**. A 10 MΩ meter across one: 1.0 MΩ ‖ 10 MΩ = 0.909 MΩ → reads 9.0 × 0.909/1.909 = **4.3 V** (lower).
+
+<!-- page: Wheatstone bridge & resistor types | rule: R3.c.v | index: Wheatstone bridge; balanced bridge; resistor types; thermistor; LDR; photoresistor; varistor; potentiometer; rheostat; passive components; active components -->
+
+:::plain In plain words
+A **Wheatstone bridge** is two voltage dividers side by side. When their ratios match, the meter in the middle reads **zero**. Then one fraction gives you the unknown resistor.
+:::
 
 :::cols2
 ### Balanced Wheatstone bridge

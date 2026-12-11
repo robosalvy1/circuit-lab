@@ -1,4 +1,12 @@
-<!-- page: Charge basics, charging methods, triboelectric series | rule: R3.c.ii | index: electric charge; charge, properties; like charges repel; conservation of charge; quantization of charge; conductors; insulators; semiconductors (definition); triboelectric series; triboelectric effect; charging by friction; charging by conduction; charging by contact; charging by induction; polarization; grounding; electroscope; glass and silk; rubber and fur; balloon and hair; number of electrons from charge -->
+<!-- page: Charge basics, charging methods, triboelectric series | rule: R3.c.ii | index: electric charge; charge, properties; like charges repel; conservation of charge; quantization of charge; conductors; insulators; semiconductors (definition); charging by friction; charging by conduction; charging by contact; charging by induction; polarization; grounding; electroscope -->
+
+:::plain In plain words
+Everything is made of atoms. Atoms have **+ protons** stuck in the middle and **− electrons** that can move.
+- **Static charge** means electrons moved from one thing to another.
+- **Gained** electrons → **negative**. **Lost** electrons → **positive**.
+- Like charges **push apart**, opposite charges **pull together**, like magnets.
+- **Conductors** (metals) let electrons move freely. **Insulators** (plastic, rubber, glass) hold them in place.
+:::
 
 :::cols2
 ### Properties of charge
@@ -31,6 +39,15 @@ In a conductor at rest (electrostatic equilibrium): **E = 0 inside**, excess cha
 **Electroscope:** leaves spread when charged (either sign) because like charges repel; touching with a charged rod → same sign; induction → opposite sign.
 :::
 
+<!-- page: Triboelectric series & counting electrons | rule: R3.c.ii | index: triboelectric series; triboelectric effect; glass and silk; rubber and fur; balloon and hair; number of electrons from charge -->
+
+:::plain In plain words
+When you rub two different materials, one **steals electrons** from the other. This list ranks who steals best.
+- The one **lower** on the list grabs electrons and becomes **−**.
+- The one **higher** on the list becomes **+**.
+- **Example:** rub a balloon on your hair. The balloon grabs electrons (−). Your hair is left + and stands up.
+:::
+
 ### Triboelectric series (rub two → the one HIGHER becomes **+**, the LOWER becomes **−**)
 | **+ end (gives up electrons)** → | | | | | | → **− end (grabs electrons)** |
 |---|---|---|---|---|---|---|
@@ -51,6 +68,13 @@ A balloon gains 5.0×10¹² electrons. Q = n·e = 5.0×10¹² × 1.602×10⁻¹�
 <div class="src">Sources: OpenStax <i>College Physics 2e</i> §18.1–18.3 (charge, conductors, induction, polarization); triboelectric series: AlphaLab Inc. (Bill Lee) TriboElectric Series table, trifield.com (charge affinity, nC/J)</div>
 
 <!-- page: Coulomb's law & electric field | rule: R3.c.ii, R3.e.ii | index: Coulomb's law; electric force; inverse-square law; superposition of forces; net force, charges in a line; net force, charges at right angles; electric field; field lines; field direction; field of a point charge; force on a charge in a field; Newton's third law, charges; equipotential lines -->
+
+:::plain In plain words
+Two charges push or pull on each other with a force.
+- **Bigger charges** → stronger force.
+- **Farther apart** → MUCH weaker. Twice as far → **¼** the force, because distance gets squared.
+- The **electric field** is a "push map" around a charge. Its arrows point **away from +** and **toward −**.
+:::
 
 :::cols2
 ### Coulomb's law
@@ -102,7 +126,14 @@ Net = √(0.20² + 0.20²) = **0.28 N**, pointing **right and down** (quadrant I
 
 <div class="src">Sources: OpenStax <i>College Physics 2e</i> §18.3 (Coulomb's law), §18.4–18.5 (electric field, field lines), §18.7 (conductors). k = 8.9875×10⁹ N·m²/C² (NIST). Math limited to algebra + 2D directions (R3.e.ii).</div>
 
-<!-- page: Static electricity: sources, hazards, safety, devices | rule: R3.c.ii | index: static electricity hazards; ESD (electrostatic discharge); sparks, fuel vapor; dust explosions; lightning; lightning rod; antistatic wrist strap; grounding and bonding; humidity and static; ionizer; Van de Graaff generator; Faraday cage; photocopier; laser printer; electrostatic precipitator; electrostatic spray painting; shielding; static, sources -->
+<!-- page: Static electricity: sources, hazards, safety, devices | rule: R3.c.ii | index: static electricity hazards; ESD (electrostatic discharge); sparks, fuel vapor; dust explosions; lightning; lightning rod; antistatic wrist strap; grounding and bonding; humidity and static; ionizer; static, sources -->
+
+:::plain In plain words
+Static builds up when charge has nowhere to go, like in dry air or on insulators.
+- **Dangerous** when a **spark** could light **fuel or dust**, or zap a computer chip.
+- **Fix:** give the charge a path away: **grounding** (a wire to the Earth), **bonding** (wire things together), or **humid air**.
+- **Lightning** is giant static: huge voltage and huge current.
+:::
 
 :::cols2
 ### Sources of static charge
@@ -129,6 +160,15 @@ Net = √(0.20² + 0.20²) = **0.28 N**, pointing **right and down** (quadrant I
 - Touch grounded metal **before** handling fuel nozzles or electronics. Don't get back in the car while refueling.
 - **Lightning:** lightning rods (sharp point, thick conductor to ground) give a safe path; indoors or in a hard-top car is safer; avoid tall isolated objects, water, open fields.
 
+:::
+
+<!-- page: Static electricity: useful devices | rule: R3.c.ii | index: Van de Graaff generator; Faraday cage; photocopier; laser printer; electrostatic precipitator; electrostatic spray painting; shielding -->
+
+:::plain In plain words
+The same pushing and pulling is **useful** too: printers, copiers, paint sprayers and smokestack cleaners all use charged particles that stick to the opposite charge.
+:::
+
+:::cols2
 ### Useful devices (application level)
 - **Van de Graaff generator:** moving **belt** carries charge to a metal **dome** → very high voltage (100 kV+) but **tiny charge/current** → shock not dangerous (Berkeley 2026 Q16: "low current").
 - **Faraday cage / shielding:** charge sits on the outside of a closed conductor → **E = 0 inside**. Cars (metal shell) protect from lightning; microwave oven screen; elevator loses phone signal.

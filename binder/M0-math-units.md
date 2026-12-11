@@ -1,5 +1,12 @@
 <!-- page: SI prefixes & unit conversions | rule: R3.b | index: SI prefixes; prefixes, SI; giga (G); mega (M); kilo (k); milli (m); micro (µ); nano (n); pico (p); unit conversions; conversions, unit; mA to A; kΩ to Ω; kWh to J; mAh to Ah; scientific notation; engineering notation; minutes to seconds -->
 
+:::plain In plain words
+A **prefix** is a little word in front of a unit that means "multiply by this."
+- **kilo (k)** = 1000. A kilometer is 1000 meters, so **1 kΩ = 1000 Ω**.
+- **milli (m)** = one-thousandth. **1 mA = 0.001 A**, a thousandth of an amp.
+- **Test tip:** turn everything into plain units (A, V, Ω, s) **before** you use a formula. Bigger unit → smaller number.
+:::
+
 | Prefix | Symbol | × | Power | Example | Say it |
 |---|---|---|---|---|---|
 | **giga** | G | 1 000 000 000 | 10⁹ | 1 GW power plant | billion |
@@ -39,6 +46,14 @@ Moving **down** the table (k → base → m) → number gets **bigger** ×1000 p
 <div class="src">Sources: NIST SP 811 / SI Brochure (BIPM) prefixes; 1 kWh = 3.6 MJ by definition (1 W·s = 1 J).</div>
 
 <!-- page: Constants & units of every quantity | rule: R3.c.iv, R3.b | index: constants; elementary charge e; Coulomb constant k; permittivity of free space ε₀; electron mass; proton mass; electrons per coulomb; units table; derived units; ampere (A); volt (V); ohm (Ω); watt (W); joule (J); coulomb (C); siemens (S); hertz (Hz); ampere-hour (Ah); kilowatt-hour (kWh); newton (N); N/C; eV, electron-volt -->
+
+:::plain In plain words
+**Constants** are numbers that never change. Look them up here, don't memorize them.
+**Units** are the labels on numbers, and each one has a meaning:
+- **volt** = energy each coulomb of charge carries (J/C). **amp** = coulombs flowing past each second (C/s).
+- **watt** = energy used each second (J/s).
+- **Test tip:** if your answer has the wrong unit, the answer is wrong.
+:::
 
 ### Physical constants
 | Constant | Symbol | Value (use 3–4 sig figs) | Notes |
@@ -83,6 +98,13 @@ Moving **down** the table (k → base → m) → number gets **bigger** ×1000 p
 
 <!-- page: Significant figures & rounding | rule: R3.b | index: significant figures; sig figs; rounding; leading zeros; trailing zeros; sig figs, multiplying; sig figs, adding; meter readings, sig figs; exact numbers; percent error -->
 
+:::plain In plain words
+**Sig figs** are the digits you actually trust.
+- If you measured **12 V** (2 digits), your answer can't be more exact than 2 digits, even if the calculator shows 10.
+- **× or ÷:** round to the fewest sig figs of anything you used.
+- Zeros in **front** (0.002) don't count. Zeros **between** digits (105) do.
+:::
+
 ### Counting sig figs
 | Rule | Example | # sig figs |
 |---|---|---|
@@ -117,6 +139,12 @@ A DMM reading's sig figs = **all displayed digits** (leading zeros excepted): "4
 <div class="src">Sources: OpenStax <i>College Physics 2e</i> §1.3 "Accuracy, Precision, and Significant Figures"; rule R3.b requires metric units with appropriate sig figs.</div>
 
 <!-- page: Algebra toolkit: rearranging, 2 equations, ratios, directions | rule: R3.e.i–ii | index: rearranging formulas; simultaneous equations; 2 equations, solving; substitution method; elimination method; ratio reasoning; proportional reasoning; "if doubled" questions; direction, 2D; quadrants; vectors, adding at right angles; Pythagorean theorem; calculator tips; parallel resistance on calculator -->
+
+:::plain In plain words
+Most problems are "one formula, find the missing piece." **Cover the letter you want** in the triangle and it shows you multiply or divide.
+- **"If doubled…" questions:** don't plug in numbers. Ask "if this gets 2× bigger, what happens to the formula?"
+- **Two equations** show up in two-loop circuits. Follow the recipe below, then **plug back in** to check.
+:::
 
 :::cols2
 ### Rearranging (cover-up triangles)

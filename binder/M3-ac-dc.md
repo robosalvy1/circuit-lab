@@ -1,4 +1,11 @@
-<!-- page: DC vs AC comparison, mains, RMS, transmission | rule: R3.c.iii | index: AC vs DC; direct current (DC); alternating current (AC); mains voltage; 120 V 60 Hz; 230 V 50 Hz; RMS voltage; peak voltage; peak-to-peak; period; frequency; inverter; rectifier; power transmission, high voltage; transmission line loss; war of the currents; HVDC; DC symbol ⎓; AC symbol ~ -->
+<!-- page: DC vs AC comparison, mains, RMS, transmission | rule: R3.c.iii | index: AC vs DC; direct current (DC); alternating current (AC); mains voltage; 120 V 60 Hz; 230 V 50 Hz; RMS voltage; peak voltage; peak-to-peak; period; frequency; inverter; rectifier; power transmission, high voltage; war of the currents; HVDC; DC symbol ⎓; AC symbol ~ -->
+
+:::plain In plain words
+**DC** = current flows **one way**, steady, like a river. Batteries make DC.
+**AC** = current **sloshes back and forth**, 60 times a second in the US. Wall outlets give AC.
+- AC won the power grid because its voltage is **easy to raise and lower**.
+- **High voltage** on power lines → **less current** → less energy wasted as heat.
+:::
 
 | | **DC — direct current** | **AC — alternating current** |
 |---|---|---|
@@ -27,6 +34,12 @@
 Same power P = V·I → higher V means **lower I** → line loss **P_loss = I²R** drops with the **square** of current. **10× the voltage → 1/10 the current → 1/100 the loss.**
 :::
 
+<!-- page: AC & DC worked examples: RMS, period, transmission | rule: R3.c.iii | index: transmission line loss -->
+
+:::plain In plain words
+**RMS** is the "fair" voltage of AC: 120 V AC heats a toaster the same as 120 V DC would. The wave actually swings higher (its **peak**, ≈ 1.4 × bigger) and lower.
+:::
+
 ### Ex M3-1 · RMS, peak, period {{check:M3-1}}
 - US outlet: V_peak = √2 × 120 V = **170 V** (169.7). Europe: √2 × 230 V = **325 V**.
 - DC voltage giving the same power as a sine wave with **100 V peak**: V_rms = 100/√2 = **70.7 V** (BullSO 2026 Q22).
@@ -43,7 +56,14 @@ Transformers (turns ratios), inductance, impedance, phase and 3-phase power are 
 
 <div class="src">Sources: OpenStax <i>College Physics 2e</i> §20.5 "Alternating Current versus Direct Current" (rms = peak/√2, 120 V 60 Hz) and §20.4 (power); <i>Lessons in Electric Circuits</i> Vol. II ch. 1; US Dept. of Energy "The War of the Currents: AC vs. DC Power" (energy.gov, 2014).</div>
 
-<!-- page: Batteries & DC sources | rule: R3.c.iii, R3.c.iv | index: batteries; battery chemistries; cell voltage table; alkaline battery; lithium-ion battery; NiMH battery; lead-acid battery; coin cell CR2032; 9 V battery; primary vs secondary cells; rechargeable batteries; anode, oxidation; cathode, reduction; electrochemical cell; batteries in series; batteries in parallel; solar cell voltage; fuel cell; thermocouple; battery hazards; battery capacity -->
+<!-- page: Batteries & DC sources | rule: R3.c.iii, R3.c.iv | index: batteries; battery chemistries; cell voltage table; alkaline battery; lithium-ion battery; NiMH battery; lead-acid battery; coin cell CR2032; 9 V battery; primary vs secondary cells; rechargeable batteries; anode, oxidation; cathode, reduction; electrochemical cell; solar cell voltage; fuel cell; thermocouple; battery capacity -->
+
+:::plain In plain words
+A battery turns **chemical energy into electrical energy**.
+- Its voltage depends on the **chemistry** (alkaline = 1.5 V), **not its size**. A D cell has the same voltage as an AA; it just lasts longer.
+- **Series** (end to end): voltages **add**.
+- **Parallel** (side by side): same voltage, but **lasts longer**.
+:::
 
 ### Common cells and batteries (nominal voltages)
 | Type | Chemistry | Nominal V per cell | Rechargeable? | Typical use / notes |
@@ -77,6 +97,12 @@ Transformers (turns ratios), inductance, impedance, phase and 3-phase power are 
 | One cell **reversed** in series | subtracts 2 cells' worth (e.g. 3 cells → 1.5 V) | | common trick question |
 :::
 
+<!-- page: Battery packs & battery hazards | rule: R3.c.iii, R3.c.iv | index: battery hazards; batteries in series; batteries in parallel -->
+
+:::plain In plain words
+Count the cells and add the voltages. A cell put in **backwards** subtracts instead of adds.
+:::
+
 ### Ex M3-3 · Battery packs {{check:M3-3}}
 - 4 AA alkaline in series: 4 × 1.5 V = **6.0 V**, still ≈ 2000–2500 mAh (one cell's capacity).
 - 2 AA in parallel: **1.5 V**, capacity doubles.
@@ -89,7 +115,13 @@ Transformers (turns ratios), inductance, impedance, phase and 3-phase power are 
 
 <div class="src">Sources: Battery University (batteryuniversity.com) BU-106 "Primary Batteries", BU-204 "How do Lithium Batteries Work?", BU-201 "How does the Lead Acid Battery Work?"; Energizer/Duracell product datasheets (nominal V); OpenStax <i>College Physics 2e</i> §21.2 "Electromotive Force". Capacity depends on load current (Energizer E91 datasheet: ~2500 mAh at low drain, less at high drain).</div>
 
-<!-- page: Electrical hazards & shock safety | rule: R3.c.iii | index: electric shock; shock current thresholds; let-go current; ventricular fibrillation; body resistance; current path through body; house wiring colors; hot wire; neutral wire; ground wire; polarized plug; three-prong plug; grounding, safety; arc flash; electrical fires; overloaded circuits; one-hand rule; lockout/tagout; electrical safety rules; why AC is more dangerous -->
+<!-- page: Electrical hazards & shock safety | rule: R3.c.iii | index: electric shock; shock current thresholds; let-go current; ventricular fibrillation; body resistance; current path through body; arc flash; electrical fires; overloaded circuits; why AC is more dangerous -->
+
+:::plain In plain words
+**Current** is what hurts you, not voltage. Voltage is just the push that drives current through your body.
+- Skin resists current. **Dry skin resists a lot**, **wet skin very little**. The same outlet can give a tiny tingle or a deadly shock.
+- Current through the **heart** is the most dangerous.
+:::
 
 ### Effects of current through the body — **current, not voltage, does the damage**
 {{gen:shock}}
@@ -115,6 +147,15 @@ Wet skin, standing in water or on a grounded surface, long contact time, path th
 
 ### Ex M3-4 · Shock current {{check:M3-4}}
 120 V across **wet** hands (1000 Ω): I = 120/1000 = **0.12 A = 120 mA** → fibrillation range (deadly). Across **dry** skin (100 kΩ): I = 120/100 000 = **1.2 mA** → just felt. Same voltage, 100× different danger.
+
+<!-- page: House wiring & safety rules | rule: R3.c.iii | index: house wiring colors; hot wire; neutral wire; ground wire; polarized plug; three-prong plug; grounding, safety; one-hand rule; lockout/tagout; electrical safety rules -->
+
+:::plain In plain words
+Wall wiring has 3 wires:
+- **Hot** (black): carries the danger.
+- **Neutral** (white): the return path.
+- **Ground** (green or bare): a safety escape route. If something leaks, current takes the ground wire and trips the breaker **instead of going through you**.
+:::
 
 :::cols2
 ### US house wiring (NEC)
