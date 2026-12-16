@@ -11,6 +11,12 @@ binder can't do for you in the moment:
 
 Long tables (full colour chart, binary 0–255, R_eq tables, pinout drawings) stay in the binder on purpose.
 
+## Live set
+
+Imported 2026-12-16 into Blooket account **robosalvy** as "Circuit Lab B — HUSO 2027 (binder drill)" (267 questions, **private**):
+https://dashboard.blooket.com/set/6b22ee54c886cf345b59a1c9. Blooket's own **CSV Upload** option accepted `circuit-lab-blooket-ALL.csv` as is.
+If you change questions, rebuild, then re-upload into that set (or a new one).
+
 ## Files
 
 | File | What |
