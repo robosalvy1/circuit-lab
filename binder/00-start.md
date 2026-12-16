@@ -1,14 +1,28 @@
-<!-- page: Circuit Lab B binder | cover: yes | rule: R2.c | index: how to use this binder; tab map; binder, how to use -->
+<!-- page: Circuit Lab B binder | cover: yes | rule: R2.c | index: how to use this binder; card colours, meaning -->
 
 # Circuit Lab — Division B — 2027
 **Team binder · HUSO Invitational · Sunday Feb 7, 2027** · Rules allow unlimited paper notes (R2.c).
 
 :::box How to find anything in under 10 seconds
-1. **Know the term?** → **INDEX** tab (A–Z, page numbers in **bold**). Page number is the boxed number top-right of every page.
-2. **Need a formula?** → **FORM** tab (2 pages, red). Every formula, units, when to use.
-3. **Know the topic?** → thumb-tab on the right edge (M0–M10 = syllabus modules = rule areas R3.c.i–ix).
-4. **At the bench?** → **LAB** tab: one card per official hands-on task (R-II.c.i–viii).
+1. **Know the term?** → **INDEX** tab (A–Z). Page numbers in **bold** are where the topic starts.
+2. **Need a formula?** → **FORM** tab (red). Every formula, its units, and when to use it.
+3. **Know the topic?** → the coloured thumb-tab on the right edge (M0–M10 = the rule's topic list).
+4. **At the bench?** → **LAB** tab: one card per official hands-on task.
+
+The page number is the **number in the white circle**, top right of every page.
 :::
+
+:::plain How every page works
+Every page starts with this **yellow box**. It explains the idea in plain words. **Read it first.**
+:::
+
+### Ex · Worked example
+Blue boxes are **worked examples**, step by step. The **answer** is highlighted like **this**.
+
+### Trap: common mistakes
+Orange boxes are **traps**: the mistakes tests are designed to catch.
+
+<!-- page: Tab map & what is tested | rule: R2.c, R3.d | index: tab map; binder, how to use; scope, what is not tested -->
 
 | Tab | Thumb | What is in it | Rule |
 |---|---|---|---|

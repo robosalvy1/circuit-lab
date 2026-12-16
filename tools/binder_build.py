@@ -252,7 +252,7 @@ def md_to_html(text, offset=None):
     while k < len(out):          # keep each heading on the same column/page as the block after it
         o = out[k]
         is_head = re.match(r"<h[1-3]>", o)
-        if card and (o.startswith("\x01") or is_head):
+        if card and (o.startswith(("\x01", '<div class="src"')) or is_head):
             res.append("</div>")
             card = False
         if is_head and o.startswith("<h3>"):
@@ -532,7 +532,7 @@ pre { font-family: "DejaVu Sans Mono", monospace; font-size: 9pt; line-height:1.
   flex: 1 1 auto; position: relative; overflow: hidden; }
 .rlines { position:absolute; left:12px; top:0.12in; width:calc(100% - 24px); height:calc(100% - 0.18in); }
 .ruled .bt { position:relative; z-index:1; background:#fff; display:inline-flex; padding-right:6px; color:var(--muted); }
-.page:has(.ruled) > .ruled { flex: 1 1 auto; }
+.page:has(.ruled) { min-height: 10.08in; } .page:has(.ruled) > .ruled { flex: 1 1 auto; margin-bottom:0; }
 .small { font-size: 10pt; } .tiny { font-size: 9pt; } .big { font-size: 14pt; }
 .src { font-size: 7.5pt; color:#8a8a8a; margin-top:auto; padding-top:12px; line-height:1.35; }
 .page:has(.ruled) .src { margin-top:4px; padding-top:2px; }
@@ -569,11 +569,13 @@ window.__binderCuts = function (reserve) {
     ms.forEach(function (m) {
       var el = m.nextElementSibling; if (!el) return;
       var r = el.getBoundingClientRect();
-      rows.push({l: +m.dataset.l, b: r.bottom - r0.top, src: el.classList.contains('src')});
+      var elastic = el.classList.contains('ruled');   /* notes box stretches to fill the page: use its minimum */
+      rows.push({l: +m.dataset.l, b: elastic ? r.top - r0.top + 0.95 * 96 : r.bottom - r0.top, src: el.classList.contains('src')});
     });
     rows.sort(function (a, b) { return a.l - b.l; });
     var lim = max - reserve * 96, k = -1;
     for (var i = 0; i < rows.length; i++) { if (rows[i].b > lim) { k = i; break; } }
+    if (k < 0) k = rows.length - 1;   /* overfull by margins only: move the last block */
     if (k >= 0 && rows[k].src) k -= 1;
     if (k <= 0) { bad.push(p.dataset.pno + ' ' + p.dataset.title + ' (one block taller than a page)'); return; }
     cuts.push([p.dataset.key, rows[k].l]);

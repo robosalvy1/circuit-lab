@@ -1,0 +1,129 @@
+{
+ "00-start.md::Test-day strategy": [
+  23
+ ],
+ "01-formula-sheet.md::Formula sheet 1/2 — quantities, circuits": [
+  15
+ ],
+ "01-formula-sheet.md::Formula sheet 2/2 — static, AC, diodes, logic, binary, Kirchhoff": [
+  45
+ ],
+ "HO-hands-on.md::LAB 1 · Mystery resistor (voltage only)": [
+  35
+ ],
+ "HO-hands-on.md::LAB 2 · Power supplied to a circuit": [
+  37
+ ],
+ "HO-hands-on.md::LAB 3 · Two LEDs equally bright": [
+  29,
+  32
+ ],
+ "HO-hands-on.md::LAB 4 · USB charger label & charge time": [
+  36
+ ],
+ "HO-hands-on.md::LAB 6 · Troubleshoot a faulty circuit": [
+  34
+ ],
+ "HO-hands-on.md::LAB 7 · 3-way switch with SPDT switches": [
+  35
+ ],
+ "HO-hands-on.md::LAB 8 · Build a specified equivalent resistance": [
+  28
+ ],
+ "M0-math-units.md::Algebra toolkit: rearranging, 2 equations, ratios, directions": [
+  39
+ ],
+ "M0-math-units.md::SI prefixes & unit conversions": [
+  36
+ ],
+ "M0-math-units.md::Significant figures & rounding": [
+  33
+ ],
+ "M1-history.md::History distractors (wrong-answer names)": [
+  7
+ ],
+ "M1-history.md::History one-pager: the 7 tested scientists": [
+  15
+ ],
+ "M10-instruments.md::7400-series logic IC pinouts": [
+  12
+ ],
+ "M10-instruments.md::Breadboard internal wiring": [
+  12
+ ],
+ "M10-instruments.md::Meter readings, ranges & your meter": [
+  29
+ ],
+ "M2-static.md::Charge basics, charging methods, triboelectric series": [
+  26
+ ],
+ "M2-static.md::Static electricity: sources, hazards, safety, devices": [
+  17
+ ],
+ "M2-static.md::Triboelectric series & counting electrons": [
+  23
+ ],
+ "M3-ac-dc.md::Batteries & DC sources": [
+  26
+ ],
+ "M3-ac-dc.md::DC vs AC comparison, mains, RMS, transmission": [
+  22
+ ],
+ "M3-ac-dc.md::Electrical hazards & shock safety": [
+  30
+ ],
+ "M4-quantities.md::Power, energy, cost, battery capacity": [
+  34
+ ],
+ "M4-quantities.md::Ratio questions & ranking power": [
+  26
+ ],
+ "M4-quantities.md::Resistivity & wire resistance": [
+  34
+ ],
+ "M5-dc-circuits.md::Open & short circuits, bulb brightness": [
+  31
+ ],
+ "M5-dc-circuits.md::Resistor colour code, E-series, markings": [
+  19
+ ],
+ "M5-dc-circuits.md::Schematic symbol chart": [
+  11
+ ],
+ "M5-dc-circuits.md::Series & parallel rules, dividers": [
+  38
+ ],
+ "M5-dc-circuits.md::Worked combination circuits (full V, I, P tables)": [
+  40
+ ],
+ "M6-control-devices.md::3-way & 4-way switch wiring": [
+  28
+ ],
+ "M6-control-devices.md::Relays, fuses, breakers, GFCI, AFCI": [
+  19
+ ],
+ "M6-control-devices.md::Switch types: poles, throws, NO/NC": [
+  27
+ ],
+ "M7-diodes-leds.md::Diode types, uses & circuit calculations": [
+  24
+ ],
+ "M7-diodes-leds.md::LED resistor table & two-LED circuits": [
+  21
+ ],
+ "M8-logic-binary.md::Adders: half, full, ripple-carry": [
+  26
+ ],
+ "M8-logic-binary.md::Binary: conversion & addition": [
+  41
+ ],
+ "M8-logic-binary.md::Multiplexers, decoders, encoders, comparators": [
+  32
+ ],
+ "M9-kirchhoff.md::KVL & KCL: rules, signs, procedure": [
+  40
+ ],
+ "M9-kirchhoff.md::Two-source circuit solved three ways": [
+  37
+ ]
+}
