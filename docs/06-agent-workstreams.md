@@ -105,7 +105,7 @@ WS-9 monitoring (weekly, independent)
   plus a ruled notes box to the LAB cards; HUSO event list not yet published (see the brief). Still 58 pages.
   **Remaining (human):** print, tab and assemble per `binder/README.md`, run the 40-item lookup test, and log it in
   `practice-log/`.
-- **Spin-off (2026-12-16):** `study/blooket/` = 267-question Blooket drill set built from the binder
+- **Spin-off (2026-12-16):** `study/blooket/` = 211-question Blooket drill set built from the binder
   (what to know cold + where to look), generated and number-checked by `study/blooket/build_blooket.py`.
 
 ## WS-7 · Verification tools  ⬜

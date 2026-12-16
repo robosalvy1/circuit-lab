@@ -5,18 +5,5 @@ Question #,Question Text,Answer 1,Answer 2,"Answer 3
 (Optional)","Time Limit (sec)
 (Max: 300 seconds)","Correct Answer(s)
 (Only include Answer #)"
-1,Colour → digit: ORANGE =,4,5,2,3,20,4
-2,Colour → digit: VIOLET =,9,6,8,7,20,4
-3,Colour → digit: GREEN =,4,5,6,3,20,2
-4,Colour → digit: GREY =,9,7,8,0,20,3
-5,Gold tolerance band means…,±5 %,±1 %,±20 %,±10 %,20,1
-6,Silver tolerance band means…,±2 %,±5 %,±1 %,±10 %,20,4
-7,"When reading bands, hold the gold/silver band on the…",Doesn't matter,Left,Right,Top,20,3
-8,Yellow-violet-red-gold =,470 Ω ±5 %,4.7 kΩ ±5 %,472 Ω ±5 %,47 kΩ ±5 %,30,2
-9,Brown-black-orange-gold =,10 kΩ,100 kΩ,1 kΩ,103 Ω,30,1
-10,Red-red-brown-gold =,2.2 kΩ,221 Ω,220 Ω,22 Ω,30,3
-11,Brown-black-red-gold =,100 Ω,1 kΩ,102 Ω,10 kΩ,30,2
-12,Bands for 680 Ω (4-band):,Blue-grey-brown,Green-grey-brown,Blue-grey-black,Blue-violet-brown,30,1
-13,"SMD code ""472"" =",472 Ω,47 Ω,47 kΩ,4.7 kΩ,30,4
-14,"""4R7"" printed on a resistor =",4.7 Ω,470 Ω,47 Ω,4.7 kΩ,20,1
-15,A 1.0 kΩ gold-band resistor measures 1030 Ω. Is it in tolerance?,Can't tell,"No, needs to be exact","No, too high",Yes (950–1050 Ω OK),30,4
+1,"When reading bands, hold the gold/silver band on the…",Top,Doesn't matter,Left,Right,20,4
+2,A 1.0 kΩ gold-band resistor measures 1030 Ω. Is it in tolerance?,Can't tell,"No, too high","No, needs to be exact",Yes (950–1050 Ω OK),30,4

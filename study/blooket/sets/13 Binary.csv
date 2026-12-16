@@ -16,4 +16,3 @@ Question #,Question Text,Answer 1,Answer 2,"Answer 3
 9,1111 + 1 =,10000,1110,11111,1112,30,1
 10,An ODD number in binary always ends in…,Depends,0,1,11,20,3
 11,1000 0000₂ =,256,128,8,64,20,2
-12,How many bits in a byte? In a nibble?,8 and 4,10 and 5,4 and 8,16 and 8,20,1

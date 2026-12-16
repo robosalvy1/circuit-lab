@@ -6,24 +6,16 @@ Question #,Question Text,Answer 1,Answer 2,"Answer 3
 (Max: 300 seconds)","Correct Answer(s)
 (Only include Answer #)"
 1,US wall outlet voltage and frequency?,"120 V, 50 Hz","240 V, 60 Hz","230 V, 50 Hz","120 V, 60 Hz",20,4
-2,Europe's mains?,"300 V, 60 Hz","120 V, 60 Hz","110 V, 50 Hz","230 V, 50 Hz",20,4
-3,Peak voltage of a 120 V rms US outlet?,120 V,≈170 V,85 V,240 V,30,2
-4,Period of 60 Hz AC?,0.6 s,60 ms,16.7 ms,1.67 ms,30,3
-5,Why did AC win the power grid?,Transformers easily step voltage up/down,Batteries make AC,AC has no losses,AC is safer to touch,20,1
-6,Power lines use 10× the voltage. Line loss becomes…,the same,1/10,10×,1/100,20,4
-7,A device that turns AC into DC is a…,Relay,Inverter,Rectifier,Transformer,20,3
-8,A device that turns DC into AC is an…,Fuse,Inverter,Rectifier,Diode,20,2
-9,Voltage of an alkaline AA vs an alkaline D cell?,Both 1.5 V (D just lasts longer),D is 9 V,AA is higher,D is higher,20,1
-10,Rechargeable NiMH cell voltage?,2.0 V,1.5 V,1.2 V,3.7 V,20,3
-11,Li-ion phone cell nominal voltage?,1.2 V,3.6–3.7 V,1.5 V,9 V,20,2
-12,4 alkaline AA cells in series give…,6.0 V,3.0 V,1.5 V,4.5 V,20,1
-13,"3 AA in series, but one is put in BACKWARDS:",4.5 V,3.0 V,0 V,1.5 V,30,4
-14,Cells in PARALLEL (+ to +): what adds up?,Capacity (mAh); voltage stays the same,Nothing,Voltage,Both voltage and capacity,20,1
-15,How many 2.0 V cells in a 12 V car battery?,8,12,3,6,20,4
-16,What actually does the damage in an electric shock?,Voltage alone,Current through the body,Resistance,Frequency,20,2
-17,120 V across WET skin (≈1000 Ω): current?,12 mA — painful,120 mA — deadly range,1.2 A,1.2 mA — tingle,30,2
-18,About how much current can you just barely FEEL?,≈10 A,≈100 mA,≈1 A,≈1 mA,20,4
-19,US house wiring: hot wire colour?,Green,Bare copper,White,Black (or red),20,4
-20,US house wiring: ground wire colour?,Red,Black,Green or bare copper,White,20,3
-21,"On a US outlet, the SHORT (narrow) slot is…",Neutral,Hot,Unused,Ground,20,2
-22,"Why the ""one-hand rule"" around high voltage?",Faster work,Reduces static,Keeps the meter steady,Avoids a hand-to-hand path through the heart,20,4
+2,Peak voltage of a 120 V rms US outlet?,240 V,120 V,85 V,≈170 V,30,4
+3,Period of 60 Hz AC?,60 ms,16.7 ms,0.6 s,1.67 ms,30,2
+4,Why did AC win the power grid?,Batteries make AC,AC is safer to touch,Transformers easily step voltage up/down,AC has no losses,20,3
+5,Power lines use 10× the voltage. Line loss becomes…,1/100,10×,the same,1/10,20,1
+6,A device that turns AC into DC is a…,Relay,Inverter,Transformer,Rectifier,20,4
+7,A device that turns DC into AC is an…,Fuse,Rectifier,Inverter,Diode,20,3
+8,Voltage of an alkaline AA vs an alkaline D cell?,D is 9 V,Both 1.5 V (D just lasts longer),D is higher,AA is higher,20,2
+9,4 alkaline AA cells in series give…,6.0 V,4.5 V,3.0 V,1.5 V,20,1
+10,"3 AA in series, but one is put in BACKWARDS:",0 V,4.5 V,1.5 V,3.0 V,30,3
+11,Cells in PARALLEL (+ to +): what adds up?,Both voltage and capacity,Capacity (mAh); voltage stays the same,Voltage,Nothing,20,2
+12,What actually does the damage in an electric shock?,Current through the body,Resistance,Voltage alone,Frequency,20,1
+13,120 V across WET skin (≈1000 Ω): current?,1.2 mA — tingle,12 mA — painful,1.2 A,120 mA — deadly range,30,4
+14,"Why the ""one-hand rule"" around high voltage?",Avoids a hand-to-hand path through the heart,Reduces static,Faster work,Keeps the meter steady,20,1

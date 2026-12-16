@@ -11,17 +11,16 @@ Question #,Question Text,Answer 1,Answer 2,"Answer 3
 4,A light-bulb filament's resistance as it heats up…,Stays the same,Decreases,Increases,Drops to zero,20,3
 5,Wire length triples and area halves. New resistance?,6R,3R,R/6,1.5R,30,1
 6,"Same wire, diameter doubled. Resistance becomes…",4R,R/2,2R,R/4,30,4
-7,Which is the THICKER wire?,30 AWG,22 AWG,12 AWG,They're equal,20,3
-8,"Voltage doubles, same resistor. Power becomes…",the same,4×,2×,½×,20,2
-9,Voltage ×2 AND resistance ×½. Power becomes…,8×,1×,2×,4×,30,1
-10,Current doubles through the same resistor. Power becomes…,the same,2×,4×,8×,20,3
-11,A resistor uses 5.0 W. Voltage is tripled. New power?,25 W,45 W,15 W,10 W,30,2
-12,"A 60 W, 120 V bulb draws what current?",0.50 A,7200 A,2.0 A,0.20 A,30,1
-13,"Resistance of a 60 W, 120 V bulb?",2 Ω,0.5 Ω,7200 Ω,240 Ω,30,4
-14,100 W and 40 W (120 V) bulbs are wired in SERIES. Which glows brighter?,The 40 W bulb,Neither lights,The 100 W bulb,Equal,30,1
-15,"In a SERIES circuit, which resistor gets the most power?",The first one,All equal,The smallest R,The biggest R,20,4
-16,"In a PARALLEL circuit, which resistor gets the most power?",The biggest R,The smallest R,All equal,The last one,20,2
-17,100 W bulb on for 24 h at $0.15/kWh. Cost?,$360,$0.36,$0.04,$3.60,40,2
-18,30 mA flows for 2.0 minutes. Charge?,3600 C,60 C,0.06 C,3.6 C,40,4
-19,5000 mAh Li-ion at 3.7 V holds how much energy?,1.35 Wh,18 500 Wh,5000 Wh,18.5 Wh,40,4
-20,"2000 mAh battery, steady 250 mA load. Runtime?",500 h,80 h,8 h,0.125 h,30,3
+7,"Voltage doubles, same resistor. Power becomes…",the same,2×,4×,½×,20,3
+8,Voltage ×2 AND resistance ×½. Power becomes…,1×,8×,4×,2×,30,2
+9,Current doubles through the same resistor. Power becomes…,4×,the same,8×,2×,20,1
+10,A resistor uses 5.0 W. Voltage is tripled. New power?,10 W,15 W,45 W,25 W,30,3
+11,"A 60 W, 120 V bulb draws what current?",7200 A,0.50 A,2.0 A,0.20 A,30,2
+12,"Resistance of a 60 W, 120 V bulb?",240 Ω,0.5 Ω,2 Ω,7200 Ω,30,1
+13,100 W and 40 W (120 V) bulbs are wired in SERIES. Which glows brighter?,The 100 W bulb,Equal,Neither lights,The 40 W bulb,30,4
+14,"In a SERIES circuit, which resistor gets the most power?",The biggest R,The first one,The smallest R,All equal,20,1
+15,"In a PARALLEL circuit, which resistor gets the most power?",The last one,All equal,The biggest R,The smallest R,20,4
+16,100 W bulb on for 24 h at $0.15/kWh. Cost?,$3.60,$0.36,$360,$0.04,40,2
+17,30 mA flows for 2.0 minutes. Charge?,0.06 C,3.6 C,3600 C,60 C,40,2
+18,5000 mAh Li-ion at 3.7 V holds how much energy?,18 500 Wh,5000 Wh,1.35 Wh,18.5 Wh,40,4
+19,"2000 mAh battery, steady 250 mA load. Runtime?",80 h,500 h,0.125 h,8 h,30,4

@@ -19,16 +19,10 @@ Question #,Question Text,Answer 1,Answer 2,"Answer 3
 12,De Morgan in 4 words:,"Break the bar, change the sign",Add then invert,Flip all the ones,Cross out the bar,20,1
 13,A + A′ =,0,A,A′,1,20,4
 14,A · A′ =,0,A′,1,A,20,1
-15,A + A·B = (absorption),1,B,A·B,A,20,4
-16,A + 1 =,A,1,0,A′,20,2
-17,A ⊕ 1 =,1,A′,0,A,20,2
-18,Order of operations in Boolean expressions:,AND → OR → NOT,OR → AND → NOT,Left to right,Parentheses → NOT → AND → OR,20,4
-19,How many rows in a truth table with 3 inputs?,3,9,6,8,20,4
-20,How many rows with 4 inputs?,4,12,16,8,20,3
-21,"Y = (A·B + C)′ with A=1, B=0, C=1. Y =",1,0,2,Undefined,30,2
-22,Y = A ⊕ B ⊕ C with A=B=C=1. Y =,0,Undefined,3,1,30,4
-23,Half adder: Sum = ? and Carry = ?,"Sum = A⊕B (XOR), Carry = A·B (AND)","Sum = A+B, Carry = A·B","Sum = A⊕B, Carry = A+B","Sum = A·B, Carry = A⊕B",20,1
-24,Full adder Sum =,A·B·C_in,A + B + C_in,(A ⊕ B)·C_in,A ⊕ B ⊕ C_in,20,4
-25,How many select lines does a 4:1 multiplexer need?,3,4,1,2,20,4
-26,Truth table → circuit recipe: use the rows where the output is…,"1 (AND each row, then OR them)",0 only,The last row,Every row,20,1
-27,Majority of 3 (output 1 when 2+ inputs are 1) simplifies to…,AB + AC + BC,ABC,A + B + C,A ⊕ B ⊕ C,20,1
+15,Order of operations in Boolean expressions:,AND → OR → NOT,Left to right,OR → AND → NOT,Parentheses → NOT → AND → OR,20,4
+16,How many rows in a truth table with 3 inputs?,6,8,3,9,20,2
+17,How many rows with 4 inputs?,12,16,4,8,20,2
+18,"Y = (A·B + C)′ with A=1, B=0, C=1. Y =",2,1,Undefined,0,30,4
+19,Y = A ⊕ B ⊕ C with A=B=C=1. Y =,3,Undefined,0,1,30,4
+20,Half adder: Sum = ? and Carry = ?,"Sum = A⊕B, Carry = A+B","Sum = A+B, Carry = A·B","Sum = A⊕B (XOR), Carry = A·B (AND)","Sum = A·B, Carry = A⊕B",20,3
+21,Truth table → circuit recipe: use the rows where the output is…,0 only,"1 (AND each row, then OR them)",The last row,Every row,20,2

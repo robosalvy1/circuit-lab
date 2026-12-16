@@ -21,7 +21,7 @@ If you change questions, rebuild, then re-upload into that set (or a new one).
 
 | File | What |
 |---|---|
-| `circuit-lab-blooket-ALL.csv` | All 267 questions, in Blooket's spreadsheet-import layout |
+| `circuit-lab-blooket-ALL.csv` | All 211 questions (lookup-only facts removed), in Blooket's spreadsheet-import layout |
 | `sets/NN Topic.csv` | The same questions split into 16 topic sets, for drilling weak spots |
 | `answer-key.md` | Printable list: question, answer, and **binder location** for each |
 | `build_blooket.py` | Source of truth. Edit questions here, then run `python3 -I study/blooket/build_blooket.py` |

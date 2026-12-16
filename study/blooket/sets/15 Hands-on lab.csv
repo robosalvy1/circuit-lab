@@ -13,22 +13,17 @@ Question #,Question Text,Answer 1,Answer 2,"Answer 3
 6,…and GND (−) is pin…,8,14,1,7,20,4
 7,How do you find pin 1 on a DIP chip?,Count clockwise,Biggest pin,By the notch/dot; count counter-clockwise,Bottom right,20,3
 8,Which chip has a DIFFERENT pin order (outputs first)?,7432 (OR),7402 (NOR),7400 (NAND),7408 (AND),20,2
-9,7400 =,Quad 2-input NAND,Quad AND,Hex inverter,Quad NOR,20,1
-10,7404 =,Quad OR,Quad NAND,Hex inverter (NOT),Quad XOR,20,3
-11,7486 =,Quad NOR,Quad XOR,Quad AND,Hex inverter,20,2
-12,7408 =,Quad AND,Quad NAND,Quad OR,Quad XOR,20,1
-13,7432 =,Quad AND,Quad NOR,Hex inverter,Quad OR,20,4
-14,Logic output acts random. Most likely cause?,A floating (unconnected) input,Chip is new,Too much voltage,LED backwards,20,1
-15,IC does nothing at all. Check first:,Meter range,Resistor tolerance,LED colour,"Pins 14/7 powered, notch direction",20,4
-16,Black lead always goes in which jack?,VΩ,COM,mA,10 A,20,2
-17,"After measuring current, before measuring voltage you must…",Reverse the leads,Move the red lead back to VΩ,Nothing,Change the battery,20,2
-18,Measuring resistance: the circuit must be…,On the 10 A jack,ON,Shorted,"OFF, part removed/isolated",20,4
-19,"Meter shows ""OL"". You should…",Replace the part,Write down 0,Lower the range,Switch to a higher range,20,4
-20,"Manual meter, measuring a 9 V battery. Best range?",200 mV,200 V,20 V,2 V,20,3
-21,A DC voltage reading shows a minus sign. It means…,Battery is dead,Leads are reversed (size still right),Meter is broken,It's AC,20,2
-22,"Meter reads ""4.73 V"". How do you record it?",4.7,473,5 V,4.73 V — every digit + unit,20,4
-23,Mystery resistor in series with known R_k; voltages only. R_x =,R_k · V_x / V_k,V_x · V_k / R_k,R_k + V_x,R_k · V_k / V_x,30,1
-24,"Charger label ""5V⎓3A"". Output power?",1.67 W,8 W,53 W,15 W,20,4
-25,"On a label, ""⎓"" means ___ and ""~"" means ___.","Input, output","AC, DC","Ground, fuse","DC, AC",20,4
-26,Charge-time trap: the phone's mAh is at 3.7 V but the charger is 5 V. Convert through…,Wh (energy),mAh directly,Coulombs per volt,Ohms,30,1
-27,Fastest tool to find a broken wire with power OFF?,Continuity (beep) mode,Voltmeter on AC,Ammeter on 10 A,Diode mode only,20,1
+9,Logic output acts random. Most likely cause?,A floating (unconnected) input,Chip is new,LED backwards,Too much voltage,20,1
+10,IC does nothing at all. Check first:,Meter range,LED colour,"Pins 14/7 powered, notch direction",Resistor tolerance,20,3
+11,Black lead always goes in which jack?,mA,COM,VΩ,10 A,20,2
+12,"After measuring current, before measuring voltage you must…",Move the red lead back to VΩ,Reverse the leads,Change the battery,Nothing,20,1
+13,Measuring resistance: the circuit must be…,ON,Shorted,On the 10 A jack,"OFF, part removed/isolated",20,4
+14,"Meter shows ""OL"". You should…",Switch to a higher range,Write down 0,Lower the range,Replace the part,20,1
+15,"Manual meter, measuring a 9 V battery. Best range?",200 mV,200 V,2 V,20 V,20,4
+16,A DC voltage reading shows a minus sign. It means…,Battery is dead,Leads are reversed (size still right),It's AC,Meter is broken,20,2
+17,"Meter reads ""4.73 V"". How do you record it?",5 V,4.73 V — every digit + unit,473,4.7,20,2
+18,Mystery resistor in series with known R_k; voltages only. R_x =,R_k + V_x,R_k · V_k / V_x,V_x · V_k / R_k,R_k · V_x / V_k,30,4
+19,"Charger label ""5V⎓3A"". Output power?",8 W,53 W,1.67 W,15 W,20,4
+20,"On a label, ""⎓"" means ___ and ""~"" means ___.","Input, output","Ground, fuse","DC, AC","AC, DC",20,3
+21,Charge-time trap: the phone's mAh is at 3.7 V but the charger is 5 V. Convert through…,mAh directly,Wh (energy),Coulombs per volt,Ohms,30,2
+22,Fastest tool to find a broken wire with power OFF?,Ammeter on 10 A,Diode mode only,Voltmeter on AC,Continuity (beep) mode,20,4

@@ -15,10 +15,6 @@ Question #,Question Text,Answer 1,Answer 2,"Answer 3
 8,1 watt is the same as 1 …,volt per amp,joule per second (J/s),joule per coulomb,coulomb per second,20,2
 9,"""mAh"" on a battery measures…",Charge,Voltage,Power,Energy,20,1
 10,"""kWh"" on an electric bill measures…",Charge,Power,Energy,Current,20,3
-11,Unit of conductance (G = 1/R)?,tesla (T),siemens (S),henry (H),farad (F),20,2
-12,Electric field units?,N/C (= V/m),C/N,N·m,J/s,20,1
-13,How many sig figs in 0.0250 A?,2,4,5,3,20,4
-14,"12 V ÷ 470 Ω, written with correct sig figs:",0.026 A,0.03 A,0.02553 A,0.0255 A,20,1
-15,Adding 1.20 V + 0.043 V. The answer is rounded to…,Nearest volt: 1 V,All digits: 1.243 V,Fewest sig figs: 1.2 V,Fewest decimal places: 1.24 V,20,4
-16,Charge of one electron (magnitude)?,6.24 × 10¹⁸ C,1.602 × 10⁻¹⁹ C,8.99 × 10⁹ C,9.11 × 10⁻³¹ C,20,2
-17,About how many electrons make 1 coulomb?,8.99 × 10⁹,6.24 × 10¹⁸,1000,1.6 × 10⁻¹⁹,20,2
+11,How many sig figs in 0.0250 A?,4,3,2,5,20,2
+12,"12 V ÷ 470 Ω, written with correct sig figs:",0.026 A,0.0255 A,0.02553 A,0.03 A,20,1
+13,Adding 1.20 V + 0.043 V. The answer is rounded to…,Fewest sig figs: 1.2 V,All digits: 1.243 V,Nearest volt: 1 V,Fewest decimal places: 1.24 V,20,4
