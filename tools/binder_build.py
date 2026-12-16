@@ -49,7 +49,7 @@ SECTIONS = [
     ("HO-hands-on.md",         "LAB",   "Hands-on task cards",           "#1b5e20"),
 ]
 INDEX_FILE = "00-master-index.md"
-INDEX_ENTRIES_PER_PAGE = 134
+INDEX_ENTRIES_PER_PAGE = 115
 PAGE_MAX_IN = 10.2          # printable height on Letter with 0.4 in margins
 
 MARK = re.compile(r"^<!--\s*page:(.*?)-->\s*$", re.M)
@@ -79,7 +79,7 @@ def inline(s):
     s = re.sub(r"(?<=[A-Za-zΩρθ\)])_([A-Za-z0-9]+)", r"<sub>\1</sub>", s)
     s = re.sub(r"\^\{([^}]+)\}", r"<sup>\1</sup>", s)
     s = re.sub(r"\^(-?[0-9]+)", r"<sup>\1</sup>", s)
-    s = re.sub(r"\{\{check:([\w.-]+)\}\}", r'<span class="chk">✔ verified \1</span>', s)
+    s = re.sub(r"\{\{check:([\w.-]+)\}\}", r'<span class="chk">✓ checked</span>', s)
     s = s.replace("⚠️", '<span class="unv">⚠️</span>')
     while "\x00" in s:
         s = re.sub(r"\x00(\d+)\x00", lambda m: store[int(m.group(1))], s)
@@ -139,8 +139,23 @@ def is_block_start(s):
             or s == "---" or (s.startswith("<") and not s.startswith("<sub") and not s.startswith("<b")))
 
 
-def md_to_html(text):
-    lines, i, out = text.split("\n"), 0, []
+def _card_kind(h):
+    t = re.sub(r"<[^>]+>", "", h).strip()
+    if re.match(r"(Ex\b|Worked example|Second example|Data table & worked)", t):
+        return "card-ex"
+    if re.search(r"(Trap|mistake|Common breadboard faults|hazard)", t, re.I):
+        return "card-warn"
+    return ""
+
+
+def md_to_html(text, offset=None):
+    """offset: line number of text[0] inside the page body; when given, every block gets a split marker."""
+    lines, i, out, lnos = text.split("\n"), 0, [], []
+
+    def _add(x):
+        out.append(x)
+        lnos.append(i)
+
     while i < len(lines):
         raw = lines[i]
         s = raw.strip()
@@ -152,23 +167,23 @@ def md_to_html(text):
             j = i + 1
             while j < len(lines) and not lines[j].strip().startswith("```"):
                 j += 1
-            out.append(f'<pre class="{cls}">' + html.escape("\n".join(lines[i + 1:j])) + "</pre>")
+            _add(f'<pre class="{cls}">' + html.escape("\n".join(lines[i + 1:j])) + "</pre>")
             i = j + 1
             continue
         if s.startswith("{{gen:"):
             m = re.match(r"\{\{gen:(\w+)\s*(.*?)\}\}$", s)
             if not m:
                 raise SystemExit(f"bad gen directive: {s}")
-            out.append(binder_gen.render(m.group(1), m.group(2).split()))
+            _add(binder_gen.render(m.group(1), m.group(2).split()))
             i += 1
             continue
         if s.startswith(":::"):
             rest = s[3:].strip()
             if not rest:
-                out.append("\x01</div>")
+                _add("\x01</div>")
             else:
                 name, _, title = rest.partition(" ")
-                out.append(f'\x01<div class="{name}">' + (f'<div class="bt">{inline(title)}</div>' if title else ""))
+                _add(f'\x01<div class="{name}">' + (f'<div class="bt">{inline(title)}</div>' if title else ""))
                 if name == "ruled":
                     out[-1] += ('<svg class="rlines" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="rl" width="10" '
                                 'height="29" patternUnits="userSpaceOnUse"><line x1="0" y1="28.5" x2="10" y2="28.5" '
@@ -180,20 +195,20 @@ def md_to_html(text):
             j = i
             while j < len(lines) and lines[j].strip():
                 j += 1
-            out.append("\n".join(lines[i:j]))
+            _add("\n".join(lines[i:j]))
             i = j
             continue
         m = re.match(r"^(#{1,4})\s+(.*)$", s)
         if m:
             n = len(m.group(1))
-            out.append(f"<h{n}>{inline(m.group(2))}</h{n}>")
+            _add(f"<h{n}>{inline(m.group(2))}</h{n}>")
             i += 1
             continue
         if s.startswith("|"):
             j = i
             while j < len(lines) and lines[j].strip().startswith("|"):
                 j += 1
-            out.append(_table([l for l in lines[i:j]]))
+            _add(_table([l for l in lines[i:j]]))
             i = j
             continue
         if s.startswith(">"):
@@ -202,11 +217,11 @@ def md_to_html(text):
             while j < len(lines) and lines[j].strip().startswith(">"):
                 buf.append(re.sub(r"^\s*>\s?", "", lines[j]))
                 j += 1
-            out.append('<div class="note">' + md_to_html("\n".join(buf)) + "</div>")
+            _add('<div class="note">' + md_to_html("\n".join(buf)) + "</div>")
             i = j
             continue
         if s == "---":
-            out.append("<hr>")
+            _add("<hr>")
             i += 1
             continue
         if LIST_RE.match(raw):
@@ -220,23 +235,39 @@ def md_to_html(text):
                 else:
                     break
                 j += 1
-            out.append(_list(items))
+            _add(_list(items))
             i = j
             continue
         buf, j = [s], i + 1
         while j < len(lines) and lines[j].strip() and not is_block_start(lines[j].strip()):
             buf.append(lines[j].strip())
             j += 1
-        out.append("<p>" + inline(" ".join(buf)) + "</p>")
+        _add("<p>" + inline(" ".join(buf)) + "</p>")
         i = j
     res, k = [], 0
+    card = False
+
+    def mark(n):
+        return f'<i class="sp" data-l="{offset + lnos[n]}"></i>' if offset is not None else ""
     while k < len(out):          # keep each heading on the same column/page as the block after it
-        if re.match(r"<h[1-4]>", out[k]) and k + 1 < len(out) and not out[k + 1].startswith(("\x01", "<h")):
-            res.append('<div class="keep">' + out[k] + out[k + 1] + "</div>")
+        o = out[k]
+        is_head = re.match(r"<h[1-3]>", o)
+        if card and (o.startswith("\x01") or is_head):
+            res.append("</div>")
+            card = False
+        if is_head and o.startswith("<h3>"):
+            kind = _card_kind(o)
+            if kind:
+                res.append(f'<div class="card {kind}">')
+                card = True
+        if re.match(r"<h[1-4]>", o) and k + 1 < len(out) and not out[k + 1].startswith(("\x01", "<h")):
+            res.append(mark(k) + '<div class="keep">' + o + out[k + 1] + "</div>")
             k += 2
         else:
-            res.append(out[k].lstrip("\x01"))
+            res.append(("" if o.startswith("\x01") else mark(k)) + o.lstrip("\x01"))
             k += 1
+    if card:
+        res.append("</div>")
     return "\n".join(res)
 
 
@@ -260,6 +291,43 @@ def parse_pages(fname, tab, secname, color):
                 meta[key] = val.strip()
         pages.append(dict(meta, body=text[m.end():end], file=fname, tab=tab, sec=secname, color=color))
     return pages
+
+
+SPLITS_FILE = OUT / "splits.json"
+
+
+def _open_containers(lines, upto):
+    """The ::: container lines still open just before line `upto` (outermost first)."""
+    stack, fence = [], False
+    for l in lines[:upto]:
+        t = l.strip()
+        if t.startswith("```"):
+            fence = not fence
+        elif not fence and t.startswith(":::"):
+            if t[3:].strip():
+                stack.append(t)
+            elif stack:
+                stack.pop()
+    return stack
+
+
+def paginate(pages, splits):
+    """Cut pages at the source lines in `splits` (found by measuring in the browser): auto '(cont.)' pages."""
+    out = []
+    for p in pages:
+        key = f'{p["file"]}::{p["title"]}'
+        lines = p["body"].split("\n")
+        cuts = sorted(c for c in set(splits.get(key, [])) if 0 < c < len(lines))
+        bounds = [0] + cuts + [len(lines)]
+        for k in range(len(bounds) - 1):
+            a, b = bounds[k], bounds[k + 1]
+            pre, post = _open_containers(lines, a), _open_containers(lines, b)
+            q = dict(p, key=key, offset=a - len(pre),
+                     body="\n".join(pre + lines[a:b] + [":::"] * len(post)))
+            if k:
+                q.update(title=p["title"] + " (cont.)", index=[], cont=True)
+            out.append(q)
+    return out
 
 
 def run_checks(pages):
@@ -317,13 +385,13 @@ def build_index_md(entries, pages_per_entry_page):
     return "\n".join(md) + "\n"
 
 
-def assemble():
+def assemble(splits=None):
     content = []
     for fname, tab, sec, color in SECTIONS:
         if fname == INDEX_FILE:
             content.append("INDEX")
         else:
-            content.extend(parse_pages(fname, tab, sec, color))
+            content.extend(paginate(parse_pages(fname, tab, sec, color), splits or {}))
     idx_meta = next(s for s in SECTIONS if s[0] == INDEX_FILE)
     n_idx = 1
     for _ in range(10):
@@ -340,7 +408,7 @@ def assemble():
         for p in pages:
             if p.get("placeholder"):
                 continue
-            for t in p["index"] + [p["title"]]:
+            for t in p["index"] + ([] if p.get("cont") else [p["title"]]):
                 key = t
                 lst = entries.setdefault(key, [])
                 if (p["pno"], p["tab"]) not in lst:
@@ -366,88 +434,120 @@ def assemble():
     return final, len(merged)
 
 
-CSS = r"""
-/* "Calm" design (v2): ADD-friendly. Big readable text, lots of white space, no grid lines,
-   soft tinted boxes, one accent colour per tab, answers highlighted, sources pushed out of the way. */
+FONT_DIR = ROOT / "tools" / "fonts"
+FONT_CSS = "".join(
+    f'@font-face {{ font-family:"Atkinson Hyperlegible"; font-weight:{w}; src:url(data:font/ttf;base64,'
+    f'{base64.b64encode((FONT_DIR / f"AtkinsonHyperlegible-{n}.ttf").read_bytes()).decode()}) format("truetype"); }}\n'
+    for n, w in (("Regular", 400), ("Bold", 700)) if (FONT_DIR / f"AtkinsonHyperlegible-{n}.ttf").exists())
+
+CSS = FONT_CSS + r"""
+/* v3 "study card" design. Based on dyslexia/ADHD-friendly print guidance (BDA-style: 11.5-14 pt sans, 1.5 line
+   spacing, dark-grey text, bold not italics, predictable repeated components, icons as anchors, lots of space).
+   Font: Atkinson Hyperlegible (Braille Institute, OFL) - letters and digits that can't be confused (0/O, 1/l/I).
+   Three card types, always the same look:  yellow bulb = the idea  ·  blue pencil = worked example  ·  orange = trap. */
 @page { size: letter; margin: 0.4in; }
-:root { --ink:#1d1d1f; --muted:#6b6b70; --line:#d9d9de; }
+:root { --ink:#242424; --muted:#6a6a6a; --line:#dcdcdc; }
 * { box-sizing: border-box; }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { margin:0; font-family: "Liberation Sans", Arial, Helvetica, sans-serif; font-size: 10.2pt; line-height: 1.36;
-       color:var(--ink); background:#888; }
-.page { --tint: color-mix(in srgb, var(--c) 10%, white); --tint2: color-mix(in srgb, var(--c) 22%, white);
-        position: relative; width: 7.7in; min-height: 10.2in; margin: 0.3in auto; padding: 0 0.5in 0 0;
+body { margin:0; font-family: "Atkinson Hyperlegible", "DejaVu Sans", Arial, sans-serif; font-size: 11.5pt;
+       line-height: 1.5; color:var(--ink); background:#8a8a8a; }
+.page { --tint: color-mix(in srgb, var(--c) 8%, white); --tint2: color-mix(in srgb, var(--c) 20%, white);
+        --dark: color-mix(in srgb, var(--c) 78%, black);
+        position: relative; width: 7.7in; min-height: 10.2in; margin: 0.3in auto; padding: 0 0.52in 0 0;
         background:#fff; break-after: page; page-break-after: always; overflow: visible;
         display:flex; flex-direction:column; }
 .page > * { flex: none; }
 .page:last-child { break-after: auto; }
 @media screen { .page { box-shadow: 0 0 6px #333; outline: 0.4in solid #fff; } .page.over { outline-color:#f88; } }
 @media print { body { background:#fff; } .page { margin:0; } }
-.thumb { position:absolute; right:0; width:0.36in; height:0.6in; background:var(--c); color:#fff; font-weight:700;
-         font-size:9pt; writing-mode: vertical-rl; text-align:center; line-height:0.36in; border-radius:6px 0 0 6px; }
-.rh { display:flex; align-items:center; gap:0.14in; padding:0 0 6px 0; margin-bottom:10px;
-      border-bottom: 2px solid var(--tint2); }
-.rh .tc { background:var(--c); color:#fff; font-weight:700; padding:2px 9px; font-size:10.5pt; border-radius:5px; }
+i.sp { display:none; }
+.thumb { position:absolute; right:0; width:0.38in; height:0.62in; background:var(--c); color:#fff; font-weight:700;
+         font-size:9.5pt; writing-mode: vertical-rl; text-align:center; line-height:0.38in; border-radius:8px 0 0 8px; }
+/* page header band */
+.rh { display:flex; align-items:center; gap:12px; background:var(--c); color:#fff; border-radius:12px;
+      padding:9px 10px 9px 14px; margin-bottom:14px; }
+.rh .tc { font-weight:700; font-size:10pt; background:rgba(255,255,255,.22); padding:1px 8px; border-radius:6px;
+          letter-spacing:.05em; }
 .rh .sn { display:none; }
-.rh .pt { font-weight:700; font-size:15pt; flex:1; line-height:1.15; }
-.rh .ru { font-size:7.5pt; color:var(--muted); }
-.rh .pn { font-weight:700; font-size:15pt; color:var(--c); min-width:0.4in; text-align:right; }
-h1 { font-size:15pt; margin:6px 0 6px; } h2 { font-size:12.5pt; margin:11px 0 5px; }
-h3 { font-size:11.5pt; margin:11px 0 4px; padding-left:8px; border-left:4px solid var(--c); line-height:1.2; }
-h4 { font-size:10.5pt; margin:8px 0 3px; color:var(--muted); }
-.keep > h3:first-child, .cols2 > .keep:first-child > h3:first-child { margin-top:2px; }
-p { margin: 3px 0 7px; } ul, ol { margin:3px 0 8px; padding-left: 1.25em; } li { margin: 0 0 3px; }
-li::marker { color: var(--c); }
-strong { font-weight:700; }
-table { border-collapse: collapse; margin: 5px 0 10px; font-size: 9.5pt; }
-th, td { border: none; border-bottom: 1px solid var(--line); padding: 2px 7px; vertical-align: top; text-align:left; }
-th { background: var(--tint); font-weight:700; border-bottom: 2px solid var(--tint2); }
-tbody tr:nth-child(even) td { background:#f7f7f9; }
+.rh .pt { flex:1; font-weight:700; font-size:16pt; line-height:1.15; }
+.rh .ru { font-size:8pt; opacity:.85; white-space:nowrap; }
+.rh .pn { background:#fff; color:var(--dark); font-weight:700; font-size:15pt; width:0.46in; height:0.46in;
+          border-radius:50%; display:flex; align-items:center; justify-content:center; flex:none; }
+/* type */
+h1 { font-size:18pt; margin:6px 0 8px; color:var(--dark); }
+h2 { font-size:14pt; margin:16px 0 6px; color:var(--dark); }
+h3 { font-size:13pt; margin:16px 0 6px; color:var(--dark); line-height:1.25; }
+h3::before { content:""; display:inline-block; width:10px; height:10px; border-radius:3px; background:var(--c);
+             margin-right:8px; vertical-align:1px; }
+h4 { font-size:11.5pt; margin:10px 0 4px; }
+p { margin: 4px 0 9px; } ul, ol { margin:4px 0 10px; padding-left: 1.3em; } li { margin: 0 0 4px; }
+li::marker { color: var(--c); font-weight:700; }
+strong, b { font-weight:700; color:#111; }
+em, i { font-style: normal; font-weight:700; }
+.keep > h3:first-child, .cols2 > .keep:first-child > h3:first-child { margin-top:4px; }
+/* tables: no grid, rounded, light zebra */
+table { border-collapse: separate; border-spacing:0; margin: 6px 0 12px; font-size: 10.5pt; line-height:1.35;
+        border:1px solid var(--line); border-radius:9px; overflow:hidden; background:#fff; }
+th, td { border:none; border-bottom: 1px solid var(--line); padding: 4px 9px; vertical-align: top; text-align:left; }
+tbody tr:last-child td { border-bottom:none; }
+th { background: var(--tint2); font-weight:700; color:#111; }
+tbody tr:nth-child(even) td { background:#f7f7f7; }
 table.full, .full table { width:100%; }
-code { font-family: "Liberation Mono", "Courier New", monospace; font-size: 9pt; }
-pre { font-family: "Liberation Mono", "Courier New", monospace; font-size: 8.5pt; line-height:1.2; margin:5px 0;
-      background:#f5f5f7; border-radius:6px; padding:6px 9px; white-space: pre; }
-.cols2 { column-count:2; column-gap:0.38in; } .cols3 { column-count:3; column-gap:0.28in; }
-.cols2 > *, .cols3 > *, .keep { break-inside: avoid; }
+code { font-family: "DejaVu Sans Mono", monospace; font-size: 9.5pt; }
+pre { font-family: "DejaVu Sans Mono", monospace; font-size: 9pt; line-height:1.25; margin:6px 0 10px;
+      background:#f4f4f4; border-radius:9px; padding:8px 11px; white-space: pre; }
+.cols2 { column-count:2; column-gap:0.4in; } .cols3 { column-count:3; column-gap:0.3in; }
+.cols2 > *, .cols3 > *, .keep, .card { break-inside: avoid; }
 .grid2 { display:grid; grid-template-columns: 1fr 1fr; gap: 0 0.35in; }
 .grid3 { display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 0 0.25in; }
-.box, .warn, .ex, .bg, .note { border:none; border-radius:8px; padding:8px 12px; margin:8px 0 10px; break-inside: avoid; }
-.box { background: var(--tint); }
-.plain { background:#eaf4fc; border-left:6px solid #3a86c8; border-radius:0 10px 10px 0; padding:9px 14px;
-         margin:0 0 10px; font-size:10.2pt; line-height:1.4; break-inside: avoid; }
-.plain .bt { color:#1f5f99; font-size:10.5pt; }
-.plain .bt::before { content:"💡 "; }
-.plain p { margin:2px 0 5px; } .plain ul { margin:2px 0 4px; } .plain > :last-child { margin-bottom:0; }
-.warn { background:#fff4d6; border-left:6px solid #e0a100; border-radius:0 8px 8px 0; }
-.ex { background: var(--tint); }
-.bg { background:#f2f2f4; color:#444; font-size: 9pt; }
-.note { background:#f2f2f4; border-left:5px solid var(--c); border-radius:0 8px 8px 0; }
-.box > :last-child, .warn > :last-child, .ex > :last-child, .bg > :last-child, .note > :last-child { margin-bottom:0; }
-.box table, .warn table, .ex table { background:#fff; }
-.bt { display:block; font-weight:700; font-size: 10pt; margin-bottom:3px; }
-.warn .bt { color:#8a5a00; }
-.chk { font-size: 6.5pt; color:#2e7d32; border:1px solid #9ccc9f; border-radius:8px; padding:0 5px; white-space:nowrap;
-       vertical-align: 2px; font-weight:400; }
+/* the three card types (+ neutral box) */
+.bt { display:flex; align-items:center; gap:8px; font-weight:700; font-size:11.5pt; margin-bottom:5px; }
+.plain { background:#fff4cc; border-radius:14px; padding:10px 16px 11px; margin:0 0 14px; break-inside: avoid; }
+.plain .bt { color:#6b4c00; }
+.plain .bt::before { content:""; width:22px; height:22px; flex:none; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.5a6.5 6.5 0 0 0-3.8 11.8c.7.5 1.1 1.3 1.1 2.2h5.4c0-.9.4-1.7 1.1-2.2A6.5 6.5 0 0 0 12 2.5z' fill='%23ffd23f' stroke='%237a5600' stroke-width='1.7' stroke-linejoin='round'/%3E%3Cpath d='M9.5 19h5M10.5 21.5h3' stroke='%237a5600' stroke-width='1.7' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain; }
+.plain p { margin:2px 0 6px; } .plain ul { margin:2px 0 4px; }
+.card { border-radius:14px; padding:2px 15px 8px; margin:12px 0; }
+.card h3 { margin-top:9px; }
+.card-ex { background:#e9f1fc; }
+.card-ex h3::before { width:18px; height:18px; border-radius:0; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 20l1-4.5L16 4.5l3.5 3.5L8.5 19z' fill='%23bcd4f5' stroke='%231f4f8f' stroke-width='1.7' stroke-linejoin='round'/%3E%3Cpath d='M13.5 7l3.5 3.5' stroke='%231f4f8f' stroke-width='1.7'/%3E%3C/svg%3E") no-repeat center/contain;
+                      vertical-align:-3px; }
+.card-ex strong { background: linear-gradient(transparent 58%, #ffe27a 58%); }
+.card-warn, .warn { background:#ffefdf; }
+.card-warn h3::before { width:18px; height:18px; border-radius:0; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.8l10 17.7H2z' fill='%23ffb547' stroke='%23944a00' stroke-width='1.7' stroke-linejoin='round'/%3E%3Cpath d='M12 9.5v5M12 17.3v.4' stroke='%23944a00' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;
+                        vertical-align:-3px; }
+.warn { border-radius:14px; padding:10px 15px; margin:10px 0 12px; break-inside: avoid; }
+.warn .bt { color:#7a3d00; }
+.warn .bt::before { content:""; width:20px; height:20px; flex:none; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.8l10 17.7H2z' fill='%23ffb547' stroke='%23944a00' stroke-width='1.7' stroke-linejoin='round'/%3E%3Cpath d='M12 9.5v5M12 17.3v.4' stroke='%23944a00' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain; }
+.box, .ex, .note { background: var(--tint); border-radius:14px; padding:10px 15px; margin:10px 0 12px;
+                   break-inside: avoid; }
+.bg { background:#f3f3f3; border:1.5px dashed #bdbdbd; color:#555; font-size:10pt; border-radius:12px;
+      padding:8px 14px; margin:10px 0; break-inside: avoid; }
+.box > :last-child, .warn > :last-child, .ex > :last-child, .bg > :last-child, .note > :last-child,
+.plain > :last-child, .card > :last-child { margin-bottom:0; }
+.box table, .warn table, .ex table, .card table, .plain table { background:#fff; }
+.chk { font-size: 7.5pt; color:#2c6e3c; background:#e4f3e8; border-radius:8px; padding:1px 7px; white-space:nowrap;
+       vertical-align: 2px; font-weight:400; margin-left:4px; }
 .unv { font-weight:700; }
-.ruled { border:1.5px solid var(--line); border-radius:8px; padding:6px 10px; margin:10px 0 4px; min-height:0.9in;
+.ruled { border:1.5px solid #cfcfcf; border-radius:14px; padding:7px 12px; margin:12px 0 4px; min-height:0.9in;
   flex: 1 1 auto; position: relative; overflow: hidden; }
-.rlines { position:absolute; left:10px; top:0.1in; width:calc(100% - 20px); height:calc(100% - 0.15in); }
-.ruled .bt { position:relative; z-index:1; background:#fff; display:inline-block; padding-right:6px; color:var(--muted); }
+.rlines { position:absolute; left:12px; top:0.12in; width:calc(100% - 24px); height:calc(100% - 0.18in); }
+.ruled .bt { position:relative; z-index:1; background:#fff; display:inline-flex; padding-right:6px; color:var(--muted); }
 .page:has(.ruled) > .ruled { flex: 1 1 auto; }
-.small { font-size: 9pt; } .tiny { font-size: 8pt; } .big { font-size: 13pt; }
-.src { font-size: 7pt; color:#8a8a90; margin-top:auto; padding-top:10px; line-height:1.3; }
+.small { font-size: 10pt; } .tiny { font-size: 9pt; } .big { font-size: 14pt; }
+.src { font-size: 7.5pt; color:#8a8a8a; margin-top:auto; padding-top:12px; line-height:1.35; }
 .page:has(.ruled) .src { margin-top:4px; padding-top:2px; }
-svg { max-width: 100%; } svg text { font-family: "Liberation Sans", Arial, sans-serif; }
-.idx { column-count: 3; column-gap: 0.28in; font-size: 9pt; line-height: 1.32; }
-.il { font-weight: 700; font-size: 12pt; color:var(--c); border-bottom:2px solid var(--tint2); padding: 0 2px;
-      margin: 8px 0 3px; break-after: avoid; }
+svg { max-width: 100%; } svg text { font-family: "DejaVu Sans", Arial, sans-serif; }
+.idx { column-count: 3; column-gap: 0.28in; font-size: 9.5pt; line-height: 1.38; }
+.il { font-weight: 700; font-size: 13pt; color:#fff; background:#444; border-radius:6px; padding: 0 7px;
+      margin: 8px 0 4px; break-after: avoid; display:inline-block; }
 .ie { break-inside: avoid; text-indent: -0.9em; padding-left: 0.9em; }
-.it { font-size: 7pt; color:var(--muted); } .ip { white-space: nowrap; }
-.gen td, .gen th { text-align:center; padding: 1px 4px; }
-.bin { font-family: "Liberation Mono", monospace; font-size: 7.9pt; line-height: 1.5; }
-.bin td { padding: 0 2px; white-space: nowrap; border-bottom:none; } .bin td.d { font-weight:700; text-align:right; border-left:2px solid var(--tint2); }
+.it { font-size: 7.5pt; color:var(--muted); } .ip { white-space: nowrap; }
+.gen { font-size: 9.5pt; } .gen td, .gen th { text-align:center; padding: 2px 5px; }
+.bin { font-family: "DejaVu Sans Mono", monospace; font-size: 7.9pt; line-height: 1.5; }
+.bin td { padding: 0 3px; white-space: nowrap; border-bottom:none; }
+.bin td.d { font-weight:700; text-align:right; border-left:2px solid var(--tint2); }
 .bin tr:nth-child(4n) td { border-bottom: 1.5px solid var(--line); }
-.cover h1 { font-size: 28pt; margin-top: 0.2in; } .cover table { font-size: 9pt; }
+.cover h1 { font-size: 30pt; margin-top: 0.15in; } .cover table { font-size: 10pt; }
 """
 
 JS = r"""
@@ -458,6 +558,27 @@ window.__binderCheck = function () {
     if (h > max + 1) { p.classList.add('over'); bad.push(p.dataset.pno + ' ' + p.dataset.title + ' (' + (h / 96).toFixed(2) + ' in)'); }
   });
   return bad;
+};
+window.__binderCuts = function (reserve) {
+  /* for each overfull page: the source line of the first block that crosses the bottom edge */
+  var max = %(max)f * 96, cuts = [], bad = [];
+  document.querySelectorAll('.page').forEach(function (p) {
+    var r0 = p.getBoundingClientRect();
+    if (r0.height <= max + 1 || !p.dataset.key) { if (r0.height > max + 1) bad.push(p.dataset.pno + ' ' + p.dataset.title); return; }
+    var ms = Array.prototype.slice.call(p.querySelectorAll('i.sp')), rows = [];
+    ms.forEach(function (m) {
+      var el = m.nextElementSibling; if (!el) return;
+      var r = el.getBoundingClientRect();
+      rows.push({l: +m.dataset.l, b: r.bottom - r0.top, src: el.classList.contains('src')});
+    });
+    rows.sort(function (a, b) { return a.l - b.l; });
+    var lim = max - reserve * 96, k = -1;
+    for (var i = 0; i < rows.length; i++) { if (rows[i].b > lim) { k = i; break; } }
+    if (k >= 0 && rows[k].src) k -= 1;
+    if (k <= 0) { bad.push(p.dataset.pno + ' ' + p.dataset.title + ' (one block taller than a page)'); return; }
+    cuts.push([p.dataset.key, rows[k].l]);
+  });
+  return {cuts: cuts, bad: bad};
 };
 window.__binderSplit = function () {
   /* debug: for each overfull page, where each heading / top-level block sits (inches from page top) */
@@ -483,20 +604,22 @@ def render_page(p):
     rule = f'<span class="ru">{html.escape(p["rule"])}</span>' if p.get("rule") else ""
     cls = "page cover" if p.get("cover") == "yes" else "page"
     return (f'<section class="{cls}" style="--c:{p["color"]}" data-pno="{p["pno"]}" '
-            f'data-title="{html.escape(p["title"])}">'
+            f'data-title="{html.escape(p["title"])}" data-key="{html.escape(p.get("key", ""))}">'
             f'<div class="thumb" style="top:{top:.2f}in">{p["tab"]}</div>'
             f'<div class="rh"><span class="tc">{p["tab"]}</span><span class="sn">{html.escape(p["sec"])}</span>'
             f'<span class="pt">{inline(p["title"])}</span>{rule}<span class="pn">{p["pno"]}</span></div>'
-            f'{md_to_html(p["body"])}</section>')
+            f'{md_to_html(p["body"], None if p["tab"] == "INDEX" else p.get("offset", 0))}</section>')
 
 
-def build():
+def build(splits=None, quiet=False):
     errors, n_checks = run_checks([p for f, *_ in SECTIONS if f != INDEX_FILE
                                    for p in parse_pages(f, *next(s for s in SECTIONS if s[0] == f)[1:])])
     if errors:
         print("VERIFICATION FAILED:\n  " + "\n  ".join(errors))
         sys.exit(1)
-    pages, n_terms = assemble()
+    if splits is None:
+        splits = json.loads(SPLITS_FILE.read_text()) if SPLITS_FILE.exists() else {}
+    pages, n_terms = assemble(splits)
     OUT.mkdir(exist_ok=True)
     body = "\n".join(render_page(p) for p in pages)
     doc = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Circuit Lab B Binder</title>'
@@ -509,6 +632,8 @@ def build():
     (OUT / "page-map.json").write_text(json.dumps(
         {"pages": [{"pno": p["pno"], "tab": p["tab"], "title": p["title"]} for p in pages]}, indent=1,
         ensure_ascii=False), encoding="utf-8")
+    if quiet:
+        return pages
     print(f"built {OUT / 'binder.html'}: {len(pages)} pages, {n_terms} index terms, {n_checks} verified examples")
     for tab, nums in toc.items():
         print(f"  {tab:6} pp. {nums[0]}–{nums[-1]} ({len(nums)})")
@@ -531,6 +656,7 @@ def _free_port():
 
 
 def render_pdf(n_pages):
+    """Open the binder in headless Firefox, auto-split overfull pages until every page fits, then print the PDF."""
     gd = shutil.which("geckodriver")
     if not gd:
         print("no geckodriver/firefox: open binder/build/binder.html in a browser → Print → Save as PDF")
@@ -551,7 +677,24 @@ def render_pdf(n_pages):
                 time.sleep(0.2)
         sid = _wd(wport, "POST", "/session", {"capabilities": {"alwaysMatch": {
             "moz:firefoxOptions": {"args": ["-headless"]}}}})["value"]["sessionId"]
-        _wd(wport, "POST", f"/session/{sid}/url", {"url": f"http://127.0.0.1:{hport}/binder.html"})
+        splits = {}
+        for it in range(12):
+            pages = build(splits, quiet=True)
+            _wd(wport, "POST", f"/session/{sid}/url", {"url": f"http://127.0.0.1:{hport}/binder.html?{it}"})
+            res = _wd(wport, "POST", f"/session/{sid}/execute/sync",
+                      {"script": "return window.__binderCuts(0.12);", "args": []})["value"]
+            if res["bad"]:
+                print("CANNOT AUTO-SPLIT:\n  " + "\n  ".join(res["bad"]))
+            if not res["cuts"]:
+                break
+            for key, line in res["cuts"]:
+                splits.setdefault(key, []).append(line)
+            print(f"  pagination pass {it + 1}: split {len(res['cuts'])} page(s)")
+        SPLITS_FILE.write_text(json.dumps({k: sorted(v) for k, v in sorted(splits.items())}, indent=1,
+                                          ensure_ascii=False), encoding="utf-8")
+        pages = build(splits)
+        n_pages = len(pages)
+        _wd(wport, "POST", f"/session/{sid}/url", {"url": f"http://127.0.0.1:{hport}/binder.html?final"})
         over = _wd(wport, "POST", f"/session/{sid}/execute/sync",
                    {"script": "return window.__binderCheck();", "args": []})["value"]
         if os.environ.get("BINDER_SPLIT"):
@@ -576,6 +719,7 @@ def render_pdf(n_pages):
 
 
 if __name__ == "__main__":
-    pages = build()
     if "--pdf" in sys.argv:
-        render_pdf(len(pages))
+        render_pdf(0)
+    else:
+        build()
