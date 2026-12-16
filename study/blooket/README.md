@@ -13,9 +13,21 @@ Long tables (full colour chart, binary 0–255, R_eq tables, pinout drawings) st
 
 ## Live set
 
-Imported 2026-12-16 into Blooket account **robosalvy** as "Circuit Lab B — HUSO 2027 (binder drill)" (267 questions, **private**):
-https://dashboard.blooket.com/set/6b22ee54c886cf345b59a1c9. Blooket's own **CSV Upload** option accepted `circuit-lab-blooket-ALL.csv` as is.
-If you change questions, rebuild, then re-upload into that set (or a new one).
+**Current:** "Circuit Lab B — HUSO 2027 (must-know)", 211 questions, **private**, Blooket account **robosalvy**:
+https://dashboard.blooket.com/set/6b22f1eb644b22d1ec350614 (uploaded 2026-12-16 with Blooket's **CSV Upload**; correct
+answers checked against the key after import).
+
+Superseded: the first 267-question version, "Circuit Lab B — HUSO 2027 (binder drill)",
+https://dashboard.blooket.com/set/6b22ee54c886cf345b59a1c9. It still has the 56 lookup-only questions.
+
+If you change questions, rebuild, then upload into a fresh set (CSV import adds to a set; it doesn't replace it).
+
+## What got cut and why
+
+56 questions were pure table look-ups (colour-code digits, IC part numbers, battery chemistries, wire colours,
+Boolean law table, history dates and nationalities…). Memorizing them is wasted effort because the binder answers
+them in seconds. They're now at the bottom of `answer-key.md` as **binder look-up drills**: practice finding each
+one in under 10 seconds. To move a question between the two lists, edit `LOOKUP_PREFIXES` in `build_blooket.py`.
 
 ## Files
 
