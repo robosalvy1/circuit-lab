@@ -1,0 +1,21 @@
+"Blooket
+Import Template",,,,,,,
+Question #,Question Text,Answer 1,Answer 2,"Answer 3
+(Optional)","Answer 4
+(Optional)","Time Limit (sec)
+(Max: 300 seconds)","Correct Answer(s)
+(Only include Answer #)"
+1,You see a word on the test and don't know where it is in the binder. Where do you go FIRST?,FORM tab,LAB tab,Flip through M0–M10,INDEX tab (A–Z),20,4
+2,"You need a formula FAST (LED resistor, KVL, De Morgan…). Which tab?",LAB,INDEX,M0,"FORM (red, 2 pages)",20,4
+3,"The hands-on task cards (mystery resistor, 3-way switch, etc.) are in which tab?",M10,LAB (dark green),FORM,M5,20,2
+4,Convert 173 to 8-bit binary in the fastest way with the binder:,Use the FORM sheet,Divide by 2 eight times,Look it up in the M8 Binary 0–255 table,Skip it,20,3
+5,You need 470 Ω ‖ 680 Ω quickly. Fastest binder move?,M5 R_eq lookup table (row × column),FORM Coulomb section,M10 breadboard page,M9 Kirchhoff page,20,1
+6,Need to know which pins are the inputs of a 7486 chip. Which tab?,M3,M7,M6,M10 (7400-series pinouts),20,4
+7,"In our plan, Partner B (""Builder"") does what first?",History questions,Written test in order,"The hands-on task(s), using LAB + M10",Only checks answers,20,3
+8,How long before you skip a written question and circle it?,Never skip,About 2 minutes,30 seconds,5 minutes,20,2
+9,What do you do in the last 5 minutes (45–50)?,Swap and check each other's work,Erase guesses,Re-read the binder,Start the hands-on,20,1
+10,A multiple-choice question you can't solve with 1 minute left. What do you do?,Pick all answers,Leave it blank,Guess — never leave a blank,Write 'skip',20,3
+11,Rule R2.c lets you remove binder pages. Which pages should you pull out and lay flat?,The LAB cards,The 2 FORM (formula) sheets,The INDEX,None — not allowed,20,2
+12,What should you ask the event supervisor about in the first 2 minutes (R-II.b)?,Breadboard internal wiring / rails,Extra time,The answer key,Which partner to use,20,1
+13,"Partial credit tip: on a calc you can't finish, what should you still write?",Nothing,Just a guess number,'I don't know',Formula + substituted numbers,20,4
+14,How many Class III calculators can our team bring (R2.b)?,2,Unlimited,1,0,20,1

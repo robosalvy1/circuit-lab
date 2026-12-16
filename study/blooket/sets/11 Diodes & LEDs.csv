@@ -1,0 +1,27 @@
+"Blooket
+Import Template",,,,,,,
+Question #,Question Text,Answer 1,Answer 2,"Answer 3
+(Optional)","Answer 4
+(Optional)","Time Limit (sec)
+(Max: 300 seconds)","Correct Answer(s)
+(Only include Answer #)"
+1,The stripe/band on a diode marks the…,Positive end,Middle,Anode (+),Cathode (−),20,4
+2,Which LED leg goes toward + (anode)?,Either,The short leg,The flat-edge side,The LONG leg,20,4
+3,The FLAT edge on an LED's rim marks the…,Anode,Cathode,Colour,Brightest side,20,2
+4,Forward voltage drop of a silicon diode?,≈2.0 V,≈0.3 V,≈0.7 V,≈5 V,20,3
+5,Germanium diode forward drop?,≈0.3 V,≈1.5 V,≈3.2 V,≈0.7 V,20,1
+6,Which diode has the LOWEST forward drop (~0.2–0.4 V)?,Silicon rectifier,Zener,LED,Schottky,20,4
+7,A Zener diode is designed to work in…,Light,Forward bias only,Reverse breakdown (holds a fixed voltage),AC only,20,3
+8,Doping silicon with phosphorus (5 valence e⁻) makes…,a Zener,n-type,p-type,an insulator,20,2
+9,Doping silicon with boron (3 valence e⁻) makes…,p-type,an LED,a conductor,n-type,20,1
+10,Majority carriers in p-type silicon?,Neutrons,Electrons,Holes,Protons,20,3
+11,Forward bias means…,No voltage,Anode at higher voltage than cathode,Cathode higher than anode,AC on the diode,20,2
+12,A reverse-biased diode acts like…,An open switch,A battery,A short wire,A resistor of 1 Ω,20,1
+13,Which LED needs the MOST forward voltage?,Red (~2.0 V),Infrared (~1.2 V),Yellow (~2.1 V),Blue/white (~3.2 V),20,4
+14,Why must an LED have a series resistor?,Limit current so it doesn't burn out,Make it AC,Make it brighter,Change its colour,20,1
+15,Red LED (2.0 V) on 9.0 V at 20 mA. Exact resistor?,550 Ω,100 Ω,450 Ω,350 Ω,40,4
+16,Calculated LED resistor is 350 Ω. Pick a standard value…,Next one down (330 Ω),Next one UP (390 Ω),Exactly 350 Ω only,0 Ω,20,2
+17,"9.0 V, a forward Si diode, and 1.0 kΩ in series. Current?",0.83 mA,8.3 mA,7.0 mA,9.0 mA,40,2
+18,A red and a blue LED in PARALLEL on one resistor. What happens?,Both off,Both equally bright,"Blue lights, red dark","Red lights, blue stays dark",30,4
+19,Easiest way to make two identical LEDs equally bright?,One with no resistor,Different resistors at random,Parallel on one resistor,Put them in series,20,4
+20,"Diode-test mode on a good Si diode, red probe on anode, reads…",9 V,0.00,≈0.5–0.7 V,OL,20,3

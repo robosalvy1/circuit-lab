@@ -1,0 +1,12 @@
+"Blooket
+Import Template",,,,,,,
+Question #,Question Text,Answer 1,Answer 2,"Answer 3
+(Optional)","Answer 4
+(Optional)","Time Limit (sec)
+(Max: 300 seconds)","Correct Answer(s)
+(Only include Answer #)"
+1,You get a parallel R_eq of 500 Ω from 220 Ω and 330 Ω. Verdict?,Wrong — must be > 550 Ω,Can't tell,Correct,Wrong — must be < 220 Ω,30,4
+2,You get a series R_eq of 150 Ω from 100 Ω and 220 Ω. Verdict?,Can't tell,Correct,Wrong — must be < 100 Ω,Wrong — must be > 220 Ω,30,4
+3,A question asks for ENERGY. Your answer is in watts. Fix?,Divide by volts,Multiply by time → joules (or kWh),It's fine,Square it,30,2
+4,"Before plugging into a formula, convert mA, kΩ, µC into…",Percent,Keep prefixes,"Base units (A, Ω, C)",Milli everything,20,3
+5,Calc for an LED's forward voltage gives 12 V. Verdict?,Suspicious — LEDs are 1.8–3.4 V,Too low,LEDs have no voltage,Normal,20,1

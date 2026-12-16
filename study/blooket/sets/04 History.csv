@@ -1,0 +1,22 @@
+"Blooket
+Import Template",,,,,,,
+Question #,Question Text,Answer 1,Answer 2,"Answer 3
+(Optional)","Answer 4
+(Optional)","Time Limit (sec)
+(Max: 300 seconds)","Correct Answer(s)
+(Only include Answer #)"
+1,"Who built the first battery (the voltaic pile, 1800)?",Franklin,Ampère,Galvani,Volta,20,4
+2,"Called ""the Newton of electricity"" (by Maxwell)?",Faraday,Coulomb,Ohm,Ampère,20,4
+3,Used a torsion balance to find the inverse-square law of electric force (1785)?,Volta,Coulomb,Ohm,Hertz,20,2
+4,Published V = IR in *Die galvanische Kette* (1827)?,Ampère,Kirchhoff,Ohm,Volta,20,3
+5,First to make and detect radio (EM) waves?,Hertz,Edison,Maxwell,Tesla,20,1
+6,Wrote *The Laws of Thought* — algebra with 0 and 1?,Ohm,Shannon,Kirchhoff,Boole,20,4
+7,Wrote the junction and loop laws while still a student (1845)?,Hertz,Ohm,Kirchhoff,Boole,20,3
+8,Which TWO tested scientists have NO unit named after them?,Ampère and Boole,Kirchhoff and Boole,Ohm and Hertz,Volta and Coulomb,20,2
+9,Which scientist was Italian?,Volta,Hertz,Ampère,Ohm,20,1
+10,Which three were German?,"Hertz, Coulomb, Boole","Coulomb, Ampère, Volta","Ohm, Kirchhoff, Hertz","Ohm, Boole, Volta",20,3
+11,Which discovery came FIRST?,Ohm's law (1827),Coulomb's law (1785),Voltaic pile (1800),Kirchhoff's laws (1845),20,2
+12,Who showed in 1937 that Boole's logic works with switch circuits?,Claude Shannon,Edison,Hertz,Tesla,20,1
+13,Who named the + and − charges (kite experiment)?,Coulomb,Volta,Ampère,Benjamin Franklin,20,4
+14,"Galvani's frog-leg ""animal electricity"" was argued against by…",Volta,Boole,Ohm,Hertz,20,1
+15,Faraday and Tesla are on the 2027 list. True or false?,Only Tesla,Only Faraday,True,False — they're trap answers,20,4

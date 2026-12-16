@@ -1,0 +1,24 @@
+"Blooket
+Import Template",,,,,,,
+Question #,Question Text,Answer 1,Answer 2,"Answer 3
+(Optional)","Answer 4
+(Optional)","Time Limit (sec)
+(Max: 300 seconds)","Correct Answer(s)
+(Only include Answer #)"
+1,4.7 kΩ = ?,47 Ω,0.0047 Ω,470 Ω,4700 Ω,20,4
+2,250 mA = ?,0.0250 A,2.50 A,25.0 A,0.250 A,20,4
+3,0.00033 A = ?,33 µA,330 µA,3.3 mA,330 mA,20,2
+4,1 kWh = how many joules?,3600 J,1000 J,3.6 × 10⁶ J,6.0 × 10⁴ J,20,3
+5,1 Ah = how many coulombs?,3600 C,60 C,1 C,1000 C,20,1
+6,1 volt is the same as 1 …,ohm per amp,coulomb per second,joule per second,joule per coulomb (J/C),20,4
+7,1 amp is the same as 1 …,watt per volt,joule per coulomb,coulomb per second (C/s),volt per second,20,3
+8,1 watt is the same as 1 …,volt per amp,joule per second (J/s),joule per coulomb,coulomb per second,20,2
+9,"""mAh"" on a battery measures…",Charge,Voltage,Power,Energy,20,1
+10,"""kWh"" on an electric bill measures…",Charge,Power,Energy,Current,20,3
+11,Unit of conductance (G = 1/R)?,tesla (T),siemens (S),henry (H),farad (F),20,2
+12,Electric field units?,N/C (= V/m),C/N,N·m,J/s,20,1
+13,How many sig figs in 0.0250 A?,2,4,5,3,20,4
+14,"12 V ÷ 470 Ω, written with correct sig figs:",0.026 A,0.03 A,0.02553 A,0.0255 A,20,1
+15,Adding 1.20 V + 0.043 V. The answer is rounded to…,Nearest volt: 1 V,All digits: 1.243 V,Fewest sig figs: 1.2 V,Fewest decimal places: 1.24 V,20,4
+16,Charge of one electron (magnitude)?,6.24 × 10¹⁸ C,1.602 × 10⁻¹⁹ C,8.99 × 10⁹ C,9.11 × 10⁻³¹ C,20,2
+17,About how many electrons make 1 coulomb?,8.99 × 10⁹,6.24 × 10¹⁸,1000,1.6 × 10⁻¹⁹,20,2

@@ -1,0 +1,24 @@
+"Blooket
+Import Template",,,,,,,
+Question #,Question Text,Answer 1,Answer 2,"Answer 3
+(Optional)","Answer 4
+(Optional)","Time Limit (sec)
+(Max: 300 seconds)","Correct Answer(s)
+(Only include Answer #)"
+1,An object GAINS electrons. Its charge becomes…,Neutral,It gains protons,Positive,Negative,20,4
+2,Charging by CONDUCTION (touching) gives the object…,A random sign,The opposite sign,No charge,The SAME sign as the charger,20,4
+3,Charging by INDUCTION (with grounding) gives the object…,The same sign,The OPPOSITE sign of the rod,No charge,Double the charge,20,2
+4,Glass rubbed with silk: the glass becomes…,Neutral,Negative (gains electrons),Positive (loses electrons),Positive (gains protons),20,3
+5,Balloon rubbed on hair: the balloon becomes…,Negative,Neutral,Magnetic,Positive,20,1
+6,A charged balloon sticks to a neutral wall because of…,Gravity,Conduction,Magnetism,Polarization,20,4
+7,Distance between two charges doubles. The force becomes…,4× bigger,½ as big,¼ as big,2× bigger,20,3
+8,Distance is cut in half. The force becomes…,¼ as big,4× bigger,2× bigger,½ as big,20,2
+9,One charge doubles AND the distance triples. Force becomes…,2/9 of F,4/9 of F,6 × F,2/3 of F,20,1
+10,A big charge and a small charge push on each other. Which feels the bigger force?,Depends on mass,The small one,Same size (Newton's 3rd law),The big one,20,3
+11,Electric field lines point…,Clockwise,"Away from +, toward −","Toward +, away from −",Along the wire only,20,2
+12,An electron in a field E feels a force…,Opposite to E,At 90° to E,Along E,Zero,20,1
+13,Closer-together field lines mean…,A weaker field,Zero field,Lines are crossing,A stronger field,20,4
+14,"Inside a closed metal shell (Faraday cage), the electric field is…",Zero,Pointing inward,Doubled,Strongest,20,1
+15,Best everyday way to REDUCE static buildup?,Rub with wool,Wear rubber soles,Dry the air,Raise humidity / ground it,20,4
+16,Why doesn't a Van de Graaff's huge voltage hurt badly?,Voltage is fake,Very tiny current/charge,It's AC,Your hair absorbs it,20,2
+17,Two forces on a charge: 3.0 N east and 4.0 N north. Net force?,1.0 N,5.0 N,12 N,7.0 N,30,2

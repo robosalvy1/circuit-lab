@@ -1,0 +1,22 @@
+"Blooket
+Import Template",,,,,,,
+Question #,Question Text,Answer 1,Answer 2,"Answer 3
+(Optional)","Answer 4
+(Optional)","Time Limit (sec)
+(Max: 300 seconds)","Correct Answer(s)
+(Only include Answer #)"
+1,How many terminals does an SPDT switch have?,4,6,2,3,20,4
+2,How many terminals does a DPDT switch have?,8,4,3,6,20,4
+3,"""Turn off the red LED and turn on the green LED with one flip"" needs a…",SPST,SPDT,Fuse,Push button NC,20,2
+4,A normally-open (NO) push button conducts…,Always,Only when released,Only while pressed,Never,20,3
+5,A hallway light controlled from 2 places uses two…,SPDT switches,DPDT switches,Relays,SPST switches,20,1
+6,"In 3-way wiring, which terminal goes to the source / lamp?",None — use a jumper,An outer pin,Either outer pin,The COMMON (usually middle pin),20,4
+7,A 3-way switch circuit behaves like which logic gate?,NAND,AND,XOR / XNOR,OR,20,3
+8,A fuse or breaker mainly protects…,Logic chips,The wires (prevents fires),People from shock,The battery chemistry,20,2
+9,A GFCI mainly protects…,People (trips at ~5 mA leakage),Motors,Against lightning,Wires from overload,20,1
+10,Where are GFCI outlets required?,Nowhere,Bedrooms only,"Near water (kitchen, bath, outdoors)",Attics,20,3
+11,A fuse blows. Replace it with…,A wire,The same rating,A bigger rating,A smaller rating always,20,2
+12,600 W device on 120 V with a 5 A fuse. Does the fuse blow?,No — exactly 5 A (blows only ABOVE),Yes — 50 A,Yes — 5 A is too much,No — only 0.2 A,40,1
+13,"Max power on a 120 V, 15 A circuit?",135 W,8 W,15 000 W,1800 W,30,4
+14,Why use a relay?,Small current safely switches a big load,To measure current,To store charge,To make AC from DC,20,1
+15,Relay coil OFF: COM is connected to…,The coil,Nothing,NO (normally open),NC (normally closed),20,4

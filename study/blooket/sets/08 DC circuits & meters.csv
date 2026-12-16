@@ -1,0 +1,33 @@
+"Blooket
+Import Template",,,,,,,
+Question #,Question Text,Answer 1,Answer 2,"Answer 3
+(Optional)","Answer 4
+(Optional)","Time Limit (sec)
+(Max: 300 seconds)","Correct Answer(s)
+(Only include Answer #)"
+1,"In SERIES, what is the same for every part?",Power,Resistance,Voltage,Current,20,4
+2,"In PARALLEL, what is the same for every branch?",Resistance,Current,Power,Voltage,20,4
+3,R_eq of resistors in parallel is always…,Bigger than the biggest,Smaller than the smallest one,The average,Equal to the biggest,20,2
+4,You ADD another resistor in parallel. Total current from the battery…,Stays the same,Goes down,Goes up,Drops to zero,20,3
+5,Two equal resistors R in parallel =,R/2,R,R²,2R,20,1
+6,Four equal 100 Ω resistors all in parallel =,50 Ω,400 Ω,100 Ω,25 Ω,20,4
+7,220 Ω ‖ 330 Ω (product over sum) =,110 Ω,550 Ω,132 Ω,275 Ω,40,3
+8,1 kΩ ‖ 10 kΩ ≈,1.1 kΩ,909 Ω,11 kΩ,5.5 kΩ,30,2
+9,1 kΩ and 4 kΩ in series on 15 V. Voltage across the 4 kΩ?,12 V,7.5 V,15 V,3 V,40,1
+10,Two parallel branches: which carries MORE current?,The one drawn on top,The bigger resistor,The smaller resistor,Always equal,20,3
+11,"12 V source, 4 Ω in series with (6 Ω ‖ 3 Ω). Total current?",3.0 A,2.0 A,0.92 A,1.2 A,60,2
+12,"Using 3 of {1,2,3,4,5 Ω}, the LARGEST R_eq possible?",12 Ω (3+4+5 in series),6 Ω,15 Ω,9 Ω,30,1
+13,An OPEN in a series circuit. Voltage across the gap?,0 V,Half the source,Can't tell,The full source voltage,20,4
+14,A wire SHORTS one bulb in a series string. That bulb… the others…,Goes out; others get brighter,Nothing changes,Gets brighter; others go out,All go out,20,1
+15,Ohmmeter on a part reads ~0.1 Ω. The part is…,A diode,Fine,Open,Shorted,20,4
+16,An ammeter is connected…,In parallel (ideal R = ∞),In SERIES (ideal R = 0),Across the battery,Either way,20,2
+17,A voltmeter is connected…,Only to ground,In PARALLEL / across (ideal R = ∞),Through the battery,In series (ideal R = 0),20,2
+18,What happens if you put an ammeter directly across a battery?,Battery charges,Reads the voltage,Reads zero safely,Short circuit — meter fuse blows,20,4
+19,A low-resistance voltmeter across a big resistor reads…,Exactly true,Zero,Higher than true,Lower than the true voltage,20,4
+20,A battery under load shows LESS than its label voltage because of…,The meter's fuse,Conventional current,Internal resistance,Static,20,3
+21,EMF 9.0 V; with a 10 Ω load the terminal voltage is 8.5 V. Internal resistance?,0.50 Ω,0.59 Ω,5.9 Ω,0.05 Ω,60,2
+22,A balanced Wheatstone bridge's middle meter reads…,Maximum,OL,The source voltage,Zero,20,4
+23,Two wires CROSS on a schematic with NO dot. They are…,Not connected,Shorted,Grounded,Connected,20,1
+24,"On a battery symbol, the LONG plate is…",Negative (−),Ground,The cathode,Positive (+),20,4
+25,An NTC thermistor's resistance when it gets hotter…,Becomes infinite,Rises,Stays the same,Drops,20,4
+26,An LDR (photoresistor) in bright light has…,Low resistance,High resistance,Negative resistance,Zero current,20,1

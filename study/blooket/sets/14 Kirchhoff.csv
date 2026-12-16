@@ -1,0 +1,15 @@
+"Blooket
+Import Template",,,,,,,
+Question #,Question Text,Answer 1,Answer 2,"Answer 3
+(Optional)","Answer 4
+(Optional)","Time Limit (sec)
+(Max: 300 seconds)","Correct Answer(s)
+(Only include Answer #)"
+1,KCL (junction rule) is based on conservation of…,Momentum,Mass,Energy,Charge,20,4
+2,KVL (loop rule) is based on conservation of…,Current,Charge,Momentum,Energy,20,4
+3,4 A and I flow INTO a node; 7 A flows out. I =,11 A,3 A,−3 A,28 A,30,2
+4,9.0 V battery loop; two resistor drops are 2.5 V and 4.0 V. Third drop?,15.5 V,6.5 V,2.5 V,0 V,30,3
+5,Your KVL answer for a current comes out NEGATIVE. That means…,It flows the other way (size is right),Current is zero,The battery is dead,You made an error,20,1
+6,"Walking a loop across a resistor WITH its current, ΔV =",+ε,+IR,0,−IR (a drop),20,4
+7,Current flows INTO a battery's + terminal. The battery is…,Open,Discharging,Being charged,Shorted,20,3
+8,Fastest method when one node joins all sources to ground?,Thévenin,Node voltage (1 unknown),Mesh with 3 loops,Guess and check,20,2
