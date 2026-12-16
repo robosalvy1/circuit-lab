@@ -111,7 +111,7 @@ The build **fails** if:
    | 11 | M8 Logic | orange | 83 |
    | 12 | M9 KVL | red-orange | 98 |
    | 13 | M10 Meters | dark brown | 102 |
-   | 14 | LAB | dark green | 112 |
+   | 14 | LAB | dark green | 110 |
 
    Stagger the tabs top-to-bottom in this order (same order as the printed thumb marks).
 4. **Sheet protectors** for the most-handled pages: **11–14** formula sheet (or keep them loose at the front: R2.c lets you
