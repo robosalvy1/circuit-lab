@@ -207,6 +207,7 @@
 <div class="ie is"><span class="iw">diagram</span><span class="ip"><b>59</b></span></div>
 <div class="ie is"><span class="iw">to expression</span><span class="ip"><b>94</b></span></div>
 </div>
+<div class="ie"><span class="iw">clue → scientist lookup</span><span class="ip"><b>33</b></span></div>
 <div class="ie"><span class="iw">coin cell CR2032</span><span class="ip"><b>46</b></span></div>
 <div class="ie"><span class="iw">colour code</span><span class="ip"><b>66</b></span></div>
 <div class="ig">
@@ -279,11 +280,11 @@
 </div>
 <div class="ie"><span class="iw">decoder</span><span class="ip"><b>98</b></span></div>
 <div class="ie"><span class="iw">demultiplexer</span><span class="ip"><b>98</b></span></div>
-<div class="ie"><span class="iw">DEMUX</span><span class="ip"><b>98</b></span></div>
 </div>
 <!-- page: Index D to E (4/13) -->
 <div class="idx">
 <div class="il">D</div>
+<div class="ie"><span class="iw">DEMUX</span><span class="ip"><b>98</b></span></div>
 <div class="ie"><span class="iw">depletion region</span><span class="ip"><b>80</b></span></div>
 <div class="ie"><span class="iw">derived units</span><span class="ip"><b>23</b></span></div>
 <div class="ie"><span class="iw">designing logic circuits</span><span class="ip"><b>94</b></span></div>
@@ -481,7 +482,10 @@
 <div class="ie is"><span class="iw">Heinrich</span><span class="ip"><b>30</b></span></div>
 <div class="ie is"><span class="iw">(Hz)</span><span class="ip"><b>23</b></span></div>
 </div>
-<div class="ie"><span class="iw">history</span><span class="ip"><b>28</b></span></div>
+<div class="ig">
+<div class="ie ih"><span class="iw">history</span><span class="ip"><b>28</b></span></div>
+<div class="ie is"><span class="iw">clues, who did it</span><span class="ip"><b>33</b></span></div>
+</div>
 <div class="ie"><span class="iw">holes</span><span class="ip"><b>80</b></span></div>
 <div class="ie"><span class="iw">hot wire</span><span class="ip"><b>51</b></span></div>
 <div class="ie"><span class="iw">house wiring colors</span><span class="ip"><b>51</b></span></div>

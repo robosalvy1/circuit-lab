@@ -49,7 +49,7 @@ SECTIONS = [
     ("HO-hands-on.md",         "LAB",   "Hands-on task cards",           "#1b5e20"),
 ]
 INDEX_FILE = "00-master-index.md"
-INDEX_LINES_PER_PAGE = 92  # rough budget: 2 columns x ~42 lines, minus letter bars
+INDEX_LINES_PER_PAGE = 118  # rough budget: 2 columns x ~42 lines, minus letter bars
 PAGE_MAX_IN = 10.2          # printable height on Letter with 0.4 in margins
 
 MARK = re.compile(r"^<!--\s*page:(.*?)-->\s*$", re.M)
@@ -387,9 +387,9 @@ def index_groups(entries):
         by.setdefault(_head(t), []).append((t, refs))
     out = []
     for h, items in by.items():
-        if len(items) == 1:
-            t, refs = items[0]
-            out.append((sort_key(t)[0], t, refs, []))
+        if len(items) == 1 or len(h) < 3:  # don't group under a bare number like "2"
+            for t, refs in items:
+                out.append((sort_key(t)[0], t, refs, []))
             continue
         disp = min((re.split(r"[\s,]+", t.strip(), maxsplit=1)[0].rstrip(",:") for t, _ in items), key=len)
         own, subs = [], {}
