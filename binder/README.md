@@ -24,7 +24,7 @@ notes, so this binder is built for one thing: **find any fact in under 10 second
 | **INDEX** | 3–10 | A–Z master index, ~800 terms, every page reference | — |
 | **FORM** | 11–14 | Formula sheet (every formula, variables, SI units, when to use) | R3.c.ii–ix |
 | **M0** | 15–22 | SI prefixes & conversions, constants & units, sig figs, algebra (2 equations, ratios, directions) | R3.b, R3.e |
-| **M1** | 23–28 | History one-pager (7 scientists) + distractors & self-quiz | R3.c.i |
+| **M1** | 23–28 | History one-pager (7 scientists) + distractors & clue → scientist lookup | R3.c.i |
 | **M2** | 29–37 | Charge, triboelectric series, Coulomb's law & field (6 worked examples), static hazards | R3.c.ii |
 | **M3** | 38–46 | DC vs AC, RMS/peak, transmission loss, batteries & chemistries, shock thresholds, house wiring | R3.c.iii |
 | **M4** | 47–53 | Q, I, V, R, resistivity, power, energy, kWh cost, battery Wh/runtime, ratio questions | R3.c.iv |

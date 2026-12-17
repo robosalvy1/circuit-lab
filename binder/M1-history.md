@@ -71,14 +71,14 @@ These people are **not** on the 2027 list, but test writers use them as **wrong 
 | Nikola Tesla | 1856–1943 · Serbian-American | **AC induction motor, polyphase AC**; unit tesla (magnetic) |
 | Claude Shannon | 1916–2001 · American | 1937 thesis: **Boole's algebra → switching circuits**; "father of information theory" |
 
-<!-- page: History quick quiz | rule: R3.c.i | index: who invented the battery -->
+<!-- page: History clues → scientist | rule: R3.c.i | index: who invented the battery; history clues, who did it; clue → scientist lookup -->
 
 :::plain In plain words
-Cover the right column with your hand and say each answer out loud. If you get **9/9 twice**, you're done with history.
+Find the **clue words** from the question in the left column. The right column says who it is.
 :::
 
-:::box 30-second self-quiz (cover the right column)
-| Question | Answer |
+:::box Clue → scientist
+| Clue in the question | Answer |
 |---|---|
 | Who invented the first battery? | Volta (voltaic pile, 1800) |
 | Inverse-square law of electric force, torsion balance? | Coulomb (1785) |

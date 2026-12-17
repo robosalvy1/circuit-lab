@@ -223,13 +223,6 @@ Read your output column top to bottom (for AB = 00, 01, 10, 11) and find it belo
 | 1110 | (A·B)′ | **NAND** |
 | 1111 | 1 | constant 1 (tie to Vcc) |
 
-### Observation table (fill in)
-| A | B | Y expected | Y observed (LED) |
-|---|---|---|---|
-| 0 | 0 | | |
-| 0 | 1 | | |
-| 1 | 0 | | |
-| 1 | 1 | | |
 
 
 <!-- page: LAB 6 · Troubleshoot a faulty circuit | rule: R-II.c.vi | index: troubleshooting; faulty circuit; finding faults; LAB 6; open fault; short fault; node voltage tracing; half-splitting -->
@@ -301,13 +294,13 @@ Two switches, one light, like on a staircase.
 - Breadboard switch pins in the **same column** (shorted).
 :::
 
-### Test table (fill in) {{check:LAB-7}}
-| SW1 | SW2 | Expected | Observed |
-|---|---|---|---|
-| up | up | ON | |
-| up | down | OFF | |
-| down | up | OFF | |
-| down | down | ON | |
+### Expected results {{check:LAB-7}}
+| SW1 | SW2 | Lamp |
+|---|---|---|
+| up | up | ON |
+| up | down | OFF |
+| down | up | OFF |
+| down | down | ON |
 Flip **either** switch from any state → LED changes. (If your "ON" rows are the other two, it's the same circuit with one switch mounted the other way — still correct.) Explain: lamp = S1 **XNOR** S2.
 
 ### Common mistake
