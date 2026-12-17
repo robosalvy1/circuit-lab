@@ -113,7 +113,7 @@ Each 4-way (DPDT) is wired between the travelers. Position 1 passes them straigh
 - Relays were the first digital logic (Shannon 1937, M1).
 :::
 
-<!-- page: Fuse & breaker calculations | rule: R3.c.vi -->
+<!-- page: Fuse & breaker calculations | rule: R3.c.vi | index: fuse, will it blow?; breaker, will it trip?; fuse rating, choosing; maximum power on a circuit -->
 
 :::plain In plain words
 **Will it blow?** Find the current with **I = P ÷ V** and compare it to the rating. Only **more than** the rating trips it.

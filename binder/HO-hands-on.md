@@ -41,8 +41,6 @@ R_x = 1000 Ω × 4.90 V / 4.12 V = **1190 Ω = 1.19 kΩ** (likely a 1.2 kΩ E12 
 R_k = 470 Ω, V_s = 5.00 V, V_k = 1.62 V → V_x = 5.00 − 1.62 = **3.38 V** → R_x = 470 × 3.38 / 1.62 = **981 Ω** (probably a 1.0 kΩ part).
 **Common mistake:** putting V_s in place of V_x: 470 × 5.00 / 1.62 = **1451 Ω** — wrong by about **48 %**.
 
-:::ruled Measured values / notes
-:::
 
 <!-- page: LAB 2 · Power supplied to a circuit | rule: R-II.c.ii | index: power supplied; measuring power; LAB 2; sense resistor; ammeter method; power check -->
 
@@ -86,8 +84,6 @@ Check: P₂₂₀ = 2.40²/220 = **26.2 mW**, P₃₃₀ = 3.58²/330 = **38.8 m
 Measured V_s = 8.74 V (label says 9 V) and I = 23.6 mA (meter in series): **P = 8.74 × 0.0236 = 0.206 W (206 mW)**.
 **Common mistake:** using the label voltage: 9 × 0.0236 = **212 mW** — about **3 %** too high.
 
-:::ruled Measured values / notes
-:::
 
 <!-- page: LAB 3 · Two LEDs equally bright | rule: R-II.c.iii | index: LEDs equally bright; equal brightness; LAB 3; LEDs in series; LED current sharing -->
 
@@ -125,8 +121,6 @@ LED brightness depends on **current**. Put both LEDs **in a line (series)**. Wit
 ### Second example: different colours → separate resistors {{check:LAB-3b}}
 5.0 V supply, red (V_f 2.0 V) and green (V_f 3.2 V), 15 mA each: R_red = (5.0 − 2.0)/0.015 = **200 Ω**, R_green = (5.0 − 3.2)/0.015 = **120 Ω**. In series they would need 2.0 + 3.2 = **5.2 V** > 5.0 V — impossible, so use two branches.
 
-:::ruled Measured values / notes
-:::
 
 <!-- page: LAB 4 · USB charger label & charge time | rule: R-II.c.iv | index: USB charger; charger label; USB power delivery; USB-PD; USB output power levels; charge time; LAB 4; power bank; mAh vs Wh; 5V 2A; label symbols input output; charging efficiency -->
 
@@ -172,8 +166,6 @@ Phone battery 4500 mAh, 3.85 V: E = 3.85 × 4.500 = **17.3 Wh**.
 ### Second example: laptop {{check:LAB-4b}}
 60 Wh laptop battery on the 65 W level: t = 60/65 = 0.923 h = **55 min** (ideal). At 20 V that power is 65/20 = **3.25 A** — matches the label line.
 
-:::ruled Measured values / notes
-:::
 
 <!-- page: LAB 5 · Logic circuit from a truth table | rule: R-II.c.v | index: logic circuit from truth table; building logic circuits; LAB 5; XOR from NAND wiring; 7400 wiring example; testing logic circuits -->
 
@@ -205,7 +197,7 @@ Floating inputs; chip backwards; 7402 pin order; forgetting chip power; LED back
 | 1 | 1 | 0 | 0 | 1 | 1 | **0** |
 **Pin plan (7400):** A → pins 1 & 4; B → pins 2 & 9; gate 1 output **pin 3 (N)** → pins 5 & 10; gate 2 out **pin 6 (P)** → pin 12; gate 3 out **pin 8 (Q)** → pin 13; **Y = pin 11** → LED. Pin 14 +5 V, pin 7 GND.
 
-<!-- page: LAB 5b · Name any 2-input truth table + observation table | rule: R-II.c.v -->
+<!-- page: LAB 5b · Name any 2-input truth table + observation table | rule: R-II.c.v | index: truth table, naming a gate from; gate identification, 2-input; observation table, logic lab -->
 
 :::plain In plain words
 Read your output column top to bottom (for AB = 00, 01, 10, 11) and find it below to see which gate it is.
@@ -281,8 +273,6 @@ Be a detective. Check the obvious stuff first, then measure voltages step by ste
 ### Second example: parallel branches {{check:LAB-6b}}
 9.0 V across two 1.0 kΩ resistors in parallel. Expected total current = 9.0/500 = **18 mA**; measured **9.0 mA** → only one branch conducts → the other branch is **open** (check its jumpers/legs).
 
-:::ruled Measured values / notes
-:::
 
 <!-- page: LAB 7 · 3-way switch with SPDT switches | rule: R-II.c.vii | index: 3-way switch, building; wiring SPDT switches; LAB 7; identify SPDT common pin; travelers, wiring -->
 
@@ -323,8 +313,6 @@ Flip **either** switch from any state → LED changes. (If your "ON" rows are th
 ### Common mistake
 Wiring the battery to an **outer** pin of SW1: the lamp then works only with SW1 in one position. Fix: re-check COM with continuity (step 1).
 
-:::ruled Measured values / notes
-:::
 
 <!-- page: LAB 8 · Build a specified equivalent resistance | rule: R-II.c.viii | index: build an equivalent resistance; specified resistance; LAB 8; resistor network design; using all resistors; target resistance; R_eq search -->
 
@@ -362,6 +350,4 @@ Given 100 Ω, 200 Ω, 50 Ω, 50 Ω; target **100 Ω**, use all four, at least on
 ### Second example {{check:LAB-8b}}
 Target **150 Ω** from 100, 220, 330, 470 Ω (any number): **220 ‖ 470 = 150 Ω** (149.9). Or 100 + (100 ‖ 100) if two 100 Ω parts are given.
 
-:::ruled Measured values / notes
-:::
 
