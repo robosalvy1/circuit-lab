@@ -3,7 +3,7 @@
 A tabbed, print-ready binder for the 50-minute event at **HUSO, Sun Feb 7, 2027**. Rule R2.c allows unlimited paper
 notes, so this binder is built for one thing: **find any fact in under 10 seconds.**
 
-- **Print this:** [`build/binder.pdf`](build/binder.pdf) (128 Letter pages). Or open [`build/binder.html`](build/binder.html)
+- **Print this:** [`build/binder.pdf`](build/binder.pdf) (129 Letter pages). Or open [`build/binder.html`](build/binder.html)
   in a browser.
 - **v3 design (2026-12-16):** a "study card" look based on dyslexia/ADHD-friendly print guidance: 11.5 pt
   **Atkinson Hyperlegible** (Braille Institute font where 0/O and 1/l/I can't be confused; OFL, in `tools/fonts/`),
@@ -12,30 +12,32 @@ notes, so this binder is built for one thing: **find any fact in under 10 second
   highlighted), orange triangle = trap. The build **splits overfull pages automatically** (a "(cont.)" page; split
   points are measured in Firefox and saved in `build/splits.json`), so text is never shrunk to fit. Index page numbers
   point to where a topic **starts**. The index groups related terms under one bold headword (e.g. **battery** →
-  capacity, hazards, runtime) with page numbers right-aligned; LAB cards have no blank note boxes (it's a reference). 128 pages. The test-day plan (roles, time plan, checklists) is not in the binder:
+  capacity, hazards, runtime) with page numbers right-aligned; LAB cards have no blank note boxes (it's a reference).
+  Pages 2–3 are a **question finder** (topic → page). Its page numbers come from `{{p:Page title}}` refs filled in
+  at build time, and the build fails if any content page is missing from it. 129 pages. The test-day plan (roles, time plan, checklists) is not in the binder:
   it is in [`docs/07-test-day-plan.md`](../docs/07-test-day-plan.md), so the binder holds only look-up material.
 - **Scope:** 2027 rules only (see [`docs/03-syllabus.md`](../docs/03-syllabus.md)). Out-of-scope topics appear only in
   "Background — not tested" boxes.
 
-## Contents (v3, 128 pages)
+## Contents (v3, 129 pages)
 
 | Tab | Pages | Section | Rule |
 |---|---|---|---|
-| (front, no tab) | 1–2 | Cover (how to use + card colours) and tab map / what is tested | R2.c, R3.d |
-| **INDEX** | 3–12 | A–Z master index, ~740 terms grouped under bold headwords | — |
-| **FORM** | 13–16 | Formula sheet (every formula, variables, SI units, when to use) | R3.c.ii–ix |
-| **M0** | 17–24 | SI prefixes & conversions, constants & units, sig figs, algebra (2 equations, ratios, directions) | R3.b, R3.e |
-| **M1** | 25–30 | History one-pager (7 scientists) + distractors & clue → scientist lookup | R3.c.i |
-| **M2** | 31–39 | Charge, triboelectric series, Coulomb's law & field (6 worked examples), static hazards | R3.c.ii |
-| **M3** | 40–48 | DC vs AC, RMS/peak, transmission loss, batteries & chemistries, shock thresholds, house wiring | R3.c.iii |
-| **M4** | 49–55 | Q, I, V, R, resistivity, power, energy, kWh cost, battery Wh/runtime, ratio questions | R3.c.iv |
-| **M5** | 56–69 | Symbol chart, series/parallel, worked combination circuits, R_eq tables, colour code + E12/E24, open/short, meters, Wheatstone | R3.c.v |
-| **M6** | 70–76 | Switch types, 3-way/4-way wiring, fuse vs breaker vs GFCI vs AFCI, relays | R3.c.vi |
-| **M7** | 77–84 | PN junction, I–V curve, diode types & calculations, LED V_f + resistor table | R3.c.vii |
-| **M8** | 85–99 | Gates & truth tables, Boolean laws & De Morgan, NAND/NOR-only, SOP/K-map, adders, MUX/decoder, binary 0–255, binary addition | R3.c.viii, R3.e.iii–iv |
-| **M9** | 100–103 | KVL/KCL rules & signs, two-source circuit solved by node and mesh methods | R3.c.ix |
-| **M10** | 104–111 | Multimeter how-to, breadboard wiring, 7400-series pinouts (00/02/04/08/32/86) | R-II.b |
-| **LAB** | 112–128 | One card per official hands-on task (formula, steps, data table, worked example, traps) | R-II.c.i–viii |
+| (front, no tab) | 1–3 | Cover (4 ways to find anything, card colours, scope) + **Question finder**: "the question asks about…" → page, covering every page | R2.c, R3.d |
+| **INDEX** | 4–13 | A–Z master index, ~740 terms grouped under bold headwords | — |
+| **FORM** | 14–17 | Formula sheet (every formula, variables, SI units, when to use) | R3.c.ii–ix |
+| **M0** | 18–25 | SI prefixes & conversions, constants & units, sig figs, algebra (2 equations, ratios, directions) | R3.b, R3.e |
+| **M1** | 26–31 | History one-pager (7 scientists) + distractors & clue → scientist lookup | R3.c.i |
+| **M2** | 32–40 | Charge, triboelectric series, Coulomb's law & field (6 worked examples), static hazards | R3.c.ii |
+| **M3** | 41–49 | DC vs AC, RMS/peak, transmission loss, batteries & chemistries, shock thresholds, house wiring | R3.c.iii |
+| **M4** | 50–56 | Q, I, V, R, resistivity, power, energy, kWh cost, battery Wh/runtime, ratio questions | R3.c.iv |
+| **M5** | 57–70 | Symbol chart, series/parallel, worked combination circuits, R_eq tables, colour code + E12/E24, open/short, meters, Wheatstone | R3.c.v |
+| **M6** | 71–77 | Switch types, 3-way/4-way wiring, fuse vs breaker vs GFCI vs AFCI, relays | R3.c.vi |
+| **M7** | 78–85 | PN junction, I–V curve, diode types & calculations, LED V_f + resistor table | R3.c.vii |
+| **M8** | 86–100 | Gates & truth tables, Boolean laws & De Morgan, NAND/NOR-only, SOP/K-map, adders, MUX/decoder, binary 0–255, binary addition | R3.c.viii, R3.e.iii–iv |
+| **M9** | 101–104 | KVL/KCL rules & signs, two-source circuit solved by node and mesh methods | R3.c.ix |
+| **M10** | 105–112 | Multimeter how-to, breadboard wiring, 7400-series pinouts (00/02/04/08/32/86) | R-II.b |
+| **LAB** | 113–129 | One card per official hands-on task (formula, steps, data table, worked example, traps) | R-II.c.i–viii |
 
 Page numbers are printed in the **boxed number at the top right** of every page. `build/page-map.json` lists them all.
 
@@ -99,26 +101,26 @@ The build **fails** if:
 
    | # | Tab label | Colour | Goes before page |
    |---|---|---|---|
-   | 1 | INDEX | black/grey | 3 |
-   | 2 | FORM | red | 13 |
-   | 3 | M0 Math | brown | 17 |
-   | 4 | M1 History | pink | 25 |
-   | 5 | M2 Static | purple | 31 |
-   | 6 | M3 AC/DC | indigo/navy | 40 |
-   | 7 | M4 I V R P | blue | 49 |
-   | 8 | M5 DC circuits | teal | 56 |
-   | 9 | M6 Switches | green | 70 |
-   | 10 | M7 Diodes | yellow/gold | 77 |
-   | 11 | M8 Logic | orange | 85 |
-   | 12 | M9 KVL | red-orange | 100 |
-   | 13 | M10 Meters | dark brown | 104 |
-   | 14 | LAB | dark green | 112 |
+   | 1 | INDEX | black/grey | 4 |
+   | 2 | FORM | red | 14 |
+   | 3 | M0 Math | brown | 18 |
+   | 4 | M1 History | pink | 26 |
+   | 5 | M2 Static | purple | 32 |
+   | 6 | M3 AC/DC | indigo/navy | 41 |
+   | 7 | M4 I V R P | blue | 50 |
+   | 8 | M5 DC circuits | teal | 57 |
+   | 9 | M6 Switches | green | 71 |
+   | 10 | M7 Diodes | yellow/gold | 78 |
+   | 11 | M8 Logic | orange | 86 |
+   | 12 | M9 KVL | red-orange | 101 |
+   | 13 | M10 Meters | dark brown | 105 |
+   | 14 | LAB | dark green | 113 |
 
    Stagger the tabs top-to-bottom in this order (same order as the printed thumb marks).
-4. **Sheet protectors** for the most-handled pages: **13–16** formula sheet (or keep them loose at the front: R2.c lets you
-   take pages out), **3–12** index, **63** colour code, **83** LED table, **85** gates, **97** binary table,
-   **110** IC pinouts, **56** symbols, and all **LAB cards 112–128** (they go to the bench).
-5. Put pages 1–2 (cover, tab map) in front of the INDEX tab. Put a **pencil pouch** in the rings (pencils, spare
+4. **Sheet protectors** for the most-handled pages: **14–17** formula sheet (or keep them loose at the front: R2.c lets you
+   take pages out), **4–13** index, **2–3** question finder, **64** colour code, **84** LED table, **86** gates, **98** binary table,
+   **111** IC pinouts, **57** symbols, and all **LAB cards 113–129** (they go to the bench).
+5. Put pages 1–3 (cover, question finder) in front of the INDEX tab. Put a **pencil pouch** in the rings (pencils, spare
    calculator batteries).
 6. **Rebuild and reprint** after any change. Page numbers can shift, and the index is only right for the build it came
    with. Print date target for v1: **by 2027-01-20** (WS-6).
