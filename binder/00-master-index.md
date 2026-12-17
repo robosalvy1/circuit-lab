@@ -2,100 +2,100 @@
 <!-- page: Index 0–9 to B (1/10) -->
 <div class="idx">
 <div class="il">0–9</div>
-<div class="ie"><span class="iw">10 A jack</span><span class="ip"><b>104</b></span></div>
-<div class="ie"><span class="iw">120 V 60 Hz</span><span class="ip"><b>40</b></span></div>
-<div class="ie"><span class="iw">1N4001</span><span class="ip"><b>79</b></span></div>
-<div class="ie"><span class="iw">1N4148</span><span class="ip"><b>79</b></span></div>
-<div class="ie"><span class="iw">2 equations, circuit</span><span class="ip"><b>102</b></span></div>
-<div class="ie"><span class="iw">2 equations, solving</span><span class="ip"><b>23</b></span></div>
-<div class="ie"><span class="iw">2 equations, solving formula</span><span class="ip"><b>15</b></span></div>
-<div class="ie"><span class="iw">2-to-4 decoder</span><span class="ip"><b>95</b></span></div>
-<div class="ie"><span class="iw">230 V 50 Hz</span><span class="ip"><b>40</b></span></div>
-<div class="ie"><span class="iw">2:1 multiplexer</span><span class="ip"><b>95</b></span></div>
-<div class="ie"><span class="iw">3-input gates</span><span class="ip"><b>85</b></span></div>
+<div class="ie"><span class="iw">10 A jack</span><span class="ip"><b>105</b></span></div>
+<div class="ie"><span class="iw">120 V 60 Hz</span><span class="ip"><b>41</b></span></div>
+<div class="ie"><span class="iw">1N4001</span><span class="ip"><b>80</b></span></div>
+<div class="ie"><span class="iw">1N4148</span><span class="ip"><b>80</b></span></div>
+<div class="ie"><span class="iw">2 equations, circuit</span><span class="ip"><b>103</b></span></div>
+<div class="ie"><span class="iw">2 equations, solving</span><span class="ip"><b>24</b></span></div>
+<div class="ie"><span class="iw">2 equations, solving formula</span><span class="ip"><b>16</b></span></div>
+<div class="ie"><span class="iw">2-to-4 decoder</span><span class="ip"><b>96</b></span></div>
+<div class="ie"><span class="iw">230 V 50 Hz</span><span class="ip"><b>41</b></span></div>
+<div class="ie"><span class="iw">2:1 multiplexer</span><span class="ip"><b>96</b></span></div>
+<div class="ie"><span class="iw">3-input gates</span><span class="ip"><b>86</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">3-way</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">switch</span><span class="ip"><b>72</b></span></div>
-<div class="ie is"><span class="iw">switch logic, XOR</span><span class="ip"><b>72</b></span></div>
-<div class="ie is"><span class="iw">switch truth table</span><span class="ip"><b>72</b></span></div>
-<div class="ie is"><span class="iw">switch, building</span><span class="ip"><b>125</b></span></div>
+<div class="ie is"><span class="iw">switch</span><span class="ip"><b>73</b></span></div>
+<div class="ie is"><span class="iw">switch logic, XOR</span><span class="ip"><b>73</b></span></div>
+<div class="ie is"><span class="iw">switch truth table</span><span class="ip"><b>73</b></span></div>
+<div class="ie is"><span class="iw">switch, building</span><span class="ip"><b>126</b></span></div>
 </div>
-<div class="ie"><span class="iw">4-band resistor</span><span class="ip"><b>63</b></span></div>
-<div class="ie"><span class="iw">4-bit adder</span><span class="ip"><b>93</b></span></div>
-<div class="ie"><span class="iw">4-way switch</span><span class="ip"><b>72</b></span></div>
-<div class="ie"><span class="iw">4:1 multiplexer</span><span class="ip"><b>95</b></span></div>
-<div class="ie"><span class="iw">4R7 notation</span><span class="ip"><b>65</b></span></div>
-<div class="ie"><span class="iw">5-band resistor</span><span class="ip"><b>63</b></span></div>
-<div class="ie"><span class="iw">5V 2A</span><span class="ip"><b>119</b></span></div>
+<div class="ie"><span class="iw">4-band resistor</span><span class="ip"><b>64</b></span></div>
+<div class="ie"><span class="iw">4-bit adder</span><span class="ip"><b>94</b></span></div>
+<div class="ie"><span class="iw">4-way switch</span><span class="ip"><b>73</b></span></div>
+<div class="ie"><span class="iw">4:1 multiplexer</span><span class="ip"><b>96</b></span></div>
+<div class="ie"><span class="iw">4R7 notation</span><span class="ip"><b>66</b></span></div>
+<div class="ie"><span class="iw">5-band resistor</span><span class="ip"><b>64</b></span></div>
+<div class="ie"><span class="iw">5V 2A</span><span class="ip"><b>120</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">7400</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">NAND pinout</span><span class="ip"><b>110</b></span></div>
-<div class="ie is"><span class="iw">series</span><span class="ip"><b>110</b></span></div>
-<div class="ie is"><span class="iw">wiring example</span><span class="ip"><b>121</b></span></div>
+<div class="ie is"><span class="iw">NAND pinout</span><span class="ip"><b>111</b></span></div>
+<div class="ie is"><span class="iw">series</span><span class="ip"><b>111</b></span></div>
+<div class="ie is"><span class="iw">wiring example</span><span class="ip"><b>122</b></span></div>
 </div>
-<div class="ie"><span class="iw">7402 NOR pinout</span><span class="ip"><b>110</b></span></div>
-<div class="ie"><span class="iw">7404 inverter pinout</span><span class="ip"><b>110</b></span></div>
-<div class="ie"><span class="iw">7408 AND pinout</span><span class="ip"><b>110</b></span></div>
-<div class="ie"><span class="iw">7432 OR pinout</span><span class="ip"><b>110</b></span></div>
-<div class="ie"><span class="iw">7486 XOR pinout</span><span class="ip"><b>110</b></span></div>
-<div class="ie"><span class="iw">74HC vs 74LS</span><span class="ip"><b>110</b></span></div>
-<div class="ie"><span class="iw">8-bit numbers</span><span class="ip"><b>97</b></span></div>
-<div class="ie"><span class="iw">9 V battery</span><span class="ip"><b>43</b></span></div>
+<div class="ie"><span class="iw">7402 NOR pinout</span><span class="ip"><b>111</b></span></div>
+<div class="ie"><span class="iw">7404 inverter pinout</span><span class="ip"><b>111</b></span></div>
+<div class="ie"><span class="iw">7408 AND pinout</span><span class="ip"><b>111</b></span></div>
+<div class="ie"><span class="iw">7432 OR pinout</span><span class="ip"><b>111</b></span></div>
+<div class="ie"><span class="iw">7486 XOR pinout</span><span class="ip"><b>111</b></span></div>
+<div class="ie"><span class="iw">74HC vs 74LS</span><span class="ip"><b>111</b></span></div>
+<div class="ie"><span class="iw">8-bit numbers</span><span class="ip"><b>98</b></span></div>
+<div class="ie"><span class="iw">9 V battery</span><span class="ip"><b>44</b></span></div>
 <div class="il">A</div>
-<div class="ie"><span class="iw">absorption law</span><span class="ip"><b>87</b></span></div>
-<div class="ie"><span class="iw">AC symbol ~</span><span class="ip"><b>40</b></span></div>
-<div class="ie"><span class="iw">AC vs DC</span><span class="ip"><b>40</b></span></div>
-<div class="ie"><span class="iw">acceptor atoms</span><span class="ip"><b>77</b></span></div>
-<div class="ie"><span class="iw">active components</span><span class="ip"><b>69</b></span></div>
+<div class="ie"><span class="iw">absorption law</span><span class="ip"><b>88</b></span></div>
+<div class="ie"><span class="iw">AC symbol ~</span><span class="ip"><b>41</b></span></div>
+<div class="ie"><span class="iw">AC vs DC</span><span class="ip"><b>41</b></span></div>
+<div class="ie"><span class="iw">acceptor atoms</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">active components</span><span class="ip"><b>70</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">adder</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">equations</span><span class="ip"><b>93</b></span></div>
-<div class="ie is"><span class="iw">truth table</span><span class="ip"><b>93</b></span></div>
+<div class="ie is"><span class="iw">equations</span><span class="ip"><b>94</b></span></div>
+<div class="ie is"><span class="iw">truth table</span><span class="ip"><b>94</b></span></div>
 </div>
-<div class="ie"><span class="iw">AFCI</span><span class="ip"><b>74</b></span></div>
-<div class="ie"><span class="iw">alkaline battery</span><span class="ip"><b>43</b></span></div>
-<div class="ie"><span class="iw">alternating current (AC)</span><span class="ip"><b>40</b></span></div>
+<div class="ie"><span class="iw">AFCI</span><span class="ip"><b>75</b></span></div>
+<div class="ie"><span class="iw">alkaline battery</span><span class="ip"><b>44</b></span></div>
+<div class="ie"><span class="iw">alternating current (AC)</span><span class="ip"><b>41</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">ammeter</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">in series</span><span class="ip"><b>104</b></span></div>
-<div class="ie is"><span class="iw">method</span><span class="ip"><b>114</b></span></div>
-<div class="ie is"><span class="iw">placement</span><span class="ip"><b>68</b></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
+<div class="ie is"><span class="iw">in series</span><span class="ip"><b>105</b></span></div>
+<div class="ie is"><span class="iw">method</span><span class="ip"><b>115</b></span></div>
+<div class="ie is"><span class="iw">placement</span><span class="ip"><b>69</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
 </div>
-<div class="ie"><span class="iw">ampere (A)</span><span class="ip"><b>20</b></span></div>
-<div class="ie"><span class="iw">ampere-hour (Ah)</span><span class="ip"><b>20</b></span></div>
-<div class="ie"><span class="iw">Ampère, André-Marie</span><span class="ip"><b>25</b></span></div>
+<div class="ie"><span class="iw">ampere (A)</span><span class="ip"><b>21</b></span></div>
+<div class="ie"><span class="iw">ampere-hour (Ah)</span><span class="ip"><b>21</b></span></div>
+<div class="ie"><span class="iw">Ampère, André-Marie</span><span class="ip"><b>26</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">AND</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">from NAND</span><span class="ip"><b>90</b></span></div>
-<div class="ie is"><span class="iw">from NOR</span><span class="ip"><b>90</b></span></div>
-<div class="ie is"><span class="iw">gate</span><span class="ip"><b>85</b></span></div>
+<div class="ie is"><span class="iw">from NAND</span><span class="ip"><b>91</b></span></div>
+<div class="ie is"><span class="iw">from NOR</span><span class="ip"><b>91</b></span></div>
+<div class="ie is"><span class="iw">gate</span><span class="ip"><b>86</b></span></div>
 </div>
-<div class="ie"><span class="iw">anode, oxidation</span><span class="ip"><b>43</b></span></div>
-<div class="ie"><span class="iw">antistatic wrist strap</span><span class="ip"><b>37</b></span></div>
+<div class="ie"><span class="iw">anode, oxidation</span><span class="ip"><b>44</b></span></div>
+<div class="ie"><span class="iw">antistatic wrist strap</span><span class="ip"><b>38</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">arc</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">fault</span><span class="ip"><b>74</b></span></div>
-<div class="ie is"><span class="iw">flash</span><span class="ip"><b>46</b></span></div>
+<div class="ie is"><span class="iw">fault</span><span class="ip"><b>75</b></span></div>
+<div class="ie is"><span class="iw">flash</span><span class="ip"><b>47</b></span></div>
 </div>
-<div class="ie"><span class="iw">arsenic</span><span class="ip"><b>77</b></span></div>
-<div class="ie"><span class="iw">associative law</span><span class="ip"><b>87</b></span></div>
-<div class="ie"><span class="iw">autorange</span><span class="ip"><b>105</b></span></div>
+<div class="ie"><span class="iw">arsenic</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">associative law</span><span class="ip"><b>88</b></span></div>
+<div class="ie"><span class="iw">autorange</span><span class="ip"><b>106</b></span></div>
 <div class="il">B</div>
-<div class="ie"><span class="iw">balanced bridge</span><span class="ip"><b>69</b></span></div>
-<div class="ie"><span class="iw">balloon and hair</span><span class="ip"><b>33</b></span></div>
-<div class="ie"><span class="iw">barrier voltage</span><span class="ip"><b>77</b></span></div>
-<div class="ie"><span class="iw">base 2</span><span class="ip"><b>98</b></span></div>
+<div class="ie"><span class="iw">balanced bridge</span><span class="ip"><b>70</b></span></div>
+<div class="ie"><span class="iw">balloon and hair</span><span class="ip"><b>34</b></span></div>
+<div class="ie"><span class="iw">barrier voltage</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">base 2</span><span class="ip"><b>99</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">battery</span><span class="ip"><b>43</b></span></div>
-<div class="ie is"><span class="iw">capacity</span><span class="ip"><b>43</b>, <b>52</b></span></div>
-<div class="ie is"><span class="iw">chemistries</span><span class="ip"><b>43</b></span></div>
-<div class="ie is"><span class="iw">hazards</span><span class="ip"><b>45</b></span></div>
-<div class="ie is"><span class="iw">in parallel</span><span class="ip"><b>45</b></span></div>
-<div class="ie is"><span class="iw">in series</span><span class="ip"><b>45</b></span></div>
-<div class="ie is"><span class="iw">runtime</span><span class="ip"><b>52</b></span></div>
-<div class="ie is"><span class="iw">runtime formula</span><span class="ip"><b>13</b></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
+<div class="ie ih"><span class="iw">battery</span><span class="ip"><b>44</b></span></div>
+<div class="ie is"><span class="iw">capacity</span><span class="ip"><b>44</b>, <b>53</b></span></div>
+<div class="ie is"><span class="iw">chemistries</span><span class="ip"><b>44</b></span></div>
+<div class="ie is"><span class="iw">hazards</span><span class="ip"><b>46</b></span></div>
+<div class="ie is"><span class="iw">in parallel</span><span class="ip"><b>46</b></span></div>
+<div class="ie is"><span class="iw">in series</span><span class="ip"><b>46</b></span></div>
+<div class="ie is"><span class="iw">runtime</span><span class="ip"><b>53</b></span></div>
+<div class="ie is"><span class="iw">runtime formula</span><span class="ip"><b>14</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
 </div>
 </div>
 <!-- page: Index B to C (2/10) -->
@@ -103,1026 +103,1037 @@
 <div class="il">B</div>
 <div class="ig">
 <div class="ie ih"><span class="iw">binary</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">0–255</span><span class="ip"><b>97</b></span></div>
-<div class="ie is"><span class="iw">adder circuit</span><span class="ip"><b>93</b></span></div>
-<div class="ie is"><span class="iw">addition</span><span class="ip"><b>98</b></span></div>
-<div class="ie is"><span class="iw">lookup</span><span class="ip"><b>97</b></span></div>
-<div class="ie is"><span class="iw">numbers</span><span class="ip"><b>98</b></span></div>
-<div class="ie is"><span class="iw">place values</span><span class="ip"><b>15</b></span></div>
-<div class="ie is"><span class="iw">table</span><span class="ip"><b>97</b></span></div>
-<div class="ie is"><span class="iw">to decimal</span><span class="ip"><b>98</b></span></div>
+<div class="ie is"><span class="iw">0–255</span><span class="ip"><b>98</b></span></div>
+<div class="ie is"><span class="iw">adder circuit</span><span class="ip"><b>94</b></span></div>
+<div class="ie is"><span class="iw">addition</span><span class="ip"><b>99</b></span></div>
+<div class="ie is"><span class="iw">lookup</span><span class="ip"><b>98</b></span></div>
+<div class="ie is"><span class="iw">numbers</span><span class="ip"><b>99</b></span></div>
+<div class="ie is"><span class="iw">place values</span><span class="ip"><b>16</b></span></div>
+<div class="ie is"><span class="iw">table</span><span class="ip"><b>98</b></span></div>
+<div class="ie is"><span class="iw">to decimal</span><span class="ip"><b>99</b></span></div>
 </div>
-<div class="ie"><span class="iw">binder, how to use</span><span class="ip"><b>2</b></span></div>
-<div class="ie"><span class="iw">bits</span><span class="ip"><b>98</b></span></div>
-<div class="ie"><span class="iw">black body</span><span class="ip"><b>27</b></span></div>
-<div class="ie"><span class="iw">blue LED</span><span class="ip"><b>82</b></span></div>
-<div class="ie"><span class="iw">body resistance</span><span class="ip"><b>46</b></span></div>
-<div class="ie"><span class="iw">Boole, George</span><span class="ip"><b>27</b></span></div>
+<div class="ie"><span class="iw">binder, how to use</span><span class="ip"><b>3</b></span></div>
+<div class="ie"><span class="iw">bits</span><span class="ip"><b>99</b></span></div>
+<div class="ie"><span class="iw">black body</span><span class="ip"><b>28</b></span></div>
+<div class="ie"><span class="iw">blue LED</span><span class="ip"><b>83</b></span></div>
+<div class="ie"><span class="iw">body resistance</span><span class="ip"><b>47</b></span></div>
+<div class="ie"><span class="iw">Boole, George</span><span class="ip"><b>28</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">Boolean</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">algebra</span><span class="ip"><b>87</b></span></div>
-<div class="ie is"><span class="iw">laws</span><span class="ip"><b>87</b></span></div>
-<div class="ie is"><span class="iw">notation</span><span class="ip"><b>86</b></span></div>
+<div class="ie is"><span class="iw">algebra</span><span class="ip"><b>88</b></span></div>
+<div class="ie is"><span class="iw">laws</span><span class="ip"><b>88</b></span></div>
+<div class="ie is"><span class="iw">notation</span><span class="ip"><b>87</b></span></div>
 </div>
-<div class="ie"><span class="iw">boron</span><span class="ip"><b>77</b></span></div>
-<div class="ie"><span class="iw">branch current method</span><span class="ip"><b>100</b></span></div>
+<div class="ie"><span class="iw">boron</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">branch current method</span><span class="ip"><b>101</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">breadboard</span><span class="ip"><b>107</b></span></div>
-<div class="ie is"><span class="iw">internal connections</span><span class="ip"><b>107</b></span></div>
-<div class="ie is"><span class="iw">troubleshooting</span><span class="ip"><b>109</b></span></div>
+<div class="ie ih"><span class="iw">breadboard</span><span class="ip"><b>108</b></span></div>
+<div class="ie is"><span class="iw">internal connections</span><span class="ip"><b>108</b></span></div>
+<div class="ie is"><span class="iw">troubleshooting</span><span class="ip"><b>110</b></span></div>
 </div>
-<div class="ie"><span class="iw">break-before-make</span><span class="ip"><b>70</b></span></div>
-<div class="ie"><span class="iw">breakdown</span><span class="ip"><b>78</b></span></div>
-<div class="ie"><span class="iw">breaker, will it trip?</span><span class="ip"><b>76</b></span></div>
-<div class="ie"><span class="iw">bubble pushing</span><span class="ip"><b>88</b></span></div>
-<div class="ie"><span class="iw">buffer</span><span class="ip"><b>85</b></span></div>
-<div class="ie"><span class="iw">build an equivalent resistance</span><span class="ip"><b>127</b></span></div>
+<div class="ie"><span class="iw">break-before-make</span><span class="ip"><b>71</b></span></div>
+<div class="ie"><span class="iw">breakdown</span><span class="ip"><b>79</b></span></div>
+<div class="ie"><span class="iw">breaker, will it trip?</span><span class="ip"><b>77</b></span></div>
+<div class="ie"><span class="iw">bubble pushing</span><span class="ip"><b>89</b></span></div>
+<div class="ie"><span class="iw">buffer</span><span class="ip"><b>86</b></span></div>
+<div class="ie"><span class="iw">build an equivalent resistance</span><span class="ip"><b>128</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">building</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">a resistance</span><span class="ip"><b>62</b></span></div>
-<div class="ie is"><span class="iw">logic circuits</span><span class="ip"><b>121</b></span></div>
+<div class="ie is"><span class="iw">a resistance</span><span class="ip"><b>63</b></span></div>
+<div class="ie is"><span class="iw">logic circuits</span><span class="ip"><b>122</b></span></div>
 </div>
-<div class="ie"><span class="iw">built-in potential</span><span class="ip"><b>77</b></span></div>
+<div class="ie"><span class="iw">built-in potential</span><span class="ip"><b>78</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">bulb</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">brightness</span><span class="ip"><b>66</b></span></div>
-<div class="ie is"><span class="iw">brightness ranking</span><span class="ip"><b>54</b></span></div>
-<div class="ie is"><span class="iw">burns out</span><span class="ip"><b>66</b></span></div>
-<div class="ie is"><span class="iw">resistance from rating</span><span class="ip"><b>52</b></span></div>
+<div class="ie is"><span class="iw">brightness</span><span class="ip"><b>67</b></span></div>
+<div class="ie is"><span class="iw">brightness ranking</span><span class="ip"><b>55</b></span></div>
+<div class="ie is"><span class="iw">burns out</span><span class="ip"><b>67</b></span></div>
+<div class="ie is"><span class="iw">resistance from rating</span><span class="ip"><b>53</b></span></div>
 </div>
 <div class="ig">
-<div class="ie ih"><span class="iw">byte</span><span class="ip"><b>98</b></span></div>
-<div class="ie is"><span class="iw">values</span><span class="ip"><b>97</b></span></div>
+<div class="ie ih"><span class="iw">byte</span><span class="ip"><b>99</b></span></div>
+<div class="ie is"><span class="iw">values</span><span class="ip"><b>98</b></span></div>
 </div>
 <div class="il">C</div>
-<div class="ie"><span class="iw">calculator tips</span><span class="ip"><b>23</b></span></div>
+<div class="ie"><span class="iw">calculator tips</span><span class="ip"><b>24</b></span></div>
 <div class="ie"><span class="iw">card colours, meaning</span><span class="ip"><b>1</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">carry</span><span class="ip"><b>93</b></span></div>
-<div class="ie is"><span class="iw">binary</span><span class="ip"><b>98</b></span></div>
-<div class="ie is"><span class="iw">in</span><span class="ip"><b>93</b></span></div>
-<div class="ie is"><span class="iw">out</span><span class="ip"><b>93</b></span></div>
+<div class="ie ih"><span class="iw">carry</span><span class="ip"><b>94</b></span></div>
+<div class="ie is"><span class="iw">binary</span><span class="ip"><b>99</b></span></div>
+<div class="ie is"><span class="iw">in</span><span class="ip"><b>94</b></span></div>
+<div class="ie is"><span class="iw">out</span><span class="ip"><b>94</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">cathode</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">band</span><span class="ip"><b>79</b></span></div>
-<div class="ie is"><span class="iw">reduction</span><span class="ip"><b>43</b></span></div>
+<div class="ie is"><span class="iw">band</span><span class="ip"><b>80</b></span></div>
+<div class="ie is"><span class="iw">reduction</span><span class="ip"><b>44</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">cell</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
-<div class="ie is"><span class="iw">voltage table</span><span class="ip"><b>43</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
+<div class="ie is"><span class="iw">voltage table</span><span class="ip"><b>44</b></span></div>
 </div>
-<div class="ie"><span class="iw">center channel</span><span class="ip"><b>107</b></span></div>
+<div class="ie"><span class="iw">center channel</span><span class="ip"><b>108</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">charge</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">properties</span><span class="ip"><b>31</b></span></div>
-<div class="ie is"><span class="iw">Q = It</span><span class="ip"><b>13</b></span></div>
-<div class="ie is"><span class="iw">time</span><span class="ip"><b>119</b></span></div>
+<div class="ie is"><span class="iw">properties</span><span class="ip"><b>32</b></span></div>
+<div class="ie is"><span class="iw">Q = It</span><span class="ip"><b>14</b></span></div>
+<div class="ie is"><span class="iw">time</span><span class="ip"><b>120</b></span></div>
 </div>
-<div class="ie"><span class="iw">charger label</span><span class="ip"><b>119</b></span></div>
+<div class="ie"><span class="iw">charger label</span><span class="ip"><b>120</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">charging</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">battery</span><span class="ip"><b>102</b></span></div>
-<div class="ie is"><span class="iw">by conduction</span><span class="ip"><b>31</b></span></div>
-<div class="ie is"><span class="iw">by contact</span><span class="ip"><b>31</b></span></div>
-<div class="ie is"><span class="iw">by friction</span><span class="ip"><b>31</b></span></div>
-<div class="ie is"><span class="iw">by induction</span><span class="ip"><b>31</b></span></div>
-<div class="ie is"><span class="iw">efficiency</span><span class="ip"><b>119</b></span></div>
+<div class="ie is"><span class="iw">battery</span><span class="ip"><b>103</b></span></div>
+<div class="ie is"><span class="iw">by conduction</span><span class="ip"><b>32</b></span></div>
+<div class="ie is"><span class="iw">by contact</span><span class="ip"><b>32</b></span></div>
+<div class="ie is"><span class="iw">by friction</span><span class="ip"><b>32</b></span></div>
+<div class="ie is"><span class="iw">by induction</span><span class="ip"><b>32</b></span></div>
+<div class="ie is"><span class="iw">efficiency</span><span class="ip"><b>120</b></span></div>
 </div>
-<div class="ie"><span class="iw">Christmas lights</span><span class="ip"><b>58</b></span></div>
+<div class="ie"><span class="iw">Christmas lights</span><span class="ip"><b>59</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">circuit</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">breaker</span><span class="ip"><b>74</b></span></div>
-<div class="ie is"><span class="iw">diagram</span><span class="ip"><b>56</b></span></div>
-<div class="ie is"><span class="iw">to expression</span><span class="ip"><b>91</b></span></div>
+<div class="ie is"><span class="iw">breaker</span><span class="ip"><b>75</b></span></div>
+<div class="ie is"><span class="iw">diagram</span><span class="ip"><b>57</b></span></div>
+<div class="ie is"><span class="iw">to expression</span><span class="ip"><b>92</b></span></div>
 </div>
-<div class="ie"><span class="iw">clue → scientist lookup</span><span class="ip"><b>30</b></span></div>
-<div class="ie"><span class="iw">coin cell CR2032</span><span class="ip"><b>43</b></span></div>
-<div class="ie"><span class="iw">colour code</span><span class="ip"><b>63</b></span></div>
+<div class="ie"><span class="iw">clue → scientist lookup</span><span class="ip"><b>31</b></span></div>
+<div class="ie"><span class="iw">coin cell CR2032</span><span class="ip"><b>44</b></span></div>
+<div class="ie"><span class="iw">colour code</span><span class="ip"><b>64</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">COM</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">jack</span><span class="ip"><b>104</b></span></div>
-<div class="ie is"><span class="iw">terminal</span><span class="ip"><b>70</b></span></div>
+<div class="ie is"><span class="iw">jack</span><span class="ip"><b>105</b></span></div>
+<div class="ie is"><span class="iw">terminal</span><span class="ip"><b>71</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">combination</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">circuit, procedure</span><span class="ip"><b>58</b></span></div>
-<div class="ie is"><span class="iw">circuit, worked example</span><span class="ip"><b>60</b></span></div>
-<div class="ie is"><span class="iw">of equal resistors</span><span class="ip"><b>62</b></span></div>
+<div class="ie is"><span class="iw">circuit, procedure</span><span class="ip"><b>59</b></span></div>
+<div class="ie is"><span class="iw">circuit, worked example</span><span class="ip"><b>61</b></span></div>
+<div class="ie is"><span class="iw">of equal resistors</span><span class="ip"><b>63</b></span></div>
 </div>
-<div class="ie"><span class="iw">combinational logic</span><span class="ip"><b>95</b></span></div>
-<div class="ie"><span class="iw">commutative law</span><span class="ip"><b>87</b></span></div>
-<div class="ie"><span class="iw">comparator</span><span class="ip"><b>95</b></span></div>
-<div class="ie"><span class="iw">complement law</span><span class="ip"><b>87</b></span></div>
-<div class="ie"><span class="iw">conductance</span><span class="ip"><b>13</b>, <b>49</b></span></div>
-<div class="ie"><span class="iw">conductors</span><span class="ip"><b>31</b></span></div>
-<div class="ie"><span class="iw">consensus theorem</span><span class="ip"><b>87</b></span></div>
+<div class="ie"><span class="iw">combinational logic</span><span class="ip"><b>96</b></span></div>
+<div class="ie"><span class="iw">commutative law</span><span class="ip"><b>88</b></span></div>
+<div class="ie"><span class="iw">comparator</span><span class="ip"><b>96</b></span></div>
+<div class="ie"><span class="iw">complement law</span><span class="ip"><b>88</b></span></div>
+<div class="ie"><span class="iw">conductance</span><span class="ip"><b>14</b>, <b>50</b></span></div>
+<div class="ie"><span class="iw">conductors</span><span class="ip"><b>32</b></span></div>
+<div class="ie"><span class="iw">consensus theorem</span><span class="ip"><b>88</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">conservation</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">of charge</span><span class="ip"><b>31</b>, <b>100</b></span></div>
-<div class="ie is"><span class="iw">of energy</span><span class="ip"><b>100</b></span></div>
+<div class="ie is"><span class="iw">of charge</span><span class="ip"><b>32</b>, <b>101</b></span></div>
+<div class="ie is"><span class="iw">of energy</span><span class="ip"><b>101</b></span></div>
 </div>
-<div class="ie"><span class="iw">constant-drop model</span><span class="ip"><b>78</b></span></div>
-<div class="ie"><span class="iw">constants</span><span class="ip"><b>19</b></span></div>
+<div class="ie"><span class="iw">constant-drop model</span><span class="ip"><b>79</b></span></div>
+<div class="ie"><span class="iw">constants</span><span class="ip"><b>20</b></span></div>
 </div>
 <!-- page: Index C to E (3/10) -->
 <div class="idx">
 <div class="il">C</div>
-<div class="ie"><span class="iw">contact rating</span><span class="ip"><b>70</b></span></div>
+<div class="ie"><span class="iw">contact rating</span><span class="ip"><b>71</b></span></div>
+<div class="ie"><span class="iw">contents, every page</span><span class="ip"><b>3</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">continuity</span><span class="ip"><b>66</b></span></div>
-<div class="ie is"><span class="iw">test</span><span class="ip"><b>104</b></span></div>
+<div class="ie ih"><span class="iw">continuity</span><span class="ip"><b>67</b></span></div>
+<div class="ie is"><span class="iw">test</span><span class="ip"><b>105</b></span></div>
 </div>
-<div class="ie"><span class="iw">control light from two places</span><span class="ip"><b>72</b></span></div>
-<div class="ie"><span class="iw">conventional current</span><span class="ip"><b>49</b></span></div>
-<div class="ie"><span class="iw">conversions, unit</span><span class="ip"><b>17</b></span></div>
+<div class="ie"><span class="iw">control light from two places</span><span class="ip"><b>73</b></span></div>
+<div class="ie"><span class="iw">conventional current</span><span class="ip"><b>50</b></span></div>
+<div class="ie"><span class="iw">conversions, unit</span><span class="ip"><b>18</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">Coulomb</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">(C)</span><span class="ip"><b>20</b></span></div>
-<div class="ie is"><span class="iw">Charles-Augustin de</span><span class="ip"><b>25</b></span></div>
-<div class="ie is"><span class="iw">constant k</span><span class="ip"><b>15</b>, <b>19</b></span></div>
-<div class="ie is"><span class="iw">law</span><span class="ip"><b>35</b></span></div>
-<div class="ie is"><span class="iw">law formula</span><span class="ip"><b>15</b></span></div>
+<div class="ie is"><span class="iw">(C)</span><span class="ip"><b>21</b></span></div>
+<div class="ie is"><span class="iw">Charles-Augustin de</span><span class="ip"><b>26</b></span></div>
+<div class="ie is"><span class="iw">constant k</span><span class="ip"><b>16</b>, <b>20</b></span></div>
+<div class="ie is"><span class="iw">law</span><span class="ip"><b>36</b></span></div>
+<div class="ie is"><span class="iw">law formula</span><span class="ip"><b>16</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">current</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">definition</span><span class="ip"><b>49</b></span></div>
-<div class="ie is"><span class="iw">divider</span><span class="ip"><b>58</b></span></div>
-<div class="ie is"><span class="iw">divider formula</span><span class="ip"><b>13</b></span></div>
-<div class="ie is"><span class="iw">path through body</span><span class="ip"><b>46</b></span></div>
+<div class="ie is"><span class="iw">definition</span><span class="ip"><b>50</b></span></div>
+<div class="ie is"><span class="iw">divider</span><span class="ip"><b>59</b></span></div>
+<div class="ie is"><span class="iw">divider formula</span><span class="ip"><b>14</b></span></div>
+<div class="ie is"><span class="iw">path through body</span><span class="ip"><b>47</b></span></div>
 </div>
-<div class="ie"><span class="iw">current-limiting resistor</span><span class="ip"><b>83</b></span></div>
+<div class="ie"><span class="iw">current-limiting resistor</span><span class="ip"><b>84</b></span></div>
 <div class="il">D</div>
-<div class="ie"><span class="iw">data selector</span><span class="ip"><b>95</b></span></div>
-<div class="ie"><span class="iw">DC symbol ⎓</span><span class="ip"><b>40</b></span></div>
-<div class="ie"><span class="iw">DC voltage V⎓</span><span class="ip"><b>104</b></span></div>
-<div class="ie"><span class="iw">De Morgan formulas</span><span class="ip"><b>15</b></span></div>
-<div class="ie"><span class="iw">De Morgan's law</span><span class="ip"><b>88</b></span></div>
-<div class="ie"><span class="iw">De Morgan's theorem</span><span class="ip"><b>88</b></span></div>
-<div class="ie"><span class="iw">dead battery short</span><span class="ip"><b>66</b></span></div>
+<div class="ie"><span class="iw">data selector</span><span class="ip"><b>96</b></span></div>
+<div class="ie"><span class="iw">DC symbol ⎓</span><span class="ip"><b>41</b></span></div>
+<div class="ie"><span class="iw">DC voltage V⎓</span><span class="ip"><b>105</b></span></div>
+<div class="ie"><span class="iw">De Morgan formulas</span><span class="ip"><b>16</b></span></div>
+<div class="ie"><span class="iw">De Morgan's law</span><span class="ip"><b>89</b></span></div>
+<div class="ie"><span class="iw">De Morgan's theorem</span><span class="ip"><b>89</b></span></div>
+<div class="ie"><span class="iw">dead battery short</span><span class="ip"><b>67</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">decimal</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">to binary</span><span class="ip"><b>98</b></span></div>
-<div class="ie is"><span class="iw">to binary table</span><span class="ip"><b>97</b></span></div>
+<div class="ie is"><span class="iw">to binary</span><span class="ip"><b>99</b></span></div>
+<div class="ie is"><span class="iw">to binary table</span><span class="ip"><b>98</b></span></div>
 </div>
-<div class="ie"><span class="iw">decoder</span><span class="ip"><b>95</b></span></div>
-<div class="ie"><span class="iw">demultiplexer</span><span class="ip"><b>95</b></span></div>
-<div class="ie"><span class="iw">DEMUX</span><span class="ip"><b>95</b></span></div>
-<div class="ie"><span class="iw">depletion region</span><span class="ip"><b>77</b></span></div>
-<div class="ie"><span class="iw">derived units</span><span class="ip"><b>20</b></span></div>
-<div class="ie"><span class="iw">designing logic circuits</span><span class="ip"><b>91</b></span></div>
-<div class="ie"><span class="iw">Die galvanische Kette</span><span class="ip"><b>25</b></span></div>
-<div class="ie"><span class="iw">digital multimeter</span><span class="ip"><b>104</b></span></div>
+<div class="ie"><span class="iw">decoder</span><span class="ip"><b>96</b></span></div>
+<div class="ie"><span class="iw">demultiplexer</span><span class="ip"><b>96</b></span></div>
+<div class="ie"><span class="iw">DEMUX</span><span class="ip"><b>96</b></span></div>
+<div class="ie"><span class="iw">depletion region</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">derived units</span><span class="ip"><b>21</b></span></div>
+<div class="ie"><span class="iw">designing logic circuits</span><span class="ip"><b>92</b></span></div>
+<div class="ie"><span class="iw">Die galvanische Kette</span><span class="ip"><b>26</b></span></div>
+<div class="ie"><span class="iw">digital multimeter</span><span class="ip"><b>105</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">diode</span><span class="ip"><b>79</b></span></div>
-<div class="ie is"><span class="iw">calculations</span><span class="ip"><b>81</b></span></div>
-<div class="ie is"><span class="iw">drop</span><span class="ip"><b>15</b></span></div>
-<div class="ie is"><span class="iw">identification</span><span class="ip"><b>79</b></span></div>
-<div class="ie is"><span class="iw">models</span><span class="ip"><b>78</b></span></div>
-<div class="ie is"><span class="iw">OR</span><span class="ip"><b>79</b></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
-<div class="ie is"><span class="iw">test mode</span><span class="ip"><b>79</b>, <b>104</b></span></div>
+<div class="ie ih"><span class="iw">diode</span><span class="ip"><b>80</b></span></div>
+<div class="ie is"><span class="iw">calculations</span><span class="ip"><b>82</b></span></div>
+<div class="ie is"><span class="iw">drop</span><span class="ip"><b>16</b></span></div>
+<div class="ie is"><span class="iw">identification</span><span class="ip"><b>80</b></span></div>
+<div class="ie is"><span class="iw">models</span><span class="ip"><b>79</b></span></div>
+<div class="ie is"><span class="iw">OR</span><span class="ip"><b>80</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
+<div class="ie is"><span class="iw">test mode</span><span class="ip"><b>80</b>, <b>105</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">DIP</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">chip placement</span><span class="ip"><b>107</b></span></div>
-<div class="ie is"><span class="iw">switch</span><span class="ip"><b>70</b></span></div>
+<div class="ie is"><span class="iw">chip placement</span><span class="ip"><b>108</b></span></div>
+<div class="ie is"><span class="iw">switch</span><span class="ip"><b>71</b></span></div>
 </div>
-<div class="ie"><span class="iw">DIP-14</span><span class="ip"><b>110</b></span></div>
-<div class="ie"><span class="iw">direct current (DC)</span><span class="ip"><b>40</b></span></div>
-<div class="ie"><span class="iw">direction, 2D</span><span class="ip"><b>23</b></span></div>
-<div class="ie"><span class="iw">distributive law</span><span class="ip"><b>87</b></span></div>
-<div class="ie"><span class="iw">DMM</span><span class="ip"><b>104</b></span></div>
-<div class="ie"><span class="iw">domination law</span><span class="ip"><b>87</b></span></div>
-<div class="ie"><span class="iw">don't care</span><span class="ip"><b>92</b></span></div>
-<div class="ie"><span class="iw">donor atoms</span><span class="ip"><b>77</b></span></div>
-<div class="ie"><span class="iw">doping</span><span class="ip"><b>77</b></span></div>
-<div class="ie"><span class="iw">double negation</span><span class="ip"><b>87</b></span></div>
-<div class="ie"><span class="iw">doubling voltage</span><span class="ip"><b>54</b></span></div>
-<div class="ie"><span class="iw">DPDT</span><span class="ip"><b>70</b></span></div>
-<div class="ie"><span class="iw">DPST</span><span class="ip"><b>70</b></span></div>
-<div class="ie"><span class="iw">drift of electrons</span><span class="ip"><b>49</b></span></div>
-<div class="ie"><span class="iw">duality</span><span class="ip"><b>87</b></span></div>
-<div class="ie"><span class="iw">dust explosions</span><span class="ip"><b>37</b></span></div>
+<div class="ie"><span class="iw">DIP-14</span><span class="ip"><b>111</b></span></div>
+<div class="ie"><span class="iw">direct current (DC)</span><span class="ip"><b>41</b></span></div>
+<div class="ie"><span class="iw">direction, 2D</span><span class="ip"><b>24</b></span></div>
+<div class="ie"><span class="iw">distributive law</span><span class="ip"><b>88</b></span></div>
+<div class="ie"><span class="iw">DMM</span><span class="ip"><b>105</b></span></div>
+<div class="ie"><span class="iw">domination law</span><span class="ip"><b>88</b></span></div>
+<div class="ie"><span class="iw">don't care</span><span class="ip"><b>93</b></span></div>
+<div class="ie"><span class="iw">donor atoms</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">doping</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">double negation</span><span class="ip"><b>88</b></span></div>
+<div class="ie"><span class="iw">doubling voltage</span><span class="ip"><b>55</b></span></div>
+<div class="ie"><span class="iw">DPDT</span><span class="ip"><b>71</b></span></div>
+<div class="ie"><span class="iw">DPST</span><span class="ip"><b>71</b></span></div>
+<div class="ie"><span class="iw">drift of electrons</span><span class="ip"><b>50</b></span></div>
+<div class="ie"><span class="iw">duality</span><span class="ip"><b>88</b></span></div>
+<div class="ie"><span class="iw">dust explosions</span><span class="ip"><b>38</b></span></div>
 <div class="il">E</div>
-<div class="ie"><span class="iw">E12 values</span><span class="ip"><b>65</b></span></div>
-<div class="ie"><span class="iw">E24 values</span><span class="ip"><b>65</b></span></div>
-<div class="ie"><span class="iw">Edison, Thomas</span><span class="ip"><b>28</b></span></div>
+<div class="ie"><span class="iw">E12 values</span><span class="ip"><b>66</b></span></div>
+<div class="ie"><span class="iw">E24 values</span><span class="ip"><b>66</b></span></div>
+<div class="ie"><span class="iw">Edison, Thomas</span><span class="ip"><b>29</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">efficiency</span><span class="ip"><b>52</b></span></div>
-<div class="ie is"><span class="iw">formula</span><span class="ip"><b>13</b></span></div>
+<div class="ie ih"><span class="iw">efficiency</span><span class="ip"><b>53</b></span></div>
+<div class="ie is"><span class="iw">formula</span><span class="ip"><b>14</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">electric</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">charge</span><span class="ip"><b>31</b></span></div>
-<div class="ie is"><span class="iw">field</span><span class="ip"><b>35</b></span></div>
-<div class="ie is"><span class="iw">field formula</span><span class="ip"><b>15</b></span></div>
-<div class="ie is"><span class="iw">force</span><span class="ip"><b>35</b></span></div>
-<div class="ie is"><span class="iw">shock</span><span class="ip"><b>46</b></span></div>
+<div class="ie is"><span class="iw">charge</span><span class="ip"><b>32</b></span></div>
+<div class="ie is"><span class="iw">field</span><span class="ip"><b>36</b></span></div>
+<div class="ie is"><span class="iw">field formula</span><span class="ip"><b>16</b></span></div>
+<div class="ie is"><span class="iw">force</span><span class="ip"><b>36</b></span></div>
+<div class="ie is"><span class="iw">shock</span><span class="ip"><b>47</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">electrical</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">fires</span><span class="ip"><b>46</b></span></div>
-<div class="ie is"><span class="iw">safety rules</span><span class="ip"><b>48</b></span></div>
+<div class="ie is"><span class="iw">fires</span><span class="ip"><b>47</b></span></div>
+<div class="ie is"><span class="iw">safety rules</span><span class="ip"><b>49</b></span></div>
 </div>
-<div class="ie"><span class="iw">electricity cost</span><span class="ip"><b>52</b></span></div>
-<div class="ie"><span class="iw">electrochemical cell</span><span class="ip"><b>43</b></span></div>
-<div class="ie"><span class="iw">electrode, coined by Faraday</span><span class="ip"><b>28</b></span></div>
-<div class="ie"><span class="iw">electromagnetic waves, discovery</span><span class="ip"><b>27</b></span></div>
+<div class="ie"><span class="iw">electricity cost</span><span class="ip"><b>53</b></span></div>
+<div class="ie"><span class="iw">electrochemical cell</span><span class="ip"><b>44</b></span></div>
+<div class="ie"><span class="iw">electrode, coined by Faraday</span><span class="ip"><b>29</b></span></div>
+<div class="ie"><span class="iw">electromagnetic waves, discovery</span><span class="ip"><b>28</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">electron</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">flow</span><span class="ip"><b>49</b></span></div>
-<div class="ie is"><span class="iw">mass</span><span class="ip"><b>19</b></span></div>
-<div class="ie is"><span class="iw">per coulomb</span><span class="ip"><b>19</b></span></div>
+<div class="ie is"><span class="iw">flow</span><span class="ip"><b>50</b></span></div>
+<div class="ie is"><span class="iw">mass</span><span class="ip"><b>20</b></span></div>
+<div class="ie is"><span class="iw">per coulomb</span><span class="ip"><b>20</b></span></div>
 </div>
-<div class="ie"><span class="iw">electroscope</span><span class="ip"><b>31</b></span></div>
 </div>
 <!-- page: Index E to H (4/10) -->
 <div class="idx">
 <div class="il">E</div>
+<div class="ie"><span class="iw">electroscope</span><span class="ip"><b>32</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">electrostatic</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">precipitator</span><span class="ip"><b>39</b></span></div>
-<div class="ie is"><span class="iw">spray painting</span><span class="ip"><b>39</b></span></div>
+<div class="ie is"><span class="iw">precipitator</span><span class="ip"><b>40</b></span></div>
+<div class="ie is"><span class="iw">spray painting</span><span class="ip"><b>40</b></span></div>
 </div>
-<div class="ie"><span class="iw">elementary charge e</span><span class="ip"><b>15</b>, <b>19</b></span></div>
-<div class="ie"><span class="iw">elimination method</span><span class="ip"><b>23</b></span></div>
+<div class="ie"><span class="iw">elementary charge e</span><span class="ip"><b>16</b>, <b>20</b></span></div>
+<div class="ie"><span class="iw">elimination method</span><span class="ip"><b>24</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">EMF</span><span class="ip"><b>49</b></span></div>
-<div class="ie is"><span class="iw">and internal resistance</span><span class="ip"><b>68</b></span></div>
+<div class="ie ih"><span class="iw">EMF</span><span class="ip"><b>50</b></span></div>
+<div class="ie is"><span class="iw">and internal resistance</span><span class="ip"><b>69</b></span></div>
 </div>
-<div class="ie"><span class="iw">encoder</span><span class="ip"><b>95</b></span></div>
+<div class="ie"><span class="iw">encoder</span><span class="ip"><b>96</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">energy</span><span class="ip"><b>52</b></span></div>
-<div class="ie is"><span class="iw">formula</span><span class="ip"><b>13</b></span></div>
+<div class="ie ih"><span class="iw">energy</span><span class="ip"><b>53</b></span></div>
+<div class="ie is"><span class="iw">formula</span><span class="ip"><b>14</b></span></div>
 </div>
-<div class="ie"><span class="iw">engineering notation</span><span class="ip"><b>17</b></span></div>
+<div class="ie"><span class="iw">engineering notation</span><span class="ip"><b>18</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">equal</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">brightness</span><span class="ip"><b>116</b></span></div>
-<div class="ie is"><span class="iw">brightness LEDs</span><span class="ip"><b>83</b></span></div>
+<div class="ie is"><span class="iw">brightness</span><span class="ip"><b>117</b></span></div>
+<div class="ie is"><span class="iw">brightness LEDs</span><span class="ip"><b>84</b></span></div>
 </div>
-<div class="ie"><span class="iw">equality comparator</span><span class="ip"><b>95</b></span></div>
-<div class="ie"><span class="iw">equipotential lines</span><span class="ip"><b>35</b></span></div>
-<div class="ie"><span class="iw">equivalence gate</span><span class="ip"><b>85</b></span></div>
+<div class="ie"><span class="iw">equality comparator</span><span class="ip"><b>96</b></span></div>
+<div class="ie"><span class="iw">equipotential lines</span><span class="ip"><b>36</b></span></div>
+<div class="ie"><span class="iw">equivalence gate</span><span class="ip"><b>86</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">equivalent</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">resistance</span><span class="ip"><b>58</b></span></div>
-<div class="ie is"><span class="iw">resistance table</span><span class="ip"><b>62</b></span></div>
+<div class="ie is"><span class="iw">resistance</span><span class="ip"><b>59</b></span></div>
+<div class="ie is"><span class="iw">resistance table</span><span class="ip"><b>63</b></span></div>
 </div>
-<div class="ie"><span class="iw">ESD (electrostatic discharge)</span><span class="ip"><b>37</b></span></div>
-<div class="ie"><span class="iw">eV, electron-volt</span><span class="ip"><b>19</b></span></div>
-<div class="ie"><span class="iw">exact numbers</span><span class="ip"><b>21</b></span></div>
-<div class="ie"><span class="iw">exclusive OR</span><span class="ip"><b>85</b></span></div>
-<div class="ie"><span class="iw">expression to truth table</span><span class="ip"><b>91</b></span></div>
+<div class="ie"><span class="iw">ESD (electrostatic discharge)</span><span class="ip"><b>38</b></span></div>
+<div class="ie"><span class="iw">eV, electron-volt</span><span class="ip"><b>20</b></span></div>
+<div class="ie"><span class="iw">exact numbers</span><span class="ip"><b>22</b></span></div>
+<div class="ie"><span class="iw">exclusive OR</span><span class="ip"><b>86</b></span></div>
+<div class="ie"><span class="iw">expression to truth table</span><span class="ip"><b>92</b></span></div>
 <div class="il">F</div>
 <div class="ig">
 <div class="ie ih"><span class="iw">Faraday</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">cage</span><span class="ip"><b>28</b>, <b>39</b></span></div>
-<div class="ie is"><span class="iw">Michael</span><span class="ip"><b>28</b></span></div>
+<div class="ie is"><span class="iw">cage</span><span class="ip"><b>29</b>, <b>40</b></span></div>
+<div class="ie is"><span class="iw">Michael</span><span class="ip"><b>29</b></span></div>
 </div>
-<div class="ie"><span class="iw">fast-blow fuse</span><span class="ip"><b>74</b></span></div>
-<div class="ie"><span class="iw">faulty circuit</span><span class="ip"><b>123</b></span></div>
+<div class="ie"><span class="iw">fast-blow fuse</span><span class="ip"><b>75</b></span></div>
+<div class="ie"><span class="iw">faulty circuit</span><span class="ip"><b>124</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">field</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">direction</span><span class="ip"><b>35</b></span></div>
-<div class="ie is"><span class="iw">lines</span><span class="ip"><b>35</b></span></div>
-<div class="ie is"><span class="iw">of a point charge</span><span class="ip"><b>35</b></span></div>
+<div class="ie is"><span class="iw">direction</span><span class="ip"><b>36</b></span></div>
+<div class="ie is"><span class="iw">lines</span><span class="ip"><b>36</b></span></div>
+<div class="ie is"><span class="iw">of a point charge</span><span class="ip"><b>36</b></span></div>
 </div>
-<div class="ie"><span class="iw">finding faults</span><span class="ip"><b>123</b></span></div>
-<div class="ie"><span class="iw">floating inputs</span><span class="ip"><b>110</b></span></div>
-<div class="ie"><span class="iw">flyback diode</span><span class="ip"><b>74</b>, <b>79</b></span></div>
-<div class="ie"><span class="iw">force on a charge in a field</span><span class="ip"><b>35</b></span></div>
-<div class="ie"><span class="iw">formula sheet</span><span class="ip"><b>13</b></span></div>
-<div class="ie"><span class="iw">forward bias</span><span class="ip"><b>78</b></span></div>
-<div class="ie"><span class="iw">four-way switch</span><span class="ip"><b>72</b></span></div>
-<div class="ie"><span class="iw">Franklin, Benjamin</span><span class="ip"><b>28</b></span></div>
-<div class="ie"><span class="iw">frequency</span><span class="ip"><b>40</b></span></div>
-<div class="ie"><span class="iw">fuel cell</span><span class="ip"><b>43</b></span></div>
+<div class="ig">
+<div class="ie ih"><span class="iw">finding</span><span class="ip"></span></div>
+<div class="ie is"><span class="iw">faults</span><span class="ip"><b>124</b></span></div>
+<div class="ie is"><span class="iw">things fast</span><span class="ip"><b>1</b></span></div>
+</div>
+<div class="ie"><span class="iw">floating inputs</span><span class="ip"><b>111</b></span></div>
+<div class="ie"><span class="iw">flyback diode</span><span class="ip"><b>75</b>, <b>80</b></span></div>
+<div class="ie"><span class="iw">force on a charge in a field</span><span class="ip"><b>36</b></span></div>
+<div class="ie"><span class="iw">formula sheet</span><span class="ip"><b>14</b></span></div>
+<div class="ie"><span class="iw">forward bias</span><span class="ip"><b>79</b></span></div>
+<div class="ie"><span class="iw">four-way switch</span><span class="ip"><b>73</b></span></div>
+<div class="ie"><span class="iw">Franklin, Benjamin</span><span class="ip"><b>29</b></span></div>
+<div class="ie"><span class="iw">frequency</span><span class="ip"><b>41</b></span></div>
+<div class="ie"><span class="iw">fuel cell</span><span class="ip"><b>44</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">full</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">adder</span><span class="ip"><b>93</b></span></div>
-<div class="ie is"><span class="iw">adder formula</span><span class="ip"><b>15</b></span></div>
+<div class="ie is"><span class="iw">adder</span><span class="ip"><b>94</b></span></div>
+<div class="ie is"><span class="iw">adder formula</span><span class="ip"><b>16</b></span></div>
 </div>
-<div class="ie"><span class="iw">full-wave rectifier, bridge</span><span class="ip"><b>79</b></span></div>
-<div class="ie"><span class="iw">functionally complete</span><span class="ip"><b>89</b></span></div>
+<div class="ie"><span class="iw">full-wave rectifier, bridge</span><span class="ip"><b>80</b></span></div>
+<div class="ie"><span class="iw">functionally complete</span><span class="ip"><b>90</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">fuse</span><span class="ip"><b>74</b></span></div>
-<div class="ie is"><span class="iw">and short circuit</span><span class="ip"><b>66</b></span></div>
-<div class="ie is"><span class="iw">rating</span><span class="ip"><b>74</b></span></div>
-<div class="ie is"><span class="iw">rating, choosing</span><span class="ip"><b>76</b></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
-<div class="ie is"><span class="iw">vs breaker vs GFCI</span><span class="ip"><b>74</b></span></div>
-<div class="ie is"><span class="iw">will it blow?</span><span class="ip"><b>76</b></span></div>
+<div class="ie ih"><span class="iw">fuse</span><span class="ip"><b>75</b></span></div>
+<div class="ie is"><span class="iw">and short circuit</span><span class="ip"><b>67</b></span></div>
+<div class="ie is"><span class="iw">rating</span><span class="ip"><b>75</b></span></div>
+<div class="ie is"><span class="iw">rating, choosing</span><span class="ip"><b>77</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
+<div class="ie is"><span class="iw">vs breaker vs GFCI</span><span class="ip"><b>75</b></span></div>
+<div class="ie is"><span class="iw">will it blow?</span><span class="ip"><b>77</b></span></div>
 </div>
 <div class="il">G</div>
 <div class="ig">
 <div class="ie ih"><span class="iw">Galvani</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">Luigi</span><span class="ip"><b>28</b></span></div>
-<div class="ie is"><span class="iw">vs Volta</span><span class="ip"><b>25</b></span></div>
+<div class="ie is"><span class="iw">Luigi</span><span class="ip"><b>29</b></span></div>
+<div class="ie is"><span class="iw">vs Volta</span><span class="ip"><b>26</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">gate</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">count, minimum</span><span class="ip"><b>89</b></span></div>
-<div class="ie is"><span class="iw">IC numbers</span><span class="ip"><b>86</b></span></div>
-<div class="ie is"><span class="iw">identification, 2-input</span><span class="ip"><b>122</b></span></div>
-<div class="ie is"><span class="iw">symbols</span><span class="ip"><b>85</b></span></div>
+<div class="ie is"><span class="iw">count, minimum</span><span class="ip"><b>90</b></span></div>
+<div class="ie is"><span class="iw">IC numbers</span><span class="ip"><b>87</b></span></div>
+<div class="ie is"><span class="iw">identification, 2-input</span><span class="ip"><b>123</b></span></div>
+<div class="ie is"><span class="iw">symbols</span><span class="ip"><b>86</b></span></div>
 </div>
-<div class="ie"><span class="iw">germanium</span><span class="ip"><b>77</b></span></div>
-<div class="ie"><span class="iw">GFCI</span><span class="ip"><b>74</b></span></div>
-<div class="ie"><span class="iw">giga (G)</span><span class="ip"><b>17</b></span></div>
-<div class="ie"><span class="iw">Gilbert, William</span><span class="ip"><b>28</b></span></div>
-<div class="ie"><span class="iw">glass and silk</span><span class="ip"><b>33</b></span></div>
-<div class="ie"><span class="iw">GND pin 7</span><span class="ip"><b>110</b></span></div>
+<div class="ie"><span class="iw">germanium</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">GFCI</span><span class="ip"><b>75</b></span></div>
+<div class="ie"><span class="iw">giga (G)</span><span class="ip"><b>18</b></span></div>
+<div class="ie"><span class="iw">Gilbert, William</span><span class="ip"><b>29</b></span></div>
+<div class="ie"><span class="iw">glass and silk</span><span class="ip"><b>34</b></span></div>
+<div class="ie"><span class="iw">GND pin 7</span><span class="ip"><b>111</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">ground</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">fault</span><span class="ip"><b>74</b></span></div>
-<div class="ie is"><span class="iw">fault circuit interrupter</span><span class="ip"><b>74</b></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
-<div class="ie is"><span class="iw">wire</span><span class="ip"><b>48</b></span></div>
+<div class="ie is"><span class="iw">fault</span><span class="ip"><b>75</b></span></div>
+<div class="ie is"><span class="iw">fault circuit interrupter</span><span class="ip"><b>75</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
+<div class="ie is"><span class="iw">wire</span><span class="ip"><b>49</b></span></div>
 </div>
 <div class="ig">
-<div class="ie ih"><span class="iw">grounding</span><span class="ip"><b>31</b></span></div>
-<div class="ie is"><span class="iw">and bonding</span><span class="ip"><b>37</b></span></div>
-<div class="ie is"><span class="iw">safety</span><span class="ip"><b>48</b></span></div>
+<div class="ie ih"><span class="iw">grounding</span><span class="ip"><b>32</b></span></div>
+<div class="ie is"><span class="iw">and bonding</span><span class="ip"><b>38</b></span></div>
+<div class="ie is"><span class="iw">safety</span><span class="ip"><b>49</b></span></div>
 </div>
 <div class="il">H</div>
 <div class="ig">
 <div class="ie ih"><span class="iw">half</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">adder</span><span class="ip"><b>93</b></span></div>
-<div class="ie is"><span class="iw">adder formula</span><span class="ip"><b>15</b></span></div>
+<div class="ie is"><span class="iw">adder</span><span class="ip"><b>94</b></span></div>
+<div class="ie is"><span class="iw">adder formula</span><span class="ip"><b>16</b></span></div>
 </div>
-<div class="ie"><span class="iw">half-splitting</span><span class="ip"><b>123</b></span></div>
-<div class="ie"><span class="iw">half-wave rectifier</span><span class="ip"><b>79</b></span></div>
-<div class="ie"><span class="iw">hallway light</span><span class="ip"><b>72</b></span></div>
-<div class="ie"><span class="iw">halving resistance</span><span class="ip"><b>54</b></span></div>
+<div class="ie"><span class="iw">half-splitting</span><span class="ip"><b>124</b></span></div>
+<div class="ie"><span class="iw">half-wave rectifier</span><span class="ip"><b>80</b></span></div>
 </div>
 <!-- page: Index H to L (5/10) -->
 <div class="idx">
 <div class="il">H</div>
-<div class="ie"><span class="iw">heater calculation</span><span class="ip"><b>52</b></span></div>
+<div class="ie"><span class="iw">hallway light</span><span class="ip"><b>73</b></span></div>
+<div class="ie"><span class="iw">halving resistance</span><span class="ip"><b>55</b></span></div>
+<div class="ie"><span class="iw">heater calculation</span><span class="ip"><b>53</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">hertz</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">Heinrich</span><span class="ip"><b>27</b></span></div>
-<div class="ie is"><span class="iw">(Hz)</span><span class="ip"><b>20</b></span></div>
+<div class="ie is"><span class="iw">Heinrich</span><span class="ip"><b>28</b></span></div>
+<div class="ie is"><span class="iw">(Hz)</span><span class="ip"><b>21</b></span></div>
 </div>
 <div class="ig">
-<div class="ie ih"><span class="iw">history</span><span class="ip"><b>25</b></span></div>
-<div class="ie is"><span class="iw">clues, who did it</span><span class="ip"><b>30</b></span></div>
+<div class="ie ih"><span class="iw">history</span><span class="ip"><b>26</b></span></div>
+<div class="ie is"><span class="iw">clues, who did it</span><span class="ip"><b>31</b></span></div>
 </div>
-<div class="ie"><span class="iw">holes</span><span class="ip"><b>77</b></span></div>
-<div class="ie"><span class="iw">hot wire</span><span class="ip"><b>48</b></span></div>
-<div class="ie"><span class="iw">house wiring colors</span><span class="ip"><b>48</b></span></div>
+<div class="ie"><span class="iw">holes</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">hot wire</span><span class="ip"><b>49</b></span></div>
+<div class="ie"><span class="iw">house wiring colors</span><span class="ip"><b>49</b></span></div>
 <div class="ie"><span class="iw">how to use this binder</span><span class="ip"><b>1</b></span></div>
-<div class="ie"><span class="iw">humidity and static</span><span class="ip"><b>37</b></span></div>
-<div class="ie"><span class="iw">HVDC</span><span class="ip"><b>40</b></span></div>
+<div class="ie"><span class="iw">humidity and static</span><span class="ip"><b>38</b></span></div>
+<div class="ie"><span class="iw">HVDC</span><span class="ip"><b>41</b></span></div>
 <div class="il">I</div>
-<div class="ie"><span class="iw">IC pinouts</span><span class="ip"><b>110</b></span></div>
+<div class="ie"><span class="iw">IC pinouts</span><span class="ip"><b>111</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">ideal</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">ammeter</span><span class="ip"><b>68</b></span></div>
-<div class="ie is"><span class="iw">diode</span><span class="ip"><b>78</b></span></div>
-<div class="ie is"><span class="iw">voltmeter</span><span class="ip"><b>68</b></span></div>
+<div class="ie is"><span class="iw">ammeter</span><span class="ip"><b>69</b></span></div>
+<div class="ie is"><span class="iw">diode</span><span class="ip"><b>79</b></span></div>
+<div class="ie is"><span class="iw">voltmeter</span><span class="ip"><b>69</b></span></div>
 </div>
-<div class="ie"><span class="iw">idempotent law</span><span class="ip"><b>87</b></span></div>
-<div class="ie"><span class="iw">identical resistors, all combinations</span><span class="ip"><b>62</b></span></div>
-<div class="ie"><span class="iw">identify SPDT common pin</span><span class="ip"><b>125</b></span></div>
-<div class="ie"><span class="iw">identity law</span><span class="ip"><b>87</b></span></div>
-<div class="ie"><span class="iw">"if doubled" questions</span><span class="ip"><b>23</b></span></div>
-<div class="ie"><span class="iw">insulators</span><span class="ip"><b>31</b></span></div>
+<div class="ie"><span class="iw">idempotent law</span><span class="ip"><b>88</b></span></div>
+<div class="ie"><span class="iw">identical resistors, all combinations</span><span class="ip"><b>63</b></span></div>
+<div class="ie"><span class="iw">identify SPDT common pin</span><span class="ip"><b>126</b></span></div>
+<div class="ie"><span class="iw">identity law</span><span class="ip"><b>88</b></span></div>
+<div class="ie"><span class="iw">"if doubled" questions</span><span class="ip"><b>24</b></span></div>
+<div class="ie"><span class="iw">insulators</span><span class="ip"><b>32</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">internal</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">resistance</span><span class="ip"><b>68</b></span></div>
-<div class="ie is"><span class="iw">resistance formula</span><span class="ip"><b>13</b></span></div>
+<div class="ie is"><span class="iw">resistance</span><span class="ip"><b>69</b></span></div>
+<div class="ie is"><span class="iw">resistance formula</span><span class="ip"><b>14</b></span></div>
 </div>
-<div class="ie"><span class="iw">inverse-square law</span><span class="ip"><b>35</b></span></div>
-<div class="ie"><span class="iw">inversion bubble</span><span class="ip"><b>86</b></span></div>
-<div class="ie"><span class="iw">inverter</span><span class="ip"><b>40</b>, <b>85</b></span></div>
-<div class="ie"><span class="iw">involution</span><span class="ip"><b>87</b></span></div>
-<div class="ie"><span class="iw">ionizer</span><span class="ip"><b>37</b></span></div>
+<div class="ie"><span class="iw">inverse-square law</span><span class="ip"><b>36</b></span></div>
+<div class="ie"><span class="iw">inversion bubble</span><span class="ip"><b>87</b></span></div>
+<div class="ie"><span class="iw">inverter</span><span class="ip"><b>41</b>, <b>86</b></span></div>
+<div class="ie"><span class="iw">involution</span><span class="ip"><b>88</b></span></div>
+<div class="ie"><span class="iw">ionizer</span><span class="ip"><b>38</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">I–V</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">curve, diode</span><span class="ip"><b>77</b></span></div>
-<div class="ie is"><span class="iw">graph</span><span class="ip"><b>49</b></span></div>
-<div class="ie is"><span class="iw">graph, reading slope</span><span class="ip"><b>54</b></span></div>
+<div class="ie is"><span class="iw">curve, diode</span><span class="ip"><b>78</b></span></div>
+<div class="ie is"><span class="iw">graph</span><span class="ip"><b>50</b></span></div>
+<div class="ie is"><span class="iw">graph, reading slope</span><span class="ip"><b>55</b></span></div>
 </div>
 <div class="il">J</div>
 <div class="ig">
 <div class="ie ih"><span class="iw">joule</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">heating</span><span class="ip"><b>52</b></span></div>
-<div class="ie is"><span class="iw">(J)</span><span class="ip"><b>20</b></span></div>
-<div class="ie is"><span class="iw">James</span><span class="ip"><b>28</b></span></div>
+<div class="ie is"><span class="iw">heating</span><span class="ip"><b>53</b></span></div>
+<div class="ie is"><span class="iw">(J)</span><span class="ip"><b>21</b></span></div>
+<div class="ie is"><span class="iw">James</span><span class="ip"><b>29</b></span></div>
 </div>
-<div class="ie"><span class="iw">jumper wires</span><span class="ip"><b>107</b></span></div>
+<div class="ie"><span class="iw">jumper wires</span><span class="ip"><b>108</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">junction</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">dot</span><span class="ip"><b>56</b></span></div>
-<div class="ie is"><span class="iw">rule</span><span class="ip"><b>100</b></span></div>
+<div class="ie is"><span class="iw">dot</span><span class="ip"><b>57</b></span></div>
+<div class="ie is"><span class="iw">rule</span><span class="ip"><b>101</b></span></div>
 </div>
 <div class="il">K</div>
-<div class="ie"><span class="iw">K-map</span><span class="ip"><b>92</b></span></div>
-<div class="ie"><span class="iw">Karnaugh map</span><span class="ip"><b>92</b></span></div>
+<div class="ie"><span class="iw">K-map</span><span class="ip"><b>93</b></span></div>
+<div class="ie"><span class="iw">Karnaugh map</span><span class="ip"><b>93</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">KCL</span><span class="ip"><b>100</b></span></div>
-<div class="ie is"><span class="iw">formula</span><span class="ip"><b>15</b></span></div>
+<div class="ie ih"><span class="iw">KCL</span><span class="ip"><b>101</b></span></div>
+<div class="ie is"><span class="iw">formula</span><span class="ip"><b>16</b></span></div>
 </div>
-<div class="ie"><span class="iw">kilo (k)</span><span class="ip"><b>17</b></span></div>
+<div class="ie"><span class="iw">kilo (k)</span><span class="ip"><b>18</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">kilowatt-hour</span><span class="ip"><b>52</b></span></div>
-<div class="ie is"><span class="iw">(kWh)</span><span class="ip"><b>20</b></span></div>
+<div class="ie ih"><span class="iw">kilowatt-hour</span><span class="ip"><b>53</b></span></div>
+<div class="ie is"><span class="iw">(kWh)</span><span class="ip"><b>21</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">Kirchhoff</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">current law</span><span class="ip"><b>100</b></span></div>
-<div class="ie is"><span class="iw">Gustav</span><span class="ip"><b>27</b></span></div>
-<div class="ie is"><span class="iw">laws</span><span class="ip"><b>100</b></span></div>
-<div class="ie is"><span class="iw">voltage law</span><span class="ip"><b>100</b></span></div>
+<div class="ie is"><span class="iw">current law</span><span class="ip"><b>101</b></span></div>
+<div class="ie is"><span class="iw">Gustav</span><span class="ip"><b>28</b></span></div>
+<div class="ie is"><span class="iw">laws</span><span class="ip"><b>101</b></span></div>
+<div class="ie is"><span class="iw">voltage law</span><span class="ip"><b>101</b></span></div>
 </div>
-<div class="ie"><span class="iw">knee voltage</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">knee voltage</span><span class="ip"><b>79</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">KVL</span><span class="ip"><b>100</b></span></div>
-<div class="ie is"><span class="iw">formula</span><span class="ip"><b>15</b></span></div>
-<div class="ie is"><span class="iw">worked example</span><span class="ip"><b>102</b></span></div>
+<div class="ie ih"><span class="iw">KVL</span><span class="ip"><b>101</b></span></div>
+<div class="ie is"><span class="iw">formula</span><span class="ip"><b>16</b></span></div>
+<div class="ie is"><span class="iw">worked example</span><span class="ip"><b>103</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">kWh</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">cost formula</span><span class="ip"><b>13</b></span></div>
-<div class="ie is"><span class="iw">to J</span><span class="ip"><b>17</b></span></div>
+<div class="ie is"><span class="iw">cost formula</span><span class="ip"><b>14</b></span></div>
+<div class="ie is"><span class="iw">to J</span><span class="ip"><b>18</b></span></div>
 </div>
-<div class="ie"><span class="iw">kΩ to Ω</span><span class="ip"><b>17</b></span></div>
+<div class="ie"><span class="iw">kΩ to Ω</span><span class="ip"><b>18</b></span></div>
 <div class="il">L</div>
 <div class="ig">
 <div class="ie ih"><span class="iw">LAB</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">1</span><span class="ip"><b>112</b></span></div>
-<div class="ie is"><span class="iw">2</span><span class="ip"><b>114</b></span></div>
-<div class="ie is"><span class="iw">3</span><span class="ip"><b>116</b></span></div>
-<div class="ie is"><span class="iw">4</span><span class="ip"><b>119</b></span></div>
-<div class="ie is"><span class="iw">5</span><span class="ip"><b>121</b></span></div>
-<div class="ie is"><span class="iw">6</span><span class="ip"><b>123</b></span></div>
-<div class="ie is"><span class="iw">7</span><span class="ip"><b>125</b></span></div>
-<div class="ie is"><span class="iw">8</span><span class="ip"><b>127</b></span></div>
+<div class="ie is"><span class="iw">1</span><span class="ip"><b>113</b></span></div>
+<div class="ie is"><span class="iw">2</span><span class="ip"><b>115</b></span></div>
+<div class="ie is"><span class="iw">3</span><span class="ip"><b>117</b></span></div>
+<div class="ie is"><span class="iw">4</span><span class="ip"><b>120</b></span></div>
+<div class="ie is"><span class="iw">5</span><span class="ip"><b>122</b></span></div>
+<div class="ie is"><span class="iw">6</span><span class="ip"><b>124</b></span></div>
+<div class="ie is"><span class="iw">7</span><span class="ip"><b>126</b></span></div>
+<div class="ie is"><span class="iw">8</span><span class="ip"><b>128</b></span></div>
 </div>
-<div class="ie"><span class="iw">label symbols input output</span><span class="ip"><b>119</b></span></div>
-<div class="ie"><span class="iw">lamp symbol</span><span class="ip"><b>56</b></span></div>
-<div class="ie"><span class="iw">largest n-bit number</span><span class="ip"><b>15</b>, <b>98</b></span></div>
-<div class="ie"><span class="iw">laser printer</span><span class="ip"><b>39</b></span></div>
-<div class="ie"><span class="iw">Laws of Thought</span><span class="ip"><b>27</b></span></div>
+<div class="ie"><span class="iw">label symbols input output</span><span class="ip"><b>120</b></span></div>
+<div class="ie"><span class="iw">lamp symbol</span><span class="ip"><b>57</b></span></div>
+<div class="ie"><span class="iw">largest n-bit number</span><span class="ip"><b>16</b>, <b>99</b></span></div>
+<div class="ie"><span class="iw">laser printer</span><span class="ip"><b>40</b></span></div>
+<div class="ie"><span class="iw">Laws of Thought</span><span class="ip"><b>28</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">LDR</span><span class="ip"><b>69</b></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
+<div class="ie ih"><span class="iw">LDR</span><span class="ip"><b>70</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
 </div>
-<div class="ie"><span class="iw">lead-acid battery</span><span class="ip"><b>43</b></span></div>
-<div class="ie"><span class="iw">leading zeros</span><span class="ip"><b>21</b></span></div>
-<div class="ie"><span class="iw">leakage current</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">lead-acid battery</span><span class="ip"><b>44</b></span></div>
 </div>
 <!-- page: Index L to N (6/10) -->
 <div class="idx">
 <div class="il">L</div>
+<div class="ie"><span class="iw">leading zeros</span><span class="ip"><b>22</b></span></div>
+<div class="ie"><span class="iw">leakage current</span><span class="ip"><b>79</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">LED</span><span class="ip"><b>82</b></span></div>
-<div class="ie is"><span class="iw">colour and energy</span><span class="ip"><b>82</b></span></div>
-<div class="ie is"><span class="iw">colour and wavelength</span><span class="ip"><b>82</b></span></div>
-<div class="ie is"><span class="iw">current</span><span class="ip"><b>82</b></span></div>
-<div class="ie is"><span class="iw">current sharing</span><span class="ip"><b>116</b></span></div>
-<div class="ie is"><span class="iw">equally bright</span><span class="ip"><b>116</b></span></div>
-<div class="ie is"><span class="iw">flat edge</span><span class="ip"><b>82</b></span></div>
-<div class="ie is"><span class="iw">forward voltage</span><span class="ip"><b>82</b></span></div>
-<div class="ie is"><span class="iw">forward voltage by colour</span><span class="ip"><b>83</b></span></div>
-<div class="ie is"><span class="iw">in parallel</span><span class="ip"><b>83</b></span></div>
-<div class="ie is"><span class="iw">in series</span><span class="ip"><b>83</b>, <b>116</b></span></div>
-<div class="ie is"><span class="iw">long leg</span><span class="ip"><b>82</b></span></div>
-<div class="ie is"><span class="iw">on logic output</span><span class="ip"><b>110</b></span></div>
-<div class="ie is"><span class="iw">polarity</span><span class="ip"><b>82</b></span></div>
-<div class="ie is"><span class="iw">resistor</span><span class="ip"><b>83</b></span></div>
-<div class="ie is"><span class="iw">resistor formula</span><span class="ip"><b>15</b></span></div>
-<div class="ie is"><span class="iw">resistor table</span><span class="ip"><b>83</b></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
+<div class="ie ih"><span class="iw">LED</span><span class="ip"><b>83</b></span></div>
+<div class="ie is"><span class="iw">colour and energy</span><span class="ip"><b>83</b></span></div>
+<div class="ie is"><span class="iw">colour and wavelength</span><span class="ip"><b>83</b></span></div>
+<div class="ie is"><span class="iw">current</span><span class="ip"><b>83</b></span></div>
+<div class="ie is"><span class="iw">current sharing</span><span class="ip"><b>117</b></span></div>
+<div class="ie is"><span class="iw">equally bright</span><span class="ip"><b>117</b></span></div>
+<div class="ie is"><span class="iw">flat edge</span><span class="ip"><b>83</b></span></div>
+<div class="ie is"><span class="iw">forward voltage</span><span class="ip"><b>83</b></span></div>
+<div class="ie is"><span class="iw">forward voltage by colour</span><span class="ip"><b>84</b></span></div>
+<div class="ie is"><span class="iw">in parallel</span><span class="ip"><b>84</b></span></div>
+<div class="ie is"><span class="iw">in series</span><span class="ip"><b>84</b>, <b>117</b></span></div>
+<div class="ie is"><span class="iw">long leg</span><span class="ip"><b>83</b></span></div>
+<div class="ie is"><span class="iw">on logic output</span><span class="ip"><b>111</b></span></div>
+<div class="ie is"><span class="iw">polarity</span><span class="ip"><b>83</b></span></div>
+<div class="ie is"><span class="iw">resistor</span><span class="ip"><b>84</b></span></div>
+<div class="ie is"><span class="iw">resistor formula</span><span class="ip"><b>16</b></span></div>
+<div class="ie is"><span class="iw">resistor table</span><span class="ip"><b>84</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
 </div>
-<div class="ie"><span class="iw">let-go current</span><span class="ip"><b>46</b></span></div>
-<div class="ie"><span class="iw">light-emitting diode</span><span class="ip"><b>82</b></span></div>
+<div class="ie"><span class="iw">let-go current</span><span class="ip"><b>47</b></span></div>
+<div class="ie"><span class="iw">light-emitting diode</span><span class="ip"><b>83</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">lightning</span><span class="ip"><b>37</b></span></div>
-<div class="ie is"><span class="iw">rod</span><span class="ip"><b>37</b></span></div>
+<div class="ie ih"><span class="iw">lightning</span><span class="ip"><b>38</b></span></div>
+<div class="ie is"><span class="iw">rod</span><span class="ip"><b>38</b></span></div>
 </div>
-<div class="ie"><span class="iw">like charges repel</span><span class="ip"><b>31</b></span></div>
-<div class="ie"><span class="iw">limit switch</span><span class="ip"><b>70</b></span></div>
-<div class="ie"><span class="iw">lithium-ion battery</span><span class="ip"><b>43</b></span></div>
-<div class="ie"><span class="iw">lockout/tagout</span><span class="ip"><b>48</b></span></div>
+<div class="ie"><span class="iw">like charges repel</span><span class="ip"><b>32</b></span></div>
+<div class="ie"><span class="iw">limit switch</span><span class="ip"><b>71</b></span></div>
+<div class="ie"><span class="iw">lithium-ion battery</span><span class="ip"><b>44</b></span></div>
+<div class="ie"><span class="iw">lockout/tagout</span><span class="ip"><b>49</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">logic</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">circuit from truth table</span><span class="ip"><b>121</b></span></div>
-<div class="ie is"><span class="iw">gates</span><span class="ip"><b>85</b></span></div>
-<div class="ie is"><span class="iw">input switch</span><span class="ip"><b>110</b></span></div>
-<div class="ie is"><span class="iw">levels HIGH LOW</span><span class="ip"><b>86</b></span></div>
-<div class="ie is"><span class="iw">word problems</span><span class="ip"><b>92</b></span></div>
+<div class="ie is"><span class="iw">circuit from truth table</span><span class="ip"><b>122</b></span></div>
+<div class="ie is"><span class="iw">gates</span><span class="ip"><b>86</b></span></div>
+<div class="ie is"><span class="iw">input switch</span><span class="ip"><b>111</b></span></div>
+<div class="ie is"><span class="iw">levels HIGH LOW</span><span class="ip"><b>87</b></span></div>
+<div class="ie is"><span class="iw">word problems</span><span class="ip"><b>93</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">loop</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">currents</span><span class="ip"><b>100</b></span></div>
-<div class="ie is"><span class="iw">rule</span><span class="ip"><b>100</b></span></div>
+<div class="ie is"><span class="iw">currents</span><span class="ip"><b>101</b></span></div>
+<div class="ie is"><span class="iw">rule</span><span class="ip"><b>101</b></span></div>
 </div>
-<div class="ie"><span class="iw">LSB</span><span class="ip"><b>98</b></span></div>
+<div class="ie"><span class="iw">LSB</span><span class="ip"><b>99</b></span></div>
 <div class="il">M</div>
-<div class="ie"><span class="iw">mA jack</span><span class="ip"><b>104</b></span></div>
-<div class="ie"><span class="iw">mA to A</span><span class="ip"><b>17</b></span></div>
-<div class="ie"><span class="iw">magnetic breaker</span><span class="ip"><b>74</b></span></div>
+<div class="ie"><span class="iw">mA jack</span><span class="ip"><b>105</b></span></div>
+<div class="ie"><span class="iw">mA to A</span><span class="ip"><b>18</b></span></div>
+<div class="ie"><span class="iw">magnetic breaker</span><span class="ip"><b>75</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">mAh</span><span class="ip"><b>52</b></span></div>
-<div class="ie is"><span class="iw">to Ah</span><span class="ip"><b>17</b></span></div>
-<div class="ie is"><span class="iw">vs Wh</span><span class="ip"><b>119</b></span></div>
+<div class="ie ih"><span class="iw">mAh</span><span class="ip"><b>53</b></span></div>
+<div class="ie is"><span class="iw">to Ah</span><span class="ip"><b>18</b></span></div>
+<div class="ie is"><span class="iw">vs Wh</span><span class="ip"><b>120</b></span></div>
 </div>
-<div class="ie"><span class="iw">mains voltage</span><span class="ip"><b>40</b></span></div>
-<div class="ie"><span class="iw">maintained switch</span><span class="ip"><b>70</b></span></div>
+<div class="ie"><span class="iw">mains voltage</span><span class="ip"><b>41</b></span></div>
+<div class="ie"><span class="iw">maintained switch</span><span class="ip"><b>71</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">majority</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">carriers</span><span class="ip"><b>77</b></span></div>
-<div class="ie is"><span class="iw">function</span><span class="ip"><b>92</b></span></div>
+<div class="ie is"><span class="iw">carriers</span><span class="ip"><b>78</b></span></div>
+<div class="ie is"><span class="iw">function</span><span class="ip"><b>93</b></span></div>
 </div>
-<div class="ie"><span class="iw">maximum power on a circuit</span><span class="ip"><b>76</b></span></div>
-<div class="ie"><span class="iw">maxterms</span><span class="ip"><b>91</b></span></div>
-<div class="ie"><span class="iw">Maxwell, James Clerk</span><span class="ip"><b>28</b></span></div>
+<div class="ie"><span class="iw">maximum power on a circuit</span><span class="ip"><b>77</b></span></div>
+<div class="ie"><span class="iw">maxterms</span><span class="ip"><b>92</b></span></div>
+<div class="ie"><span class="iw">Maxwell, James Clerk</span><span class="ip"><b>29</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">measuring</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">current</span><span class="ip"><b>104</b></span></div>
-<div class="ie is"><span class="iw">power</span><span class="ip"><b>114</b></span></div>
-<div class="ie is"><span class="iw">resistance</span><span class="ip"><b>104</b></span></div>
-<div class="ie is"><span class="iw">voltage</span><span class="ip"><b>104</b></span></div>
+<div class="ie is"><span class="iw">current</span><span class="ip"><b>105</b></span></div>
+<div class="ie is"><span class="iw">power</span><span class="ip"><b>115</b></span></div>
+<div class="ie is"><span class="iw">resistance</span><span class="ip"><b>105</b></span></div>
+<div class="ie is"><span class="iw">voltage</span><span class="ip"><b>105</b></span></div>
 </div>
-<div class="ie"><span class="iw">mega (M)</span><span class="ip"><b>17</b></span></div>
+<div class="ie"><span class="iw">mega (M)</span><span class="ip"><b>18</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">mesh</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">analysis</span><span class="ip"><b>100</b></span></div>
-<div class="ie is"><span class="iw">current example</span><span class="ip"><b>102</b></span></div>
+<div class="ie is"><span class="iw">analysis</span><span class="ip"><b>101</b></span></div>
+<div class="ie is"><span class="iw">current example</span><span class="ip"><b>103</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">meter</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">accuracy</span><span class="ip"><b>105</b></span></div>
-<div class="ie is"><span class="iw">fuse</span><span class="ip"><b>105</b></span></div>
-<div class="ie is"><span class="iw">loading</span><span class="ip"><b>68</b></span></div>
-<div class="ie is"><span class="iw">readings, sig figs</span><span class="ip"><b>21</b></span></div>
-<div class="ie is"><span class="iw">resolution</span><span class="ip"><b>105</b></span></div>
+<div class="ie is"><span class="iw">accuracy</span><span class="ip"><b>106</b></span></div>
+<div class="ie is"><span class="iw">fuse</span><span class="ip"><b>106</b></span></div>
+<div class="ie is"><span class="iw">loading</span><span class="ip"><b>69</b></span></div>
+<div class="ie is"><span class="iw">readings, sig figs</span><span class="ip"><b>22</b></span></div>
+<div class="ie is"><span class="iw">resolution</span><span class="ip"><b>106</b></span></div>
 </div>
-<div class="ie"><span class="iw">micro (µ)</span><span class="ip"><b>17</b></span></div>
-<div class="ie"><span class="iw">milli (m)</span><span class="ip"><b>17</b></span></div>
-<div class="ie"><span class="iw">minority carriers</span><span class="ip"><b>77</b></span></div>
-<div class="ie"><span class="iw">minterms</span><span class="ip"><b>91</b></span></div>
-<div class="ie"><span class="iw">minutes to seconds</span><span class="ip"><b>17</b></span></div>
-<div class="ie"><span class="iw">momentary switch</span><span class="ip"><b>70</b></span></div>
-<div class="ie"><span class="iw">MSB</span><span class="ip"><b>98</b></span></div>
-<div class="ie"><span class="iw">multi-source circuit</span><span class="ip"><b>102</b></span></div>
-<div class="ie"><span class="iw">multimeter</span><span class="ip"><b>104</b></span></div>
+<div class="ie"><span class="iw">micro (µ)</span><span class="ip"><b>18</b></span></div>
+<div class="ie"><span class="iw">milli (m)</span><span class="ip"><b>18</b></span></div>
+<div class="ie"><span class="iw">minority carriers</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">minterms</span><span class="ip"><b>92</b></span></div>
+<div class="ie"><span class="iw">minutes to seconds</span><span class="ip"><b>18</b></span></div>
+<div class="ie"><span class="iw">momentary switch</span><span class="ip"><b>71</b></span></div>
+<div class="ie"><span class="iw">MSB</span><span class="ip"><b>99</b></span></div>
+<div class="ie"><span class="iw">multi-source circuit</span><span class="ip"><b>103</b></span></div>
+<div class="ie"><span class="iw">multimeter</span><span class="ip"><b>105</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">multiplexer</span><span class="ip"><b>95</b></span></div>
-<div class="ie is"><span class="iw">formula</span><span class="ip"><b>15</b></span></div>
+<div class="ie ih"><span class="iw">multiplexer</span><span class="ip"><b>96</b></span></div>
+<div class="ie is"><span class="iw">formula</span><span class="ip"><b>16</b></span></div>
 </div>
 <div class="ig">
-<div class="ie ih"><span class="iw">MUX</span><span class="ip"><b>95</b></span></div>
-<div class="ie is"><span class="iw">as logic function</span><span class="ip"><b>95</b></span></div>
+<div class="ie ih"><span class="iw">MUX</span><span class="ip"><b>96</b></span></div>
+<div class="ie is"><span class="iw">as logic function</span><span class="ip"><b>96</b></span></div>
 </div>
-<div class="ie"><span class="iw">mystery resistor</span><span class="ip"><b>112</b></span></div>
+<div class="ie"><span class="iw">mystery resistor</span><span class="ip"><b>113</b></span></div>
 <div class="il">N</div>
-<div class="ie"><span class="iw">n-type</span><span class="ip"><b>77</b></span></div>
-<div class="ie"><span class="iw">N/C</span><span class="ip"><b>20</b></span></div>
+<div class="ie"><span class="iw">n-type</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">N/C</span><span class="ip"><b>21</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">NAND</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">gate</span><span class="ip"><b>85</b></span></div>
-<div class="ie is"><span class="iw">only</span><span class="ip"><b>89</b></span></div>
+<div class="ie is"><span class="iw">gate</span><span class="ip"><b>86</b></span></div>
+<div class="ie is"><span class="iw">only</span><span class="ip"><b>90</b></span></div>
 </div>
-<div class="ie"><span class="iw">nano (n)</span><span class="ip"><b>17</b></span></div>
+<div class="ie"><span class="iw">nano (n)</span><span class="ip"><b>18</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">negative</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">current answer</span><span class="ip"><b>100</b></span></div>
-<div class="ie is"><span class="iw">reading</span><span class="ip"><b>104</b></span></div>
-</div>
-<div class="ig">
-<div class="ie ih"><span class="iw">net</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">force, charges at right angles</span><span class="ip"><b>36</b></span></div>
-<div class="ie is"><span class="iw">force, charges in a line</span><span class="ip"><b>36</b></span></div>
+<div class="ie is"><span class="iw">current answer</span><span class="ip"><b>101</b></span></div>
+<div class="ie is"><span class="iw">reading</span><span class="ip"><b>105</b></span></div>
 </div>
 </div>
 <!-- page: Index N to P (7/10) -->
 <div class="idx">
 <div class="il">N</div>
-<div class="ie"><span class="iw">neutral wire</span><span class="ip"><b>48</b></span></div>
+<div class="ig">
+<div class="ie ih"><span class="iw">net</span><span class="ip"></span></div>
+<div class="ie is"><span class="iw">force, charges at right angles</span><span class="ip"><b>37</b></span></div>
+<div class="ie is"><span class="iw">force, charges in a line</span><span class="ip"><b>37</b></span></div>
+</div>
+<div class="ie"><span class="iw">neutral wire</span><span class="ip"><b>49</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">newton</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">(N)</span><span class="ip"><b>20</b></span></div>
-<div class="ie is"><span class="iw">of electricity</span><span class="ip"><b>25</b></span></div>
-<div class="ie is"><span class="iw">third law, charges</span><span class="ip"><b>35</b></span></div>
+<div class="ie is"><span class="iw">(N)</span><span class="ip"><b>21</b></span></div>
+<div class="ie is"><span class="iw">of electricity</span><span class="ip"><b>26</b></span></div>
+<div class="ie is"><span class="iw">third law, charges</span><span class="ip"><b>36</b></span></div>
 </div>
-<div class="ie"><span class="iw">nibble</span><span class="ip"><b>98</b></span></div>
-<div class="ie"><span class="iw">NiMH battery</span><span class="ip"><b>43</b></span></div>
-<div class="ie"><span class="iw">nodal analysis</span><span class="ip"><b>100</b></span></div>
+<div class="ie"><span class="iw">nibble</span><span class="ip"><b>99</b></span></div>
+<div class="ie"><span class="iw">NiMH battery</span><span class="ip"><b>44</b></span></div>
+<div class="ie"><span class="iw">nodal analysis</span><span class="ip"><b>101</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">node</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">rule</span><span class="ip"><b>100</b></span></div>
-<div class="ie is"><span class="iw">voltage example</span><span class="ip"><b>102</b></span></div>
-<div class="ie is"><span class="iw">voltage method</span><span class="ip"><b>100</b></span></div>
-<div class="ie is"><span class="iw">voltage tracing</span><span class="ip"><b>123</b></span></div>
+<div class="ie is"><span class="iw">rule</span><span class="ip"><b>101</b></span></div>
+<div class="ie is"><span class="iw">voltage example</span><span class="ip"><b>103</b></span></div>
+<div class="ie is"><span class="iw">voltage method</span><span class="ip"><b>101</b></span></div>
+<div class="ie is"><span class="iw">voltage tracing</span><span class="ip"><b>124</b></span></div>
 </div>
-<div class="ie"><span class="iw">non-ohmic device</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">non-ohmic device</span><span class="ip"><b>79</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">NOR</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">gate</span><span class="ip"><b>85</b></span></div>
-<div class="ie is"><span class="iw">only</span><span class="ip"><b>89</b></span></div>
+<div class="ie is"><span class="iw">gate</span><span class="ip"><b>86</b></span></div>
+<div class="ie is"><span class="iw">only</span><span class="ip"><b>90</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">normally</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">closed (NC)</span><span class="ip"><b>70</b></span></div>
-<div class="ie is"><span class="iw">open (NO)</span><span class="ip"><b>70</b></span></div>
+<div class="ie is"><span class="iw">closed (NC)</span><span class="ip"><b>71</b></span></div>
+<div class="ie is"><span class="iw">open (NO)</span><span class="ip"><b>71</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">NOT</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">from NAND</span><span class="ip"><b>90</b></span></div>
-<div class="ie is"><span class="iw">from NOR</span><span class="ip"><b>90</b></span></div>
-<div class="ie is"><span class="iw">gate</span><span class="ip"><b>85</b></span></div>
+<div class="ie is"><span class="iw">from NAND</span><span class="ip"><b>91</b></span></div>
+<div class="ie is"><span class="iw">from NOR</span><span class="ip"><b>91</b></span></div>
+<div class="ie is"><span class="iw">gate</span><span class="ip"><b>86</b></span></div>
 </div>
-<div class="ie"><span class="iw">null law</span><span class="ip"><b>87</b></span></div>
-<div class="ie"><span class="iw">number of electrons from charge</span><span class="ip"><b>33</b></span></div>
+<div class="ie"><span class="iw">null law</span><span class="ip"><b>88</b></span></div>
+<div class="ie"><span class="iw">number of electrons from charge</span><span class="ip"><b>34</b></span></div>
 <div class="il">O</div>
-<div class="ie"><span class="iw">observation table, logic lab</span><span class="ip"><b>122</b></span></div>
+<div class="ie"><span class="iw">observation table, logic lab</span><span class="ip"><b>123</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">ohm</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">(Ω)</span><span class="ip"><b>20</b></span></div>
-<div class="ie is"><span class="iw">Georg Simon</span><span class="ip"><b>25</b></span></div>
-<div class="ie is"><span class="iw">law</span><span class="ip"><b>49</b></span></div>
-<div class="ie is"><span class="iw">law, formula</span><span class="ip"><b>13</b></span></div>
+<div class="ie is"><span class="iw">(Ω)</span><span class="ip"><b>21</b></span></div>
+<div class="ie is"><span class="iw">Georg Simon</span><span class="ip"><b>26</b></span></div>
+<div class="ie is"><span class="iw">law</span><span class="ip"><b>50</b></span></div>
+<div class="ie is"><span class="iw">law, formula</span><span class="ip"><b>14</b></span></div>
 </div>
-<div class="ie"><span class="iw">ohmic vs non-ohmic</span><span class="ip"><b>49</b></span></div>
-<div class="ie"><span class="iw">OL reading</span><span class="ip"><b>105</b></span></div>
-<div class="ie"><span class="iw">one-hand rule</span><span class="ip"><b>48</b></span></div>
+<div class="ie"><span class="iw">ohmic vs non-ohmic</span><span class="ip"><b>50</b></span></div>
+<div class="ie"><span class="iw">OL reading</span><span class="ip"><b>106</b></span></div>
+<div class="ie"><span class="iw">one-hand rule</span><span class="ip"><b>49</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">open</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">circuit</span><span class="ip"><b>66</b></span></div>
-<div class="ie is"><span class="iw">fault</span><span class="ip"><b>123</b></span></div>
+<div class="ie is"><span class="iw">circuit</span><span class="ip"><b>67</b></span></div>
+<div class="ie is"><span class="iw">fault</span><span class="ip"><b>124</b></span></div>
 </div>
-<div class="ie"><span class="iw">opposing batteries</span><span class="ip"><b>100</b></span></div>
-<div class="ie"><span class="iw">OR from NAND</span><span class="ip"><b>90</b></span></div>
-<div class="ie"><span class="iw">OR from NOR</span><span class="ip"><b>90</b></span></div>
-<div class="ie"><span class="iw">OR gate</span><span class="ip"><b>85</b></span></div>
-<div class="ie"><span class="iw">over limit</span><span class="ip"><b>105</b></span></div>
-<div class="ie"><span class="iw">overcurrent protection</span><span class="ip"><b>74</b></span></div>
-<div class="ie"><span class="iw">overflow</span><span class="ip"><b>98</b></span></div>
-<div class="ie"><span class="iw">overloaded circuits</span><span class="ip"><b>46</b></span></div>
+<div class="ie"><span class="iw">opposing batteries</span><span class="ip"><b>101</b></span></div>
+<div class="ie"><span class="iw">OR from NAND</span><span class="ip"><b>91</b></span></div>
+<div class="ie"><span class="iw">OR from NOR</span><span class="ip"><b>91</b></span></div>
+<div class="ie"><span class="iw">OR gate</span><span class="ip"><b>86</b></span></div>
+<div class="ie"><span class="iw">over limit</span><span class="ip"><b>106</b></span></div>
+<div class="ie"><span class="iw">overcurrent protection</span><span class="ip"><b>75</b></span></div>
+<div class="ie"><span class="iw">overflow</span><span class="ip"><b>99</b></span></div>
+<div class="ie"><span class="iw">overloaded circuits</span><span class="ip"><b>47</b></span></div>
 <div class="il">P</div>
-<div class="ie"><span class="iw">p-type</span><span class="ip"><b>77</b></span></div>
+<div class="ie"><span class="iw">p-type</span><span class="ip"><b>78</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">parallel</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">circuit</span><span class="ip"><b>58</b></span></div>
-<div class="ie is"><span class="iw">resistance formula</span><span class="ip"><b>13</b></span></div>
-<div class="ie is"><span class="iw">resistance on calculator</span><span class="ip"><b>23</b></span></div>
-<div class="ie is"><span class="iw">resistance table</span><span class="ip"><b>62</b></span></div>
-<div class="ie is"><span class="iw">rules</span><span class="ip"><b>58</b></span></div>
+<div class="ie is"><span class="iw">circuit</span><span class="ip"><b>59</b></span></div>
+<div class="ie is"><span class="iw">resistance formula</span><span class="ip"><b>14</b></span></div>
+<div class="ie is"><span class="iw">resistance on calculator</span><span class="ip"><b>24</b></span></div>
+<div class="ie is"><span class="iw">resistance table</span><span class="ip"><b>63</b></span></div>
+<div class="ie is"><span class="iw">rules</span><span class="ip"><b>59</b></span></div>
 </div>
-<div class="ie"><span class="iw">passive components</span><span class="ip"><b>69</b></span></div>
-<div class="ie"><span class="iw">peak voltage</span><span class="ip"><b>40</b></span></div>
-<div class="ie"><span class="iw">peak-to-peak</span><span class="ip"><b>40</b></span></div>
-<div class="ie"><span class="iw">percent error</span><span class="ip"><b>21</b></span></div>
+<div class="ie"><span class="iw">passive components</span><span class="ip"><b>70</b></span></div>
+<div class="ie"><span class="iw">peak voltage</span><span class="ip"><b>41</b></span></div>
+<div class="ie"><span class="iw">peak-to-peak</span><span class="ip"><b>41</b></span></div>
+<div class="ie"><span class="iw">percent error</span><span class="ip"><b>22</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">period</span><span class="ip"><b>40</b></span></div>
-<div class="ie is"><span class="iw">and frequency</span><span class="ip"><b>15</b></span></div>
+<div class="ie ih"><span class="iw">period</span><span class="ip"><b>41</b></span></div>
+<div class="ie is"><span class="iw">and frequency</span><span class="ip"><b>16</b></span></div>
 </div>
-<div class="ie"><span class="iw">permittivity of free space ε₀</span><span class="ip"><b>19</b></span></div>
-<div class="ie"><span class="iw">phosphorus</span><span class="ip"><b>77</b></span></div>
-<div class="ie"><span class="iw">photocopier</span><span class="ip"><b>39</b></span></div>
-<div class="ie"><span class="iw">photodiode</span><span class="ip"><b>79</b></span></div>
-<div class="ie"><span class="iw">photoelectric effect</span><span class="ip"><b>27</b></span></div>
-<div class="ie"><span class="iw">photoresistor</span><span class="ip"><b>69</b></span></div>
-<div class="ie"><span class="iw">pico (p)</span><span class="ip"><b>17</b></span></div>
-<div class="ie"><span class="iw">pin 1 notch</span><span class="ip"><b>110</b></span></div>
-<div class="ie"><span class="iw">place value, binary</span><span class="ip"><b>98</b></span></div>
-<div class="ie"><span class="iw">PN junction</span><span class="ip"><b>77</b></span></div>
-<div class="ie"><span class="iw">polarization</span><span class="ip"><b>31</b></span></div>
-<div class="ie"><span class="iw">polarized plug</span><span class="ip"><b>48</b></span></div>
-<div class="ie"><span class="iw">poles and throws</span><span class="ip"><b>70</b></span></div>
-<div class="ie"><span class="iw">POS</span><span class="ip"><b>91</b></span></div>
-<div class="ie"><span class="iw">potential difference</span><span class="ip"><b>49</b></span></div>
+<div class="ie"><span class="iw">permittivity of free space ε₀</span><span class="ip"><b>20</b></span></div>
+<div class="ie"><span class="iw">phosphorus</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">photocopier</span><span class="ip"><b>40</b></span></div>
+<div class="ie"><span class="iw">photodiode</span><span class="ip"><b>80</b></span></div>
+<div class="ie"><span class="iw">photoelectric effect</span><span class="ip"><b>28</b></span></div>
+<div class="ie"><span class="iw">photoresistor</span><span class="ip"><b>70</b></span></div>
+<div class="ie"><span class="iw">pico (p)</span><span class="ip"><b>18</b></span></div>
+<div class="ie"><span class="iw">pin 1 notch</span><span class="ip"><b>111</b></span></div>
+<div class="ie"><span class="iw">place value, binary</span><span class="ip"><b>99</b></span></div>
+<div class="ie"><span class="iw">PN junction</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">polarization</span><span class="ip"><b>32</b></span></div>
+<div class="ie"><span class="iw">polarized plug</span><span class="ip"><b>49</b></span></div>
+<div class="ie"><span class="iw">poles and throws</span><span class="ip"><b>71</b></span></div>
+<div class="ie"><span class="iw">POS</span><span class="ip"><b>92</b></span></div>
+<div class="ie"><span class="iw">potential difference</span><span class="ip"><b>50</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">potentiometer</span><span class="ip"><b>69</b></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
-</div>
-<div class="ig">
-<div class="ie ih"><span class="iw">power</span><span class="ip"><b>52</b></span></div>
-<div class="ie is"><span class="iw">bank</span><span class="ip"><b>119</b></span></div>
-<div class="ie is"><span class="iw">check</span><span class="ip"><b>114</b></span></div>
-<div class="ie is"><span class="iw">formulas</span><span class="ip"><b>13</b></span></div>
-<div class="ie is"><span class="iw">in each resistor</span><span class="ip"><b>60</b></span></div>
-<div class="ie is"><span class="iw">of 2</span><span class="ip"><b>98</b></span></div>
-<div class="ie is"><span class="iw">rails</span><span class="ip"><b>107</b></span></div>
-<div class="ie is"><span class="iw">rating of appliances</span><span class="ip"><b>52</b></span></div>
-<div class="ie is"><span class="iw">rating, resistor</span><span class="ip"><b>65</b></span></div>
-<div class="ie is"><span class="iw">supplied</span><span class="ip"><b>114</b></span></div>
-<div class="ie is"><span class="iw">transmission, high voltage</span><span class="ip"><b>40</b></span></div>
-<div class="ie is"><span class="iw">wheel</span><span class="ip"><b>13</b>, <b>52</b></span></div>
+<div class="ie ih"><span class="iw">potentiometer</span><span class="ip"><b>70</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
 </div>
 </div>
 <!-- page: Index P to S (8/10) -->
 <div class="idx">
 <div class="il">P</div>
-<div class="ie"><span class="iw">predicting brightness</span><span class="ip"><b>66</b></span></div>
-<div class="ie"><span class="iw">prefixes, SI</span><span class="ip"><b>17</b></span></div>
-<div class="ie"><span class="iw">primary vs secondary cells</span><span class="ip"><b>43</b></span></div>
-<div class="ie"><span class="iw">priority encoder</span><span class="ip"><b>95</b></span></div>
+<div class="ig">
+<div class="ie ih"><span class="iw">power</span><span class="ip"><b>53</b></span></div>
+<div class="ie is"><span class="iw">bank</span><span class="ip"><b>120</b></span></div>
+<div class="ie is"><span class="iw">check</span><span class="ip"><b>115</b></span></div>
+<div class="ie is"><span class="iw">formulas</span><span class="ip"><b>14</b></span></div>
+<div class="ie is"><span class="iw">in each resistor</span><span class="ip"><b>61</b></span></div>
+<div class="ie is"><span class="iw">of 2</span><span class="ip"><b>99</b></span></div>
+<div class="ie is"><span class="iw">rails</span><span class="ip"><b>108</b></span></div>
+<div class="ie is"><span class="iw">rating of appliances</span><span class="ip"><b>53</b></span></div>
+<div class="ie is"><span class="iw">rating, resistor</span><span class="ip"><b>66</b></span></div>
+<div class="ie is"><span class="iw">supplied</span><span class="ip"><b>115</b></span></div>
+<div class="ie is"><span class="iw">transmission, high voltage</span><span class="ip"><b>41</b></span></div>
+<div class="ie is"><span class="iw">wheel</span><span class="ip"><b>14</b>, <b>53</b></span></div>
+</div>
+<div class="ie"><span class="iw">predicting brightness</span><span class="ip"><b>67</b></span></div>
+<div class="ie"><span class="iw">prefixes, SI</span><span class="ip"><b>18</b></span></div>
+<div class="ie"><span class="iw">primary vs secondary cells</span><span class="ip"><b>44</b></span></div>
+<div class="ie"><span class="iw">priority encoder</span><span class="ip"><b>96</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">product</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">of sums</span><span class="ip"><b>91</b></span></div>
-<div class="ie is"><span class="iw">over sum</span><span class="ip"><b>13</b>, <b>58</b></span></div>
+<div class="ie is"><span class="iw">of sums</span><span class="ip"><b>92</b></span></div>
+<div class="ie is"><span class="iw">over sum</span><span class="ip"><b>14</b>, <b>59</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">proportional</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">reasoning</span><span class="ip"><b>23</b></span></div>
-<div class="ie is"><span class="iw">reasoning, circuits</span><span class="ip"><b>54</b></span></div>
+<div class="ie is"><span class="iw">reasoning</span><span class="ip"><b>24</b></span></div>
+<div class="ie is"><span class="iw">reasoning, circuits</span><span class="ip"><b>55</b></span></div>
 </div>
-<div class="ie"><span class="iw">proton mass</span><span class="ip"><b>19</b></span></div>
-<div class="ie"><span class="iw">pull-down resistor</span><span class="ip"><b>110</b></span></div>
-<div class="ie"><span class="iw">push button</span><span class="ip"><b>70</b></span></div>
-<div class="ie"><span class="iw">Pythagorean theorem</span><span class="ip"><b>15</b>, <b>23</b></span></div>
+<div class="ie"><span class="iw">proton mass</span><span class="ip"><b>20</b></span></div>
+<div class="ie"><span class="iw">pull-down resistor</span><span class="ip"><b>111</b></span></div>
+<div class="ie"><span class="iw">push button</span><span class="ip"><b>71</b></span></div>
+<div class="ie"><span class="iw">Pythagorean theorem</span><span class="ip"><b>16</b>, <b>24</b></span></div>
 <div class="il">Q</div>
-<div class="ie"><span class="iw">quadrants</span><span class="ip"><b>23</b></span></div>
-<div class="ie"><span class="iw">quantization of charge</span><span class="ip"><b>31</b></span></div>
-<div class="ie"><span class="iw">quick R<sub>eq</sub> shortcuts</span><span class="ip"><b>62</b></span></div>
-<div class="il">R</div>
-<div class="ie"><span class="iw">R1 parallel R2 table</span><span class="ip"><b>62</b></span></div>
+<div class="ie"><span class="iw">quadrants</span><span class="ip"><b>24</b></span></div>
+<div class="ie"><span class="iw">quantization of charge</span><span class="ip"><b>32</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">R<sub>eq</sub></span><span class="ip"><b>58</b></span></div>
-<div class="ie is"><span class="iw">search</span><span class="ip"><b>127</b></span></div>
+<div class="ie ih"><span class="iw">question</span><span class="ip"></span></div>
+<div class="ie is"><span class="iw">finder</span><span class="ip"><b>2</b></span></div>
+<div class="ie is"><span class="iw">types</span><span class="ip"><b>2</b></span></div>
 </div>
-<div class="ie"><span class="iw">range selection</span><span class="ip"><b>105</b></span></div>
-<div class="ie"><span class="iw">ranking power</span><span class="ip"><b>54</b></span></div>
+<div class="ie"><span class="iw">quick R<sub>eq</sub> shortcuts</span><span class="ip"><b>63</b></span></div>
+<div class="il">R</div>
+<div class="ie"><span class="iw">R1 parallel R2 table</span><span class="ip"><b>63</b></span></div>
+<div class="ig">
+<div class="ie ih"><span class="iw">R<sub>eq</sub></span><span class="ip"><b>59</b></span></div>
+<div class="ie is"><span class="iw">search</span><span class="ip"><b>128</b></span></div>
+</div>
+<div class="ie"><span class="iw">range selection</span><span class="ip"><b>106</b></span></div>
+<div class="ie"><span class="iw">ranking power</span><span class="ip"><b>55</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">ratio</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">method, resistor</span><span class="ip"><b>112</b></span></div>
-<div class="ie is"><span class="iw">questions, power</span><span class="ip"><b>54</b></span></div>
-<div class="ie is"><span class="iw">reasoning</span><span class="ip"><b>23</b></span></div>
+<div class="ie is"><span class="iw">method, resistor</span><span class="ip"><b>113</b></span></div>
+<div class="ie is"><span class="iw">questions, power</span><span class="ip"><b>55</b></span></div>
+<div class="ie is"><span class="iw">reasoning</span><span class="ip"><b>24</b></span></div>
 </div>
-<div class="ie"><span class="iw">reading resistor bands</span><span class="ip"><b>63</b></span></div>
-<div class="ie"><span class="iw">rearranging formulas</span><span class="ip"><b>23</b></span></div>
-<div class="ie"><span class="iw">rechargeable batteries</span><span class="ip"><b>43</b></span></div>
-<div class="ie"><span class="iw">rectification</span><span class="ip"><b>79</b></span></div>
+<div class="ie"><span class="iw">reading resistor bands</span><span class="ip"><b>64</b></span></div>
+<div class="ie"><span class="iw">rearranging formulas</span><span class="ip"><b>24</b></span></div>
+<div class="ie"><span class="iw">rechargeable batteries</span><span class="ip"><b>44</b></span></div>
+<div class="ie"><span class="iw">rectification</span><span class="ip"><b>80</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">rectifier</span><span class="ip"><b>40</b></span></div>
-<div class="ie is"><span class="iw">diode</span><span class="ip"><b>79</b></span></div>
+<div class="ie ih"><span class="iw">rectifier</span><span class="ip"><b>41</b></span></div>
+<div class="ie is"><span class="iw">diode</span><span class="ip"><b>80</b></span></div>
 </div>
-<div class="ie"><span class="iw">reed switch</span><span class="ip"><b>70</b></span></div>
+<div class="ie"><span class="iw">reed switch</span><span class="ip"><b>71</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">relay</span><span class="ip"><b>74</b></span></div>
-<div class="ie is"><span class="iw">contacts COM NO NC</span><span class="ip"><b>74</b></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
+<div class="ie ih"><span class="iw">relay</span><span class="ip"><b>75</b></span></div>
+<div class="ie is"><span class="iw">contacts COM NO NC</span><span class="ip"><b>75</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
 </div>
-<div class="ie"><span class="iw">repeated division by 2</span><span class="ip"><b>98</b></span></div>
-<div class="ie"><span class="iw">resistance, definition</span><span class="ip"><b>49</b></span></div>
+<div class="ie"><span class="iw">repeated division by 2</span><span class="ip"><b>99</b></span></div>
+<div class="ie"><span class="iw">resistance, definition</span><span class="ip"><b>50</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">resistivity</span><span class="ip"><b>50</b></span></div>
-<div class="ie is"><span class="iw">formula</span><span class="ip"><b>13</b></span></div>
-<div class="ie is"><span class="iw">table</span><span class="ip"><b>50</b></span></div>
+<div class="ie ih"><span class="iw">resistivity</span><span class="ip"><b>51</b></span></div>
+<div class="ie is"><span class="iw">formula</span><span class="ip"><b>14</b></span></div>
+<div class="ie is"><span class="iw">table</span><span class="ip"><b>51</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">resistor</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">color code</span><span class="ip"><b>63</b></span></div>
-<div class="ie is"><span class="iw">mnemonic</span><span class="ip"><b>63</b></span></div>
-<div class="ie is"><span class="iw">network design</span><span class="ip"><b>127</b></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
-<div class="ie is"><span class="iw">types</span><span class="ip"><b>69</b></span></div>
+<div class="ie is"><span class="iw">color code</span><span class="ip"><b>64</b></span></div>
+<div class="ie is"><span class="iw">mnemonic</span><span class="ip"><b>64</b></span></div>
+<div class="ie is"><span class="iw">network design</span><span class="ip"><b>128</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
+<div class="ie is"><span class="iw">types</span><span class="ip"><b>70</b></span></div>
 </div>
-<div class="ie"><span class="iw">reverse bias</span><span class="ip"><b>78</b></span></div>
-<div class="ie"><span class="iw">reverse-polarity protection</span><span class="ip"><b>79</b></span></div>
-<div class="ie"><span class="iw">rheostat</span><span class="ip"><b>56</b>, <b>69</b></span></div>
-<div class="ie"><span class="iw">ripple-carry adder</span><span class="ip"><b>93</b></span></div>
+<div class="ie"><span class="iw">reverse bias</span><span class="ip"><b>79</b></span></div>
+<div class="ie"><span class="iw">reverse-polarity protection</span><span class="ip"><b>80</b></span></div>
+<div class="ie"><span class="iw">rheostat</span><span class="ip"><b>57</b>, <b>70</b></span></div>
+<div class="ie"><span class="iw">ripple-carry adder</span><span class="ip"><b>94</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">RMS</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">and peak</span><span class="ip"><b>15</b></span></div>
-<div class="ie is"><span class="iw">voltage</span><span class="ip"><b>40</b></span></div>
+<div class="ie is"><span class="iw">and peak</span><span class="ip"><b>16</b></span></div>
+<div class="ie is"><span class="iw">voltage</span><span class="ip"><b>41</b></span></div>
 </div>
-<div class="ie"><span class="iw">rocker switch</span><span class="ip"><b>70</b></span></div>
-<div class="ie"><span class="iw">rotary switch</span><span class="ip"><b>70</b></span></div>
-<div class="ie"><span class="iw">rounding</span><span class="ip"><b>21</b></span></div>
-<div class="ie"><span class="iw">Ørsted, Hans Christian</span><span class="ip"><b>28</b></span></div>
-<div class="ie"><span class="iw">rubber and fur</span><span class="ip"><b>33</b></span></div>
+<div class="ie"><span class="iw">rocker switch</span><span class="ip"><b>71</b></span></div>
+<div class="ie"><span class="iw">rotary switch</span><span class="ip"><b>71</b></span></div>
+<div class="ie"><span class="iw">rounding</span><span class="ip"><b>22</b></span></div>
+<div class="ie"><span class="iw">Ørsted, Hans Christian</span><span class="ip"><b>29</b></span></div>
+<div class="ie"><span class="iw">rubber and fur</span><span class="ip"><b>34</b></span></div>
 <div class="il">S</div>
-<div class="ie"><span class="iw">schematic symbols</span><span class="ip"><b>56</b></span></div>
-<div class="ie"><span class="iw">Schottky diode</span><span class="ip"><b>79</b></span></div>
-<div class="ie"><span class="iw">scientific notation</span><span class="ip"><b>17</b></span></div>
-<div class="ie"><span class="iw">scope, what is not tested</span><span class="ip"><b>2</b></span></div>
-<div class="ie"><span class="iw">select lines</span><span class="ip"><b>95</b></span></div>
+<div class="ie"><span class="iw">schematic symbols</span><span class="ip"><b>57</b></span></div>
+<div class="ie"><span class="iw">Schottky diode</span><span class="ip"><b>80</b></span></div>
+<div class="ie"><span class="iw">scientific notation</span><span class="ip"><b>18</b></span></div>
+<div class="ie"><span class="iw">select lines</span><span class="ip"><b>96</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">semiconductor</span><span class="ip"><b>77</b></span></div>
-<div class="ie is"><span class="iw">(definition)</span><span class="ip"><b>31</b></span></div>
+<div class="ie ih"><span class="iw">semiconductor</span><span class="ip"><b>78</b></span></div>
+<div class="ie is"><span class="iw">(definition)</span><span class="ip"><b>32</b></span></div>
 </div>
-<div class="ie"><span class="iw">sense resistor</span><span class="ip"><b>114</b></span></div>
+<div class="ie"><span class="iw">sense resistor</span><span class="ip"><b>115</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">series</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">circuit</span><span class="ip"><b>58</b></span></div>
-<div class="ie is"><span class="iw">reference resistor</span><span class="ip"><b>112</b></span></div>
-<div class="ie is"><span class="iw">resistance formula</span><span class="ip"><b>13</b></span></div>
-<div class="ie is"><span class="iw">rules</span><span class="ip"><b>58</b></span></div>
+<div class="ie is"><span class="iw">circuit</span><span class="ip"><b>59</b></span></div>
+<div class="ie is"><span class="iw">reference resistor</span><span class="ip"><b>113</b></span></div>
+<div class="ie is"><span class="iw">resistance formula</span><span class="ip"><b>14</b></span></div>
+<div class="ie is"><span class="iw">rules</span><span class="ip"><b>59</b></span></div>
 </div>
-<div class="ie"><span class="iw">series-parallel example</span><span class="ip"><b>60</b></span></div>
-<div class="ie"><span class="iw">Shannon, Claude</span><span class="ip"><b>27</b></span></div>
-<div class="ie"><span class="iw">shielding</span><span class="ip"><b>39</b></span></div>
-<div class="ie"><span class="iw">shock current thresholds</span><span class="ip"><b>46</b></span></div>
-<div class="ig">
-<div class="ie ih"><span class="iw">short</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">circuit</span><span class="ip"><b>66</b></span></div>
-<div class="ie is"><span class="iw">fault</span><span class="ip"><b>123</b></span></div>
-</div>
-<div class="ie"><span class="iw">short-circuit current</span><span class="ip"><b>68</b></span></div>
-<div class="ie"><span class="iw">SI prefixes</span><span class="ip"><b>17</b></span></div>
-<div class="ie"><span class="iw">siemens (S)</span><span class="ip"><b>20</b></span></div>
 </div>
 <!-- page: Index S to T (9/10) -->
 <div class="idx">
 <div class="il">S</div>
+<div class="ie"><span class="iw">series-parallel example</span><span class="ip"><b>61</b></span></div>
+<div class="ie"><span class="iw">Shannon, Claude</span><span class="ip"><b>28</b></span></div>
+<div class="ie"><span class="iw">shielding</span><span class="ip"><b>40</b></span></div>
+<div class="ie"><span class="iw">shock current thresholds</span><span class="ip"><b>47</b></span></div>
+<div class="ig">
+<div class="ie ih"><span class="iw">short</span><span class="ip"></span></div>
+<div class="ie is"><span class="iw">circuit</span><span class="ip"><b>67</b></span></div>
+<div class="ie is"><span class="iw">fault</span><span class="ip"><b>124</b></span></div>
+</div>
+<div class="ie"><span class="iw">short-circuit current</span><span class="ip"><b>69</b></span></div>
+<div class="ie"><span class="iw">SI prefixes</span><span class="ip"><b>18</b></span></div>
+<div class="ie"><span class="iw">siemens (S)</span><span class="ip"><b>21</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">sig</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">figs</span><span class="ip"><b>21</b></span></div>
-<div class="ie is"><span class="iw">figs, adding</span><span class="ip"><b>21</b></span></div>
-<div class="ie is"><span class="iw">figs, multiplying</span><span class="ip"><b>21</b></span></div>
+<div class="ie is"><span class="iw">figs</span><span class="ip"><b>22</b></span></div>
+<div class="ie is"><span class="iw">figs, adding</span><span class="ip"><b>22</b></span></div>
+<div class="ie is"><span class="iw">figs, multiplying</span><span class="ip"><b>22</b></span></div>
 </div>
-<div class="ie"><span class="iw">sign conventions, KVL</span><span class="ip"><b>100</b></span></div>
-<div class="ie"><span class="iw">significant figures</span><span class="ip"><b>21</b></span></div>
-<div class="ie"><span class="iw">silicon</span><span class="ip"><b>77</b></span></div>
-<div class="ie"><span class="iw">simplifying Boolean expressions</span><span class="ip"><b>88</b></span></div>
-<div class="ie"><span class="iw">simultaneous equations</span><span class="ip"><b>23</b></span></div>
-<div class="ie"><span class="iw">slide switch</span><span class="ip"><b>70</b></span></div>
-<div class="ie"><span class="iw">slow-blow fuse</span><span class="ip"><b>74</b></span></div>
-<div class="ie"><span class="iw">SMD resistor code</span><span class="ip"><b>65</b></span></div>
+<div class="ie"><span class="iw">sign conventions, KVL</span><span class="ip"><b>101</b></span></div>
+<div class="ie"><span class="iw">significant figures</span><span class="ip"><b>22</b></span></div>
+<div class="ie"><span class="iw">silicon</span><span class="ip"><b>78</b></span></div>
+<div class="ie"><span class="iw">simplifying Boolean expressions</span><span class="ip"><b>89</b></span></div>
+<div class="ie"><span class="iw">simultaneous equations</span><span class="ip"><b>24</b></span></div>
+<div class="ie"><span class="iw">slide switch</span><span class="ip"><b>71</b></span></div>
+<div class="ie"><span class="iw">slow-blow fuse</span><span class="ip"><b>75</b></span></div>
+<div class="ie"><span class="iw">SMD resistor code</span><span class="ip"><b>66</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">solar</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">cell</span><span class="ip"><b>79</b></span></div>
-<div class="ie is"><span class="iw">cell voltage</span><span class="ip"><b>43</b></span></div>
+<div class="ie is"><span class="iw">cell</span><span class="ip"><b>80</b></span></div>
+<div class="ie is"><span class="iw">cell voltage</span><span class="ip"><b>44</b></span></div>
 </div>
-<div class="ie"><span class="iw">solderless breadboard</span><span class="ip"><b>107</b></span></div>
-<div class="ie"><span class="iw">solid-state relay</span><span class="ip"><b>74</b></span></div>
-<div class="ie"><span class="iw">SOP</span><span class="ip"><b>91</b></span></div>
-<div class="ie"><span class="iw">sparks, fuel vapor</span><span class="ip"><b>37</b></span></div>
-<div class="ie"><span class="iw">SPDT</span><span class="ip"><b>70</b></span></div>
-<div class="ie"><span class="iw">specified resistance</span><span class="ip"><b>127</b></span></div>
-<div class="ie"><span class="iw">spectroscopy</span><span class="ip"><b>27</b></span></div>
-<div class="ie"><span class="iw">split rails</span><span class="ip"><b>107</b></span></div>
-<div class="ie"><span class="iw">SPST</span><span class="ip"><b>70</b></span></div>
-<div class="ie"><span class="iw">staircase switch</span><span class="ip"><b>72</b></span></div>
-<div class="ie"><span class="iw">standard resistor values</span><span class="ip"><b>65</b></span></div>
+<div class="ie"><span class="iw">solderless breadboard</span><span class="ip"><b>108</b></span></div>
+<div class="ie"><span class="iw">solid-state relay</span><span class="ip"><b>75</b></span></div>
+<div class="ie"><span class="iw">SOP</span><span class="ip"><b>92</b></span></div>
+<div class="ie"><span class="iw">sparks, fuel vapor</span><span class="ip"><b>38</b></span></div>
+<div class="ie"><span class="iw">SPDT</span><span class="ip"><b>71</b></span></div>
+<div class="ie"><span class="iw">specified resistance</span><span class="ip"><b>128</b></span></div>
+<div class="ie"><span class="iw">spectroscopy</span><span class="ip"><b>28</b></span></div>
+<div class="ie"><span class="iw">split rails</span><span class="ip"><b>108</b></span></div>
+<div class="ie"><span class="iw">SPST</span><span class="ip"><b>71</b></span></div>
+<div class="ie"><span class="iw">staircase switch</span><span class="ip"><b>73</b></span></div>
+<div class="ie"><span class="iw">standard resistor values</span><span class="ip"><b>66</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">static</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">electricity hazards</span><span class="ip"><b>37</b></span></div>
-<div class="ie is"><span class="iw">sources</span><span class="ip"><b>37</b></span></div>
+<div class="ie is"><span class="iw">electricity hazards</span><span class="ip"><b>38</b></span></div>
+<div class="ie is"><span class="iw">sources</span><span class="ip"><b>38</b></span></div>
 </div>
-<div class="ie"><span class="iw">steering diodes</span><span class="ip"><b>79</b></span></div>
-<div class="ie"><span class="iw">substitution method</span><span class="ip"><b>23</b></span></div>
+<div class="ie"><span class="iw">steering diodes</span><span class="ip"><b>80</b></span></div>
+<div class="ie"><span class="iw">substitution method</span><span class="ip"><b>24</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">sum</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">bit</span><span class="ip"><b>93</b></span></div>
-<div class="ie is"><span class="iw">of products</span><span class="ip"><b>91</b></span></div>
+<div class="ie is"><span class="iw">bit</span><span class="ip"><b>94</b></span></div>
+<div class="ie is"><span class="iw">of products</span><span class="ip"><b>92</b></span></div>
 </div>
-<div class="ie"><span class="iw">superconductor</span><span class="ip"><b>50</b></span></div>
-<div class="ie"><span class="iw">superposition of forces</span><span class="ip"><b>36</b></span></div>
-<div class="ie"><span class="iw">surge protector</span><span class="ip"><b>74</b></span></div>
+<div class="ie"><span class="iw">superconductor</span><span class="ip"><b>51</b></span></div>
+<div class="ie"><span class="iw">superposition of forces</span><span class="ip"><b>37</b></span></div>
+<div class="ie"><span class="iw">surge protector</span><span class="ip"><b>75</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">switch</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">closing effects</span><span class="ip"><b>66</b></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
-<div class="ie is"><span class="iw">types</span><span class="ip"><b>70</b></span></div>
+<div class="ie is"><span class="iw">closing effects</span><span class="ip"><b>67</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
+<div class="ie is"><span class="iw">types</span><span class="ip"><b>71</b></span></div>
 </div>
-<div class="ie"><span class="iw">switches</span><span class="ip"><b>70</b></span></div>
-<div class="ie"><span class="iw">symbols, circuit</span><span class="ip"><b>56</b></span></div>
+<div class="ie"><span class="iw">switches</span><span class="ip"><b>71</b></span></div>
+<div class="ie"><span class="iw">symbols, circuit</span><span class="ip"><b>57</b></span></div>
 <div class="il">T</div>
-<div class="ie"><span class="iw">tab map</span><span class="ip"><b>2</b></span></div>
-<div class="ie"><span class="iw">target resistance</span><span class="ip"><b>127</b></span></div>
-<div class="ie"><span class="iw">temperature and resistance</span><span class="ip"><b>50</b></span></div>
+<div class="ie"><span class="iw">tab map</span><span class="ip"><b>3</b></span></div>
+<div class="ie"><span class="iw">target resistance</span><span class="ip"><b>128</b></span></div>
+<div class="ie"><span class="iw">temperature and resistance</span><span class="ip"><b>51</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">terminal</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">strips</span><span class="ip"><b>107</b></span></div>
-<div class="ie is"><span class="iw">voltage</span><span class="ip"><b>68</b></span></div>
+<div class="ie is"><span class="iw">strips</span><span class="ip"><b>108</b></span></div>
+<div class="ie is"><span class="iw">voltage</span><span class="ip"><b>69</b></span></div>
 </div>
-<div class="ie"><span class="iw">Tesla, Nikola</span><span class="ip"><b>28</b></span></div>
-<div class="ie"><span class="iw">testing logic circuits</span><span class="ip"><b>121</b></span></div>
-<div class="ie"><span class="iw">Thales</span><span class="ip"><b>28</b></span></div>
-<div class="ie"><span class="iw">thermal breaker</span><span class="ip"><b>74</b></span></div>
+<div class="ie"><span class="iw">Tesla, Nikola</span><span class="ip"><b>29</b></span></div>
+<div class="ie"><span class="iw">testing logic circuits</span><span class="ip"><b>122</b></span></div>
+<div class="ie"><span class="iw">Thales</span><span class="ip"><b>29</b></span></div>
+<div class="ie"><span class="iw">thermal breaker</span><span class="ip"><b>75</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">thermistor</span><span class="ip"><b>69</b></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
+<div class="ie ih"><span class="iw">thermistor</span><span class="ip"><b>70</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
 </div>
-<div class="ie"><span class="iw">thermocouple</span><span class="ip"><b>43</b></span></div>
-<div class="ie"><span class="iw">three-prong plug</span><span class="ip"><b>48</b></span></div>
-<div class="ie"><span class="iw">three-way switch</span><span class="ip"><b>72</b></span></div>
-<div class="ie"><span class="iw">tie points</span><span class="ip"><b>107</b></span></div>
-<div class="ie"><span class="iw">tied inputs</span><span class="ip"><b>89</b></span></div>
-<div class="ie"><span class="iw">time-delay fuse</span><span class="ip"><b>74</b></span></div>
-<div class="ie"><span class="iw">toggle switch</span><span class="ip"><b>70</b></span></div>
+<div class="ie"><span class="iw">thermocouple</span><span class="ip"><b>44</b></span></div>
+<div class="ie"><span class="iw">three-prong plug</span><span class="ip"><b>49</b></span></div>
+<div class="ie"><span class="iw">three-way switch</span><span class="ip"><b>73</b></span></div>
+<div class="ie"><span class="iw">tie points</span><span class="ip"><b>108</b></span></div>
+<div class="ie"><span class="iw">tied inputs</span><span class="ip"><b>90</b></span></div>
+<div class="ie"><span class="iw">time-delay fuse</span><span class="ip"><b>75</b></span></div>
+<div class="ie"><span class="iw">toggle switch</span><span class="ip"><b>71</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">tolerance</span><span class="ip"><b>63</b></span></div>
-<div class="ie is"><span class="iw">band</span><span class="ip"><b>63</b></span></div>
+<div class="ie ih"><span class="iw">tolerance</span><span class="ip"><b>64</b></span></div>
+<div class="ie is"><span class="iw">band</span><span class="ip"><b>64</b></span></div>
 </div>
-<div class="ie"><span class="iw">torsion balance</span><span class="ip"><b>25</b></span></div>
-<div class="ie"><span class="iw">total power check</span><span class="ip"><b>60</b></span></div>
-<div class="ie"><span class="iw">trailing zeros</span><span class="ip"><b>21</b></span></div>
-<div class="ie"><span class="iw">transmission line loss</span><span class="ip"><b>42</b></span></div>
+<div class="ie"><span class="iw">torsion balance</span><span class="ip"><b>26</b></span></div>
+<div class="ie"><span class="iw">total power check</span><span class="ip"><b>61</b></span></div>
+<div class="ie"><span class="iw">trailing zeros</span><span class="ip"><b>22</b></span></div>
+<div class="ie"><span class="iw">transmission line loss</span><span class="ip"><b>43</b></span></div>
 <div class="ig">
-<div class="ie ih"><span class="iw">travelers</span><span class="ip"><b>72</b></span></div>
-<div class="ie is"><span class="iw">wiring</span><span class="ip"><b>125</b></span></div>
+<div class="ie ih"><span class="iw">travelers</span><span class="ip"><b>73</b></span></div>
+<div class="ie is"><span class="iw">wiring</span><span class="ip"><b>126</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">triboelectric</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">effect</span><span class="ip"><b>33</b></span></div>
-<div class="ie is"><span class="iw">series</span><span class="ip"><b>33</b></span></div>
+<div class="ie is"><span class="iw">effect</span><span class="ip"><b>34</b></span></div>
+<div class="ie is"><span class="iw">series</span><span class="ip"><b>34</b></span></div>
 </div>
-<div class="ie"><span class="iw">tripping</span><span class="ip"><b>74</b></span></div>
-<div class="ie"><span class="iw">troubleshooting</span><span class="ip"><b>123</b></span></div>
+<div class="ie"><span class="iw">tripping</span><span class="ip"><b>75</b></span></div>
+<div class="ie"><span class="iw">troubleshooting</span><span class="ip"><b>124</b></span></div>
+</div>
+<!-- page: Index T to Z (10/10) -->
+<div class="idx">
+<div class="il">T</div>
 <div class="ig">
 <div class="ie ih"><span class="iw">truth</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">table rows 2^n</span><span class="ip"><b>85</b></span></div>
-<div class="ie is"><span class="iw">table to expression</span><span class="ip"><b>91</b></span></div>
-<div class="ie is"><span class="iw">table, naming a gate from</span><span class="ip"><b>122</b></span></div>
-<div class="ie is"><span class="iw">tables</span><span class="ip"><b>85</b></span></div>
+<div class="ie is"><span class="iw">table rows 2^n</span><span class="ip"><b>86</b></span></div>
+<div class="ie is"><span class="iw">table to expression</span><span class="ip"><b>92</b></span></div>
+<div class="ie is"><span class="iw">table, naming a gate from</span><span class="ip"><b>123</b></span></div>
+<div class="ie is"><span class="iw">tables</span><span class="ip"><b>86</b></span></div>
 </div>
-<div class="ie"><span class="iw">two-loop circuit</span><span class="ip"><b>102</b></span></div>
-<div class="ie"><span class="iw">two-source circuit</span><span class="ip"><b>102</b></span></div>
-</div>
-<!-- page: Index U to Z (10/10) -->
-<div class="idx">
+<div class="ie"><span class="iw">two-loop circuit</span><span class="ip"><b>103</b></span></div>
+<div class="ie"><span class="iw">two-source circuit</span><span class="ip"><b>103</b></span></div>
 <div class="il">U</div>
 <div class="ig">
 <div class="ie ih"><span class="iw">unit</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">conversions</span><span class="ip"><b>17</b></span></div>
-<div class="ie is"><span class="iw">table</span><span class="ip"><b>20</b></span></div>
+<div class="ie is"><span class="iw">conversions</span><span class="ip"><b>18</b></span></div>
+<div class="ie is"><span class="iw">table</span><span class="ip"><b>21</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">universal</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">gate set</span><span class="ip"><b>89</b></span></div>
-<div class="ie is"><span class="iw">gates</span><span class="ip"><b>89</b></span></div>
+<div class="ie is"><span class="iw">gate set</span><span class="ip"><b>90</b></span></div>
+<div class="ie is"><span class="iw">gates</span><span class="ip"><b>90</b></span></div>
 </div>
-<div class="ie"><span class="iw">unknown resistor</span><span class="ip"><b>112</b></span></div>
+<div class="ie"><span class="iw">unknown resistor</span><span class="ip"><b>113</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">USB</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">charger</span><span class="ip"><b>119</b></span></div>
-<div class="ie is"><span class="iw">output power levels</span><span class="ip"><b>119</b></span></div>
-<div class="ie is"><span class="iw">power delivery</span><span class="ip"><b>119</b></span></div>
+<div class="ie is"><span class="iw">charger</span><span class="ip"><b>120</b></span></div>
+<div class="ie is"><span class="iw">output power levels</span><span class="ip"><b>120</b></span></div>
+<div class="ie is"><span class="iw">power delivery</span><span class="ip"><b>120</b></span></div>
 </div>
-<div class="ie"><span class="iw">USB-PD</span><span class="ip"><b>119</b></span></div>
-<div class="ie"><span class="iw">using all resistors</span><span class="ip"><b>127</b></span></div>
+<div class="ie"><span class="iw">USB-PD</span><span class="ip"><b>120</b></span></div>
+<div class="ie"><span class="iw">using all resistors</span><span class="ip"><b>128</b></span></div>
 <div class="il">V</div>
-<div class="ie"><span class="iw">V I P table</span><span class="ip"><b>60</b></span></div>
-<div class="ie"><span class="iw">Van de Graaff generator</span><span class="ip"><b>39</b></span></div>
-<div class="ie"><span class="iw">varistor</span><span class="ip"><b>69</b></span></div>
-<div class="ie"><span class="iw">Vcc pin 14</span><span class="ip"><b>110</b></span></div>
-<div class="ie"><span class="iw">vectors, adding at right angles</span><span class="ip"><b>23</b></span></div>
-<div class="ie"><span class="iw">ventricular fibrillation</span><span class="ip"><b>46</b></span></div>
-<div class="ie"><span class="iw">volt (V)</span><span class="ip"><b>20</b></span></div>
-<div class="ie"><span class="iw">Volta, Alessandro</span><span class="ip"><b>25</b></span></div>
+<div class="ie"><span class="iw">V I P table</span><span class="ip"><b>61</b></span></div>
+<div class="ie"><span class="iw">Van de Graaff generator</span><span class="ip"><b>40</b></span></div>
+<div class="ie"><span class="iw">varistor</span><span class="ip"><b>70</b></span></div>
+<div class="ie"><span class="iw">Vcc pin 14</span><span class="ip"><b>111</b></span></div>
+<div class="ie"><span class="iw">vectors, adding at right angles</span><span class="ip"><b>24</b></span></div>
+<div class="ie"><span class="iw">ventricular fibrillation</span><span class="ip"><b>47</b></span></div>
+<div class="ie"><span class="iw">volt (V)</span><span class="ip"><b>21</b></span></div>
+<div class="ie"><span class="iw">Volta, Alessandro</span><span class="ip"><b>26</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">voltage</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">definition</span><span class="ip"><b>49</b></span></div>
-<div class="ie is"><span class="iw">divider</span><span class="ip"><b>58</b></span></div>
-<div class="ie is"><span class="iw">divider design</span><span class="ip"><b>58</b></span></div>
-<div class="ie is"><span class="iw">divider formula</span><span class="ip"><b>13</b></span></div>
-<div class="ie is"><span class="iw">reference</span><span class="ip"><b>79</b></span></div>
+<div class="ie is"><span class="iw">definition</span><span class="ip"><b>50</b></span></div>
+<div class="ie is"><span class="iw">divider</span><span class="ip"><b>59</b></span></div>
+<div class="ie is"><span class="iw">divider design</span><span class="ip"><b>59</b></span></div>
+<div class="ie is"><span class="iw">divider formula</span><span class="ip"><b>14</b></span></div>
+<div class="ie is"><span class="iw">reference</span><span class="ip"><b>80</b></span></div>
 </div>
-<div class="ie"><span class="iw">voltage-only measurement</span><span class="ip"><b>112</b></span></div>
-<div class="ie"><span class="iw">voltaic pile</span><span class="ip"><b>25</b></span></div>
+<div class="ie"><span class="iw">voltage-only measurement</span><span class="ip"><b>113</b></span></div>
+<div class="ie"><span class="iw">voltaic pile</span><span class="ip"><b>26</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">voltmeter</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">in parallel</span><span class="ip"><b>104</b></span></div>
-<div class="ie is"><span class="iw">loading</span><span class="ip"><b>68</b></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
+<div class="ie is"><span class="iw">in parallel</span><span class="ip"><b>105</b></span></div>
+<div class="ie is"><span class="iw">loading</span><span class="ip"><b>69</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
 </div>
 <div class="il">W</div>
-<div class="ie"><span class="iw">war of the currents</span><span class="ip"><b>28</b>, <b>40</b></span></div>
-<div class="ie"><span class="iw">watt (W)</span><span class="ip"><b>20</b></span></div>
-<div class="ie"><span class="iw">watt-hours</span><span class="ip"><b>52</b></span></div>
-<div class="ie"><span class="iw">Westinghouse</span><span class="ip"><b>28</b></span></div>
-<div class="ie"><span class="iw">Wh from mAh</span><span class="ip"><b>13</b></span></div>
-<div class="ie"><span class="iw">Wheatstone bridge</span><span class="ip"><b>69</b></span></div>
-<div class="ie"><span class="iw">which formula to use</span><span class="ip"><b>54</b></span></div>
-<div class="ie"><span class="iw">white LED</span><span class="ip"><b>82</b></span></div>
-<div class="ie"><span class="iw">who invented the battery</span><span class="ip"><b>30</b></span></div>
-<div class="ie"><span class="iw">why AC is more dangerous</span><span class="ip"><b>46</b></span></div>
+<div class="ie"><span class="iw">war of the currents</span><span class="ip"><b>29</b>, <b>41</b></span></div>
+<div class="ie"><span class="iw">watt (W)</span><span class="ip"><b>21</b></span></div>
+<div class="ie"><span class="iw">watt-hours</span><span class="ip"><b>53</b></span></div>
+<div class="ie"><span class="iw">Westinghouse</span><span class="ip"><b>29</b></span></div>
+<div class="ie"><span class="iw">Wh from mAh</span><span class="ip"><b>14</b></span></div>
+<div class="ie"><span class="iw">what page is it on</span><span class="ip"><b>2</b></span></div>
+<div class="ie"><span class="iw">Wheatstone bridge</span><span class="ip"><b>70</b></span></div>
+<div class="ie"><span class="iw">which formula to use</span><span class="ip"><b>55</b></span></div>
+<div class="ie"><span class="iw">white LED</span><span class="ip"><b>83</b></span></div>
+<div class="ie"><span class="iw">who invented the battery</span><span class="ip"><b>31</b></span></div>
+<div class="ie"><span class="iw">why AC is more dangerous</span><span class="ip"><b>47</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">wire</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">crossing vs joined</span><span class="ip"><b>56</b></span></div>
-<div class="ie is"><span class="iw">gauge</span><span class="ip"><b>50</b></span></div>
-<div class="ie is"><span class="iw">gauge ampacity</span><span class="ip"><b>74</b></span></div>
-<div class="ie is"><span class="iw">length and area</span><span class="ip"><b>50</b></span></div>
-<div class="ie is"><span class="iw">resistance</span><span class="ip"><b>50</b></span></div>
+<div class="ie is"><span class="iw">crossing vs joined</span><span class="ip"><b>57</b></span></div>
+<div class="ie is"><span class="iw">gauge</span><span class="ip"><b>51</b></span></div>
+<div class="ie is"><span class="iw">gauge ampacity</span><span class="ip"><b>75</b></span></div>
+<div class="ie is"><span class="iw">length and area</span><span class="ip"><b>51</b></span></div>
+<div class="ie is"><span class="iw">resistance</span><span class="ip"><b>51</b></span></div>
 </div>
 <div class="ig">
 <div class="ie ih"><span class="iw">wiring</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">a logic circuit</span><span class="ip"><b>110</b></span></div>
-<div class="ie is"><span class="iw">SPDT switches</span><span class="ip"><b>125</b></span></div>
+<div class="ie is"><span class="iw">a logic circuit</span><span class="ip"><b>111</b></span></div>
+<div class="ie is"><span class="iw">SPDT switches</span><span class="ip"><b>126</b></span></div>
 </div>
 <div class="il">X</div>
-<div class="ie"><span class="iw">XNOR gate</span><span class="ip"><b>85</b></span></div>
+<div class="ie"><span class="iw">XNOR gate</span><span class="ip"><b>86</b></span></div>
 <div class="ig">
 <div class="ie ih"><span class="iw">XOR</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">from NAND</span><span class="ip"><b>90</b></span></div>
-<div class="ie is"><span class="iw">from NAND wiring</span><span class="ip"><b>121</b></span></div>
-<div class="ie is"><span class="iw">gate</span><span class="ip"><b>85</b></span></div>
-<div class="ie is"><span class="iw">identities</span><span class="ip"><b>87</b></span></div>
+<div class="ie is"><span class="iw">from NAND</span><span class="ip"><b>91</b></span></div>
+<div class="ie is"><span class="iw">from NAND wiring</span><span class="ip"><b>122</b></span></div>
+<div class="ie is"><span class="iw">gate</span><span class="ip"><b>86</b></span></div>
+<div class="ie is"><span class="iw">identities</span><span class="ip"><b>88</b></span></div>
 </div>
 <div class="il">Z</div>
 <div class="ig">
 <div class="ie ih"><span class="iw">Zener</span><span class="ip"></span></div>
-<div class="ie is"><span class="iw">diode</span><span class="ip"><b>79</b></span></div>
-<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>56</b></span></div>
+<div class="ie is"><span class="iw">diode</span><span class="ip"><b>80</b></span></div>
+<div class="ie is"><span class="iw">symbol</span><span class="ip"><b>57</b></span></div>
 </div>
 </div>

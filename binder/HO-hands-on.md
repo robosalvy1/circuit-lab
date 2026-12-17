@@ -197,7 +197,7 @@ Floating inputs; chip backwards; 7402 pin order; forgetting chip power; LED back
 | 1 | 1 | 0 | 0 | 1 | 1 | **0** |
 **Pin plan (7400):** A → pins 1 & 4; B → pins 2 & 9; gate 1 output **pin 3 (N)** → pins 5 & 10; gate 2 out **pin 6 (P)** → pin 12; gate 3 out **pin 8 (Q)** → pin 13; **Y = pin 11** → LED. Pin 14 +5 V, pin 7 GND.
 
-<!-- page: LAB 5b · Name any 2-input truth table + observation table | rule: R-II.c.v | index: truth table, naming a gate from; gate identification, 2-input; observation table, logic lab -->
+<!-- page: LAB 5b · Name any 2-input truth table | rule: R-II.c.v | index: truth table, naming a gate from; gate identification, 2-input; observation table, logic lab -->
 
 :::plain In plain words
 Read your output column top to bottom (for AB = 00, 01, 10, 11) and find it below to see which gate it is.
