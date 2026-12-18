@@ -188,8 +188,5 @@ The same pushing and pulling is **useful** too: printers, copiers, paint sprayer
 - **Electroscope**, inkjet printers (deflect charged ink drops), air purifiers.
 :::
 
-:::bg Background — not tested in 2027
-Capacitors (storing charge on plates) were part of this topic in 2026 but **capacitance is excluded** (R3.d). If a test asks about it, answer from general knowledge but don't spend time.
-:::
 
 <div class="src">Sources: OpenStax <i>College Physics 2e</i> §18.1, §18.7–18.8; NWS "How Powerful Is Lightning?" (weather.gov/safety/lightning-power) (conductors, applications: Van de Graaff, xerography, laser printers, ink jets, precipitators); NFPA 77 <i>Recommended Practice on Static Electricity</i> (grounding/bonding concepts); syllabus M2.</div>

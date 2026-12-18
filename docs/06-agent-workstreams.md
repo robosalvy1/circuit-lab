@@ -88,7 +88,7 @@ WS-9 monitoring (weekly, independent)
 - **Done when:** all 8 procedures exist and each has been dry-run by a human at least once (record the date in the
   file).
 
-## WS-6 · Competition binder  ✅ (v1 built 2026-12-10; v2 plain-words boxes 2026-12-11; v3 study-card design + auto page splitting 2026-12-16, 129 pages; question finder pp. 2–3; grouped index, no blank note boxes/quiz; test-day strategy moved to docs/07-test-day-plan.md; human print + lookup test pending)
+## WS-6 · Competition binder  ✅ (v1 built 2026-12-10; v2 plain-words boxes 2026-12-11; v3 study-card design + auto page splitting 2026-12-16, 133 pages; question finder pp. 2–3 (bold trigger words); one sentence per line; scope audit vs 2027 rules (removed 2 not-tested boxes); grouped index, no blank note boxes/quiz; test-day strategy moved to docs/07-test-day-plan.md; human print + lookup test pending)
 
 - **Why:** unlimited notes are allowed (R2.c), so a fast, well-indexed binder is worth points.
 - **Inputs:** WS-2 notes, WS-3 hardest questions as worked examples, lookup tables.

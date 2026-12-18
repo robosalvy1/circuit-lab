@@ -149,6 +149,26 @@ def _card_kind(h):
     return ""
 
 
+SENT_RE = re.compile(r"(?<!\be\.g\.)(?<!\bi\.e\.)(?<!\bvs\.)(?<!\bapprox\.)(?<!\bSt\.)(?<!\bNo\.)"
+                     r"(?<=[.!?✔)])(?:\*\*)?\s+(?=(?:\*\*)?[A-Z\"“⚠])")
+
+
+def _sentences(text):
+    """A long paragraph is hard to read as one block: show each sentence on its own line."""
+    if len(text) < 160:
+        return inline(text)
+    parts, last = [], 0
+    for m in SENT_RE.finditer(text):
+        cut = m.start() + (2 if text[m.start():m.start() + 2] == "**" else 0)
+        parts.append(text[last:cut].strip())
+        last = m.end()
+    parts.append(text[last:].strip())
+    parts = [x for x in parts if x]
+    if len(parts) < 2:
+        return inline(text)
+    return "".join(f'<span class="sl">{inline(x)}</span>' for x in parts)
+
+
 def md_to_html(text, offset=None):
     """offset: line number of text[0] inside the page body; when given, every block gets a split marker."""
     lines, i, out, lnos = text.split("\n"), 0, [], []
@@ -243,7 +263,7 @@ def md_to_html(text, offset=None):
         while j < len(lines) and lines[j].strip() and not is_block_start(lines[j].strip()):
             buf.append(lines[j].strip())
             j += 1
-        _add("<p>" + inline(" ".join(buf)) + "</p>")
+        _add("<p>" + _sentences(" ".join(buf)) + "</p>")
         i = j
     res, k = [], 0
     card = False
@@ -312,13 +332,27 @@ def _open_containers(lines, upto):
     return stack
 
 
+def _keep_with_next(lines, c):
+    """Never leave a box title (:::name Title) or a heading alone at the bottom of a page: cut before it instead."""
+    while c > 0:
+        j = c - 1
+        while j > 0 and not lines[j].strip():
+            j -= 1
+        t = lines[j].strip()
+        if (t.startswith(":::") and len(t) > 3) or t.startswith("#"):
+            c = j
+        else:
+            return c
+    return c
+
+
 def paginate(pages, splits):
     """Cut pages at the source lines in `splits` (found by measuring in the browser): auto '(cont.)' pages."""
     out = []
     for p in pages:
         key = f'{p["file"]}::{p["title"]}'
         lines = p["body"].split("\n")
-        cuts = sorted(c for c in set(splits.get(key, [])) if 0 < c < len(lines))
+        cuts = sorted({_keep_with_next(lines, c) for c in set(splits.get(key, [])) if 0 < c < len(lines)} - {0})
         bounds = [0] + cuts + [len(lines)]
         for k in range(len(bounds) - 1):
             a, b = bounds[k], bounds[k + 1]
@@ -575,7 +609,8 @@ h3 { font-size:13pt; margin:16px 0 6px; color:var(--dark); line-height:1.25; }
 h3::before { content:""; display:inline-block; width:10px; height:10px; border-radius:3px; background:var(--c);
              margin-right:8px; vertical-align:1px; }
 h4 { font-size:11.5pt; margin:10px 0 4px; }
-p { margin: 4px 0 9px; } ul, ol { margin:4px 0 10px; padding-left: 1.3em; } li { margin: 0 0 4px; }
+p { margin: 4px 0 9px; } ul, ol { margin:4px 0 10px; padding-left: 1.3em; } li { margin: 0 0 5px; }
+.sl { display:block; margin: 0 0 3px; }
 li::marker { color: var(--c); font-weight:700; }
 strong, b { font-weight:700; color:#111; }
 em, i { font-style: normal; font-weight:700; }

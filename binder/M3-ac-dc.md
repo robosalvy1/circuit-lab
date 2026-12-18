@@ -52,9 +52,6 @@ Send 100 kW through lines with total R = 2.0 Ω.
 - At 1000 V: I = P/V = 100 A → P_loss = I²R = 100² × 2.0 = **20 000 W** (20 % lost!).
 - At 10 000 V: I = 10 A → P_loss = 10² × 2.0 = **200 W** (0.2 %). 10× voltage → **1/100** the loss.
 
-:::bg Background — not tested in 2027
-Transformers (turns ratios), inductance, impedance, phase and 3-phase power are excluded (R3.d; 2026 → 2027 removed household AC components and magnetism). Know only that transformers change AC voltage, so AC is easy to step up for transmission.
-:::
 
 <div class="src">Sources: OpenStax <i>College Physics 2e</i> §20.5 "Alternating Current versus Direct Current" (rms = peak/√2, 120 V 60 Hz) and §20.4 (power); <i>Lessons in Electric Circuits</i> Vol. II ch. 1; US Dept. of Energy "The War of the Currents: AC vs. DC Power" (energy.gov, 2014).</div>
 

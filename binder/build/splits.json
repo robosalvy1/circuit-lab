@@ -3,7 +3,7 @@
   15
  ],
  "01-formula-sheet.md::Formula sheet 2/2 — static, AC, diodes, logic, binary, Kirchhoff": [
-  45
+  20
  ],
  "HO-hands-on.md::LAB 1 · Mystery resistor (voltage only)": [
   35
@@ -22,7 +22,7 @@
   34
  ],
  "HO-hands-on.md::LAB 7 · 3-way switch with SPDT switches": [
-  35
+  33
  ],
  "HO-hands-on.md::LAB 8 · Build a specified equivalent resistance": [
   28
@@ -34,7 +34,11 @@
   36
  ],
  "M0-math-units.md::Significant figures & rounding": [
+  28,
   33
+ ],
+ "M0-math-units.md::Units of every quantity": [
+  25
  ],
  "M1-history.md::History distractors (wrong-answer names)": [
   7
@@ -54,6 +58,9 @@
  "M2-static.md::Charge basics, charging methods, triboelectric series": [
   26
  ],
+ "M2-static.md::Coulomb's law: worked examples": [
+  19
+ ],
  "M2-static.md::Static electricity: sources, hazards, safety, devices": [
   17
  ],
@@ -67,7 +74,7 @@
   22
  ],
  "M3-ac-dc.md::Electrical hazards & shock safety": [
-  30
+  24
  ],
  "M4-quantities.md::Power, energy, cost, battery capacity": [
   34
@@ -88,7 +95,7 @@
   11
  ],
  "M5-dc-circuits.md::Series & parallel rules, dividers": [
-  38
+  31
  ],
  "M5-dc-circuits.md::Worked combination circuits (full V, I, P tables)": [
   40
@@ -112,13 +119,14 @@
   26
  ],
  "M8-logic-binary.md::Binary: conversion & addition": [
-  41
+  38
  ],
  "M8-logic-binary.md::Multiplexers, decoders, encoders, comparators": [
   32
  ],
  "M9-kirchhoff.md::KVL & KCL: rules, signs, procedure": [
-  40
+  39,
+  42
  ],
  "M9-kirchhoff.md::Two-source circuit solved three ways": [
   37

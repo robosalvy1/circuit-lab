@@ -1,6 +1,8 @@
 <!-- page: KVL & KCL: rules, signs, procedure | rule: R3.c.ix (States/Nationals), R3.e.i | index: Kirchhoff's laws; KCL; Kirchhoff's current law; junction rule; node rule; KVL; Kirchhoff's voltage law; loop rule; sign conventions, KVL; conservation of charge; conservation of energy; negative current answer; mesh analysis; loop currents; nodal analysis; node voltage method; branch current method; opposing batteries -->
 
 :::plain In plain words
+**Rule note:** Kirchhoff analysis is a **States/Nationals** topic (R3.c.ix). Invitationals may or may not include it, so it is here just in case.
+
 Two rules that are really just common sense:
 
 - **KCL (junctions):** current that flows **in** must flow **out**, like cars at an intersection. None disappear.

@@ -4,7 +4,7 @@
 **Team binder · HUSO Invitational · Sunday Feb 7, 2027** · Rules allow unlimited paper notes (R2.c).
 
 :::box Find anything in 15 seconds
-1. **Know what the question is about?** → **Question finder**, pages **{{p:Question finder A}}–{{p:Question finder B}}**. Find the topic, go to the page.
+1. **Know what the question is about?** → **Question finder**, pages **{{p:Question finder A}}–{{p:Question finder B}}**. Scan for the **bold word** that matches your question.
 2. **Know a word from the question?** → **INDEX** tab (A–Z, right after the finder pages). Bold words group related terms.
 3. **Need a formula?** → **FORM** tab, page **{{p:Formula sheet 1/2}}**.
 4. **Want a whole topic?** → the coloured thumb-tab on the right edge (M0–M10 = the rule's topic list, LAB = hands-on).
@@ -32,66 +32,66 @@ Orange boxes are **traps**: the mistakes tests are designed to catch.
 ### Formulas (FORM)
 | Question asks about… | p. |
 |---|---|
-| Formulas: quantities, Ohm, power, circuits | {{p:Formula sheet 1/2}} |
-| Formulas: static, AC, diodes, logic, binary, KVL | {{p:Formula sheet 2/2}} |
+| **Formulas:** quantities, Ohm, power, circuits | {{p:Formula sheet 1/2}} |
+| **Formulas:** static, AC, diodes, logic, binary, KVL | {{p:Formula sheet 2/2}} |
 
 ### Math & units (M0)
 | Question asks about… | p. |
 |---|---|
-| Convert m, k, M, µ, n prefixes (mA → A, kΩ → Ω) | {{p:SI prefixes}} |
-| Value of e, k, electron charge, constants | {{p:Physical constants}} |
-| What unit is…? (coulomb, volt, ohm, watt, joule) | {{p:Units of every quantity}} |
-| Sig figs, rounding | {{p:Significant figures}} |
-| Rearrange a formula, 2 equations, ratios | {{p:Algebra toolkit}} |
+| **Convert** units, **prefixes** m k M µ n (mA → A) | {{p:SI prefixes}} |
+| **Constants:** e, k, **electron charge** | {{p:Physical constants}} |
+| **What unit** is…? (coulomb, volt, ohm, watt, joule) | {{p:Units of every quantity}} |
+| **Sig figs**, **rounding** | {{p:Significant figures}} |
+| **Rearrange** a formula, **2 equations**, ratios | {{p:Algebra toolkit}} |
 
 ### History (M1)
 | Question asks about… | p. |
 |---|---|
-| Clue words → who was it? | {{p:History clues}} |
-| Ampère, Coulomb, Ohm, Volta facts & dates | {{p:History one-pager: the 7}} |
-| Boole, Kirchhoff, Hertz facts & dates | {{p:History one-pager (2/2)}} |
-| Tricky wrong-answer names (Faraday, Tesla…) | {{p:History distractors}} |
+| **Who** discovered / invented…? (clue words) | {{p:History clues}} |
+| **Ampère, Coulomb, Ohm, Volta:** facts & dates | {{p:History one-pager: the 7}} |
+| **Boole, Kirchhoff, Hertz:** facts & dates | {{p:History one-pager (2/2)}} |
+| **Faraday, Tesla, Edison…** (wrong-answer names) | {{p:History distractors}} |
 
 ### Static electricity (M2)
 | Question asks about… | p. |
 |---|---|
-| Charging by friction, contact, induction | {{p:Charge basics}} |
-| Which material goes + or −? Count electrons | {{p:Triboelectric series & counting}} |
-| Force between charges, field strength | {{p:Coulomb's law & electric field}} |
-| Coulomb's law calculation (worked) | {{p:Coulomb's law: worked}} |
-| Lightning, ESD, sparks, grounding | {{p:Static electricity: sources}} |
-| Van de Graaff, photocopier, precipitator | {{p:Static electricity: useful}} |
+| **Charging** by friction, contact, **induction** | {{p:Charge basics}} |
+| **Triboelectric:** which goes + or −? **How many electrons** | {{p:Triboelectric series & counting}} |
+| **Force** between charges, **electric field** | {{p:Coulomb's law & electric field}} |
+| **Coulomb's law** calculation (worked) | {{p:Coulomb's law: worked}} |
+| **Lightning**, **ESD**, sparks, **static hazards** | {{p:Static electricity: sources}} |
+| **Van de Graaff**, photocopier, **Faraday cage** | {{p:Static electricity: useful}} |
 
 ### AC/DC, batteries, safety (M3)
 | Question asks about… | p. |
 |---|---|
-| AC vs DC, 120 V 60 Hz, RMS, peak | {{p:DC vs AC comparison}} |
-| RMS, period, power-line loss calculation | {{p:AC & DC worked}} |
-| Battery types, chemistries, cell voltage | {{p:Batteries & DC sources}} |
-| Batteries in series/parallel, battery fires | {{p:Battery packs}} |
-| Shock current (mA), body resistance, burns | {{p:Electrical hazards}} |
-| Hot / neutral / ground wires, outlets | {{p:House wiring}} |
+| **AC vs DC**, 120 V **60 Hz**, **RMS**, peak | {{p:DC vs AC comparison}} |
+| **RMS / period / power-line loss** calculation | {{p:AC & DC worked}} |
+| **Battery types**, chemistry, **cell voltage** | {{p:Batteries & DC sources}} |
+| **Batteries in series/parallel**, battery **fires** | {{p:Battery packs}} |
+| **Shock**, current through the **body** (mA) | {{p:Electrical hazards}} |
+| **Hot / neutral / ground** wires, **outlets** | {{p:House wiring}} |
 
 ### Current, voltage, power (M4)
 | Question asks about… | p. |
 |---|---|
-| Ohm's law V = IR, Q = It basics | {{p:Charge, current, voltage}} |
-| Wire resistance from length, area, material | {{p:Resistivity & wire}} |
-| Power, energy, kWh cost, mAh, runtime | {{p:Power, energy, cost}} |
-| "If V doubles, P becomes…", rank power | {{p:Ratio questions}} |
+| **Ohm's law** V = IR, **charge** Q = It | {{p:Charge, current, voltage}} |
+| **Wire resistance**: length, area, **resistivity** | {{p:Resistivity & wire}} |
+| **Power**, **energy**, **kWh cost**, mAh, **runtime** | {{p:Power, energy, cost}} |
+| "If V **doubles**…", **rank** brightest / power | {{p:Ratio questions}} |
 
 ### Circuits (M5)
 | Question asks about… | p. |
 |---|---|
-| What does this symbol mean? | {{p:Schematic symbol chart}} |
-| Series/parallel total R, voltage divider | {{p:Series & parallel rules}} |
-| Solve a whole circuit (every V, I, P) | {{p:Worked combination}} |
-| R_eq of common combinations, fast | {{p:Equivalent-resistance}} |
-| Resistor colour bands | {{p:Resistor colour code}} |
-| E12/E24 values, 4R7 or 103 markings | {{p:Standard values}} |
-| Bulb brightness, open or short circuit | {{p:Open & short}} |
-| Ammeter/voltmeter placement, internal R | {{p:Internal resistance}} |
-| Wheatstone bridge, resistor types | {{p:Wheatstone bridge &}} |
+| What does this **symbol** mean? | {{p:Schematic symbol chart}} |
+| **Series / parallel** total R, **voltage divider** | {{p:Series & parallel rules}} |
+| **Solve a whole circuit** (every V, I, P) | {{p:Worked combination}} |
+| **R_eq** of common combinations, fast | {{p:Equivalent-resistance}} |
+| Resistor **colour bands** | {{p:Resistor colour code}} |
+| **E12/E24** values, **4R7 / 103** markings | {{p:Standard values}} |
+| **Bulb brightness**, **open** or **short** circuit | {{p:Open & short}} |
+| **Ammeter / voltmeter** placement, **internal resistance** | {{p:Internal resistance}} |
+| **Wheatstone bridge**, resistor types | {{p:Wheatstone bridge &}} |
 
 :::
 
@@ -101,62 +101,62 @@ Orange boxes are **traps**: the mistakes tests are designed to catch.
 ### Switches & protection (M6)
 | Question asks about… | p. |
 |---|---|
-| SPST, SPDT, DPDT, poles, throws, NO/NC | {{p:Switch types}} |
-| Stairway light, 3-way / 4-way switch | {{p:3-way & 4-way}} |
-| Relay, fuse vs breaker, GFCI, AFCI | {{p:Relays, fuses}} |
-| Will the fuse blow? Will it trip? | {{p:Fuse & breaker calculations}} |
+| **SPST, SPDT, DPDT**, poles, throws, **NO/NC** | {{p:Switch types}} |
+| **3-way / 4-way switch**, stairway light | {{p:3-way & 4-way}} |
+| **Relay**, **fuse** vs **breaker**, **GFCI**, **AFCI** | {{p:Relays, fuses}} |
+| Will the **fuse blow**? Will it **trip**? | {{p:Fuse & breaker calculations}} |
 
 ### Diodes & LEDs (M7)
 | Question asks about… | p. |
 |---|---|
-| P-type, N-type, depletion region, doping | {{p:PN junction}} |
-| Forward/reverse bias, 0.7 V drop | {{p:Forward & reverse}} |
-| Zener, rectifier, other diode types | {{p:Diode types}} |
-| Current in a diode circuit | {{p:Diode circuit calculations}} |
-| LED long leg, polarity, V_f by colour | {{p:LEDs: polarity}} |
-| LED resistor value, two LEDs | {{p:LED resistor table}} |
+| **P-type, N-type**, **depletion** region, **doping** | {{p:PN junction}} |
+| **Forward / reverse bias**, **0.7 V** drop | {{p:Forward & reverse}} |
+| **Zener**, **rectifier**, other diode types | {{p:Diode types}} |
+| **Current** in a **diode circuit** | {{p:Diode circuit calculations}} |
+| **LED** long leg, **polarity**, **V_f** by colour | {{p:LEDs: polarity}} |
+| **LED resistor** value, **two LEDs** | {{p:LED resistor table}} |
 
 ### Logic & binary (M8)
 | Question asks about… | p. |
 |---|---|
-| Gate symbol or truth table | {{p:Logic gates}} |
-| Gate in words, A·B, A+B, A′ notation | {{p:Gates in words}} |
-| Simplify, Boolean laws, De Morgan | {{p:Boolean algebra laws}} |
-| Bubble pushing | {{p:De Morgan, bubble}} |
-| Only NAND or only NOR, how many gates | {{p:Universal gates}} |
-| Wiring XOR / AND / OR from only NAND or NOR | {{p:NAND-only & NOR-only wiring}} |
-| Truth table → expression, SOP, K-map | {{p:Truth table → expression}} |
-| Word problem (alarm, vote, majority) | {{p:Karnaugh maps & logic word}} |
-| Half/full adder, sum and carry | {{p:Adders}} |
-| MUX, decoder, encoder, comparator | {{p:Multiplexers}} |
-| Binary ↔ decimal (look it up) | {{p:Binary 0–255}} |
-| Binary addition, conversion method | {{p:Binary: conversion}} |
+| **Gate symbol** or **truth table** | {{p:Logic gates}} |
+| Gate **in words**, **A·B, A+B, A′** notation | {{p:Gates in words}} |
+| **Simplify**, **Boolean** laws, **De Morgan** | {{p:Boolean algebra laws}} |
+| **Bubble pushing** | {{p:De Morgan, bubble}} |
+| **Only NAND / only NOR**, **how many gates** | {{p:Universal gates}} |
+| **Wiring** XOR / AND / OR from NAND or NOR | {{p:NAND-only & NOR-only wiring}} |
+| **Truth table → expression**, **SOP**, **K-map** | {{p:Truth table → expression}} |
+| **Word problem** (alarm, vote, majority) | {{p:Karnaugh maps & logic word}} |
+| **Half / full adder**, **sum** and **carry** | {{p:Adders}} |
+| **MUX**, **decoder**, encoder, comparator | {{p:Multiplexers}} |
+| **Binary ↔ decimal** (look it up) | {{p:Binary 0–255}} |
+| **Binary addition**, conversion method | {{p:Binary: conversion}} |
 
-### Kirchhoff (M9)
+### Kirchhoff (M9, States/Nationals topic)
 | Question asks about… | p. |
 |---|---|
-| Loop rule, junction rule, signs | {{p:KVL & KCL}} |
-| Two batteries: solve the currents | {{p:Two-source circuit}} |
+| **Loop rule**, **junction rule**, **KVL / KCL** | {{p:KVL & KCL}} |
+| **Two batteries**: solve the currents | {{p:Two-source circuit}} |
 
 ### Meters, breadboard, chips (M10)
 | Question asks about… | p. |
 |---|---|
-| How to measure V, I, R, continuity | {{p:Multimeter how-to}} |
-| Reading the meter, ranges, OL | {{p:Meter readings}} |
-| Which breadboard holes connect | {{p:Breadboard internal}} |
-| Circuit on breadboard doesn't work | {{p:Breadboard faults}} |
-| 7400 chip pins (00, 02, 04, 08, 32, 86) | {{p:7400-series}} |
+| How to **measure** V, I, R, **continuity** | {{p:Multimeter how-to}} |
+| **Reading the meter**, ranges, **OL** | {{p:Meter readings}} |
+| Which **breadboard** holes connect | {{p:Breadboard internal}} |
+| Circuit on breadboard **doesn't work** | {{p:Breadboard faults}} |
+| **7400 chip pins** (00, 02, 04, 08, 32, 86) | {{p:7400-series}} |
 
 ### Hands-on task (LAB)
 | Question asks about… | p. |
 |---|---|
-| Find an unknown resistor | {{p:LAB 1}} |
-| Power supplied to a circuit | {{p:LAB 2}} |
-| Make two LEDs equally bright | {{p:LAB 3}} |
-| USB charger label, charge time | {{p:LAB 4}} |
-| Build logic from a truth table | {{p:LAB 5 ·}} |
-| Name a 2-input gate from its table | {{p:LAB 5b}} |
-| Find the fault in a circuit | {{p:LAB 6}} |
-| Wire a 3-way switch | {{p:LAB 7}} |
-| Build a given resistance | {{p:LAB 8}} |
+| Find an **unknown / mystery resistor** | {{p:LAB 1}} |
+| **Power supplied** to a circuit | {{p:LAB 2}} |
+| Two LEDs **equally bright** | {{p:LAB 3}} |
+| **USB charger** label, **charge time** | {{p:LAB 4}} |
+| **Build logic** from a truth table | {{p:LAB 5 ·}} |
+| **Name the gate** from its truth table | {{p:LAB 5b}} |
+| **Troubleshoot**: find the fault | {{p:LAB 6}} |
+| **Wire a 3-way switch** (SPDT) | {{p:LAB 7}} |
+| **Build a given resistance** from resistors | {{p:LAB 8}} |
 :::
