@@ -125,7 +125,7 @@ Choose the formula that contains the thing that changes and the thing that stays
 (b) R = V / I = 12 V / 2.0 A = **6.0 Ω**.
 (c) Change 20 mA to 0.020 A first. V = I·R = 0.020 A × 330 Ω = **6.6 V**.
 
-**Check.** `python3 -I -c 'print(9.0/18, 12/2.0, 0.020*330)'` prints `0.5 6.0 6.6`.
+**Check.** `python3 -I -c 'print(9.0/18, 12/2.0, 0.020*330)'` prints `0.5 6.0 6.6000000000000005` (the extra digits are computer rounding noise).
 
 ### Example 2 — A bulb's rating
 **Problem.** A lamp is marked 60 W, 120 V. Find its current and resistance when it is working normally.
@@ -146,7 +146,7 @@ E = P·t = 0.100 kW × 24 h = **2.4 kWh**.
 Cost = 2.4 kWh × $0.15/kWh = **$0.36**.
 In joules, E = 100 W × (24 × 3600 s) = 8 640 000 J = 2.4 × 3 600 000 J ✔.
 
-**Check.** `python3 -I -c 'print(0.100*24, 0.100*24*0.15, 100*24*3600/3.6e6)'` prints `2.4000000000000004 0.36 2.4` (the long decimal is just rounding noise).
+**Check.** `python3 -I -c 'print(0.100*24, 0.100*24*0.15, 100*24*3600/3.6e6)'` prints `2.4000000000000004 0.36000000000000004 2.4` (long decimals are just rounding noise).
 
 ### Example 4 — Which power formula?
 **Problem.** A 4.0 Ω heater element carries 3.0 A. How much power does it use, and how much heat per minute?
