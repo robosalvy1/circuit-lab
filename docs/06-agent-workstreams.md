@@ -20,6 +20,11 @@ WS-9 monitoring (weekly, independent)
 
 **Run in parallel first:** WS-1, WS-2 (M4, M5, M8), WS-5, WS-7. These have no dependencies on each other.
 
+**Study priorities (2026-12-22):** before writing any study material, read "Study priorities" in
+[`05-training-plan.md`](05-training-plan.md). Effort goes where the binder can't help: series/parallel
+recognition, Ohm's law/power fluency, hands-on, then logic/binary. History and KVL are lowest priority. Write for
+a 13-year-old beginner and always pair explanation with practice and step-by-step answers.
+
 ---
 
 ## WS-1 · Scope audit of the 2026 practice tests  ⬜
@@ -37,7 +42,7 @@ WS-9 monitoring (weekly, independent)
 - **Done when:** all 3 tests are audited question by question, the numbers add up to each test's stated total,
   and every in-scope question is in the bank.
 
-## WS-2 · Study notes, one file per module  ⬜
+## WS-2 · Study notes, one file per module  🟨 (2026-12-22: M4, M5, M8 in progress)
 
 - **Why:** these are the canonical explanations students learn from, and they become binder pages.
 - **Inputs:** `docs/03-syllabus.md` (the scope and boundary for each module), the official slides
@@ -51,7 +56,7 @@ WS-9 monitoring (weekly, independent)
   ≥ 3 worked examples verified with WS-7 tools.
 - **Suggested order:** M4 → M5 → M8 → M7 → M6 → M3 → M2 → M1 → M9 → M0 → M10.
 
-## WS-3 · Question bank  ⬜
+## WS-3 · Question bank  🟨 (2026-12-22: first practice sets for UNI, DCC, DIG, BIN in progress)
 
 - **Why:** practice volume. The new 2027 topics (M7, M8 and the Hertz/Boole part of M1) have almost no existing
   practice material anywhere, so original questions are the edge.
