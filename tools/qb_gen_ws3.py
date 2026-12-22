@@ -10,7 +10,8 @@ import itertools, math, os, sys
 HELP = ('par=lambda *r:1/sum(1/x for x in r); '
         'col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); '
         'nd=lambda a,b:1-(a&b); '
-        'eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n))')
+        'eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); '
+        'shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4)))')
 
 BANKS = {}
 
@@ -37,10 +38,8 @@ def build(code):
     for i, q in enumerate(b['qs'], 1):
         qid = f"{code}-{i:04d}"
         ns = {}
-        if not q['concept']:
-            exec(HELP + "\n" + q['setup'].replace("; ", "\n"), ns)
-        else:
-            exec(q['setup'].replace("; ", "\n"), ns)
+        q = dict(q, setup=q['setup'].replace("@K@", str(i % 4)))
+        exec((HELP + "\n" if not q['concept'] else "") + q['setup'], ns)
         if q['tt']:
             n, names, cols = q['tt']
             ns['table'] = render_table(ns, n, names, cols)

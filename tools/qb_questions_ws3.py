@@ -154,3 +154,85 @@ Q(D,3,"calc","A battery's terminal voltage is 11.4 V when it supplies 3.0 A and 
   "r=(11.7-11.4)/(3.0-1.0); emf=11.7+1.0*r","r, emf","Two equations: 11.4 = EMF − 3.0r and 11.7 = EMF − 1.0r. Subtract: 0.3 = 2.0r, so r = {r:g} Ω. EMF = 11.7 + 1.0 × {r:g} = {emf:g} V.","r = {r:g} Ω, EMF = {emf:g} V")
 Q(D,3,"calc","A 12 V source has R1 = 2.0 kΩ on top and R2 = 2.0 kΩ on the bottom (a voltage divider). A 2.0 kΩ load is connected across R2. What is the output voltage across the load?",
   "unl=12*2.0/(2.0+2.0); Rl=par(2.0,2.0); V=12*Rl/(2.0+Rl)","unl, Rl, V","Unloaded the output would be {unl:g} V. With the load, R2 ‖ load = {Rl:g} kΩ, so V = 12 × {Rl:g}/(2.0 + {Rl:g}) = {V:g} V. A load pulls the divider output down.","{V:g} V")
+
+# ---------------------------------------------------------------- DIG (M8)
+G = bank("DIG", "M8", "R3.c.viii")
+GS = "G=dict(AND=lambda a,b:a&b,OR=lambda a,b:a|b,NAND=lambda a,b:1-(a&b),NOR=lambda a,b:1-(a|b),XOR=lambda a,b:a^b,XNOR=lambda a,b:1-(a^b))"
+def pick(L, n):  # setup snippet: letter of the single option function equal to f
+    return (f"L=[{L}]; good=[j for j,g in enumerate(L) if eq(f,g,{n})]; assert len(good)==1; "
+            f"out=chr(65+shuf(@K@).index(good[0]))")
+Q(G,1,"short","What is the output of a 2-input NAND gate when both inputs are 1?",
+  "out=str(nd(1,1))","out","NAND is AND followed by NOT. AND(1,1) = 1, so NAND = 0.\n\nVerified output: {out}","{out}")
+Q(G,1,"mc","A 2-input gate outputs 1 only when both inputs are 0 (and 0 for every other input). Which gate is it?",
+  GS+"; out=[k for k,f in G.items() if col(f,2)==\"1000\"][0]","out","Output column for rows 00, 01, 10, 11 is 1,0,0,0. That is NOR (OR with a bubble: 1 only when no input is 1).\n\nVerified output: {out}","{letter}. {out}",
+  opts=["NOR","NAND","XNOR","AND"] )
+Q(G,1,"truth-table","Complete the truth table for a 2-input XOR gate (rows 00, 01, 10, 11).",
+  "f=lambda a,b:a^b; out=col(f,2)","out","XOR gives 1 when the inputs are different.\n\n{table}\n\nVerified output: {out}","Output column: {out}",
+  tt=(2,["A","B"],[("Y = A ⊕ B","f")]))
+Q(G,1,"short","How many rows are in the truth table of a circuit with 5 inputs?",
+  "n=2**5","n","Each input doubles the rows: 2⁵ = {n}.","{n} rows")
+Q(G,1,"short","What does an XNOR gate output when A = 1 and B = 0?",
+  GS+"; out=str(G[\"XNOR\"](1,0))","out","XNOR is 1 only when the inputs are equal. 1 and 0 differ, so the output is 0.\n\nVerified output: {out}","{out}")
+Q(G,1,"short","What does a 2-input NOR gate output when A = 0 and B = 1?",
+  "out=str(1-(0|1))","out","OR(0,1) = 1; NOR inverts it, so the output is 0.\n\nVerified output: {out}","{out}")
+Q(G,1,"calc","Evaluate Y = A·B + C′ when A = 1, B = 0 and C = 0.",
+  "Y=(1&0)|(1-0); out=str(Y)","out","A·B = 1·0 = 0. C′ = 0′ = 1. Y = 0 + 1 = 1.\n\nVerified output: {out}","Y = {out}")
+Q(G,1,"mc","A 2-input gate has outputs 0, 1, 1, 1 for inputs 00, 01, 10, 11. Which gate is it?",
+  GS+"; out=[k for k,f in G.items() if col(f,2)==\"0111\"][0]","out","The output is 1 whenever at least one input is 1: OR.\n\nVerified output: {out}","{letter}. {out}",
+  opts=["OR","XOR","NOR","AND"])
+Q(G,1,"short","For a 3-input AND gate, in how many of the 8 input rows is the output 1?",
+  "n=col(lambda a,b,c:a&b&c,3).count(\"1\")","n","AND needs all three inputs to be 1: only row 111. So {n} row.","{n} row (111)")
+Q(G,2,"truth-table","Complete the truth table for Y = A′·B + A·B′ and name the gate that does the same job.",
+  "f=lambda a,b:((1-a)&b)|(a&(1-b)); assert eq(f,lambda a,b:a^b,2); out=col(f,2)","out","Y = 1 for rows 01 and 10 (inputs differ).\n\n{table}\n\nVerified output: {out}","Output column {out}: this is XOR (A ⊕ B)",
+  tt=(2,["A","B"],[("Y","f")]))
+Q(G,2,"truth-table","Complete the truth table of Y = (A + B)′ · C. List Y for rows 000 to 111.",
+  "f=lambda a,b,c:(1-(a|b))&c; out=col(f,3)","out","(A + B)′ is 1 only when A = B = 0; then AND with C.\n\n{table}\n\nVerified output: {out}","Y column: {out}",
+  tt=(3,["A","B","C"],[("Y","f")]))
+Q(G,2,"short","Use De Morgan's law to rewrite (A·B′)′ without a bar over a group.",
+  "f=lambda a,b:1-(a&(1-b)); g=lambda a,b:(1-a)|b; out=col(f,2) if eq(f,g,2) else \"MISMATCH\"","out","Break the bar and change the sign: (A·B′)′ = A′ + (B′)′ = A′ + B.\nBoth sides give the same column.\n\nVerified output: {out}","A′ + B")
+Q(G,2,"calc","An OR gate is built only from NAND gates: NOT A and NOT B (each a NAND with its inputs tied together) feed a third NAND. How many NAND gates is that, and does it behave as OR?",
+  "NOT=lambda a:nd(a,a); f=lambda a,b:nd(NOT(a),NOT(b)); assert eq(f,lambda a,b:a|b,2); n=3; out=col(f,2)","n, out","(A′·B′)′ = A + B by De Morgan. Gates: 1 + 1 + 1 = {n}. Output column {out} matches OR (0111).\n\nVerified output: {n} {out}","{n} NAND gates")
+Q(G,2,"mc","Which expression is equal to (A·B·C)′ ?",
+  "f=lambda a,b,c:1-(a&b&c); "+pick("lambda a,b,c:(1-a)|(1-b)|(1-c),lambda a,b,c:(1-a)&(1-b)&(1-c),lambda a,b,c:a|b|c,lambda a,b,c:1-(a|b|c)",3),
+  "out","De Morgan: break the bar, change AND to OR, and invert each variable.\n\nVerified output: {out}","{letter}. A′ + B′ + C′",
+  opts=["A′ + B′ + C′","A′·B′·C′","A + B + C","(A + B + C)′"])
+Q(G,2,"truth-table","Complete the truth table for Y = AB + BC + AC and describe in words when Y is 1.",
+  "f=lambda a,b,c:(a&b)|(b&c)|(a&c); out=col(f,3)","out","Y is 1 when at least two of the three inputs are 1 (a majority).\n\n{table}\n\nVerified output: {out}","Y column: {out}; at least two inputs are 1",
+  tt=(3,["A","B","C"],[("Y","f")]))
+Q(G,2,"mc","An OR gate has an inversion bubble on each of its two inputs and another on its output, so it computes (A′ + B′)′. Which single gate does this equal?",
+  "f=lambda a,b:1-((1-a)|(1-b)); "+pick("lambda a,b:a&b,lambda a,b:a|b,lambda a,b:1-(a&b),lambda a,b:a^b",2),
+  "out","(A′ + B′)′ = A″·B″ = A·B by De Morgan: it is an AND gate.\n\nVerified output: {out}","{letter}. AND",
+  opts=["AND","OR","NAND","XOR"])
+Q(G,2,"truth-table","Show that Y = (A + B)·(A·B)′ is the XOR function by listing its output for rows 00, 01, 10, 11.",
+  "f=lambda a,b:(a|b)&(1-(a&b)); assert eq(f,lambda a,b:a^b,2); out=col(f,2)","out","(A + B) says at least one is 1; (AB)′ says not both. Together: exactly one.\n\n{table}\n\nVerified output: {out}","{out} (XOR)",
+  tt=(2,["A","B"],[("Y","f")]))
+Q(G,2,"calc","A 7408 chip has four 2-input AND gates plus power pins. Counting each gate's two inputs and one output, plus Vcc and GND, how many pins does the chip have?",
+  "n=4*3+2","n","Each gate uses 3 pins: 4 × 3 = 12. Add Vcc (pin 14) and GND (pin 7): 12 + 2 = {n}. It is a 14-pin DIP.","{n} pins")
+Q(G,2,"mc","An AND gate has an inversion bubble on each input but none on its output, so it computes A′·B′. Which standard gate is that?",
+  "f=lambda a,b:(1-a)&(1-b); "+pick("lambda a,b:1-(a|b),lambda a,b:1-(a&b),lambda a,b:a|b,lambda a,b:1-(a^b)",2),
+  "out","A′·B′ = (A + B)′ by De Morgan: NOR.\n\nVerified output: {out}","{letter}. NOR",
+  opts=["NOR","NAND","OR","XNOR"])
+Q(G,2,"truth-table","Give the output column for the 3-input XOR Y = A ⊕ B ⊕ C (rows 000 to 111) and say how many rows have Y = 1.",
+  "f=lambda a,b,c:a^b^c; out=col(f,3); n=out.count(\"1\")","out, n","XOR of three inputs is 1 when an odd number of inputs are 1.\n\n{table}\n\nVerified output: {out} {n}","{out}; {n} of 8 rows have Y = 1",
+  tt=(3,["A","B","C"],[("Y","f")]))
+Q(G,2,"calc","A half adder adds two bits (Sum = A ⊕ B, Carry = A·B). What are Sum and Carry for A = 1, B = 1? Write them as \"sum carry\".",
+  "s=1^1; c=1&1; out=f\"{s} {c}\"","s, c","1 + 1 = 10 in binary: sum 0, carry 1.\n\nVerified output: {out}","Sum = {s}, Carry = {c}")
+Q(G,2,"calc","A full adder adds A, B and a carry-in. For A = 1, B = 1, C_in = 1, find Sum = A⊕B⊕C_in and C_out = A·B + C_in·(A⊕B). Write them as \"sum carry\".",
+  "a=b=cin=1; s=a^b^cin; c=(a&b)|(cin&(a^b)); out=f\"{s} {c}\"","s, c","1 + 1 + 1 = 11 in binary: sum 1, carry 1. Formulas: Sum = 1⊕1⊕1 = 1; C_out = 1 + 1·0 = 1.\n\nVerified output: {out}","Sum = {s}, C_out = {c}")
+Q(G,2,"short","Simplify A·B + A·B′ using Boolean algebra, and confirm with the output column.",
+  "f=lambda a,b:(a&b)|(a&(1-b)); g=lambda a,b:a; out=col(f,2) if eq(f,g,2) else \"MISMATCH\"","out","A·B + A·B′ = A·(B + B′) = A·1 = A. Column over rows 00, 01, 10, 11 is the same as A.\n\nVerified output: {out}","A")
+Q(G,2,"calc","A 2:1 multiplexer has output Y = S′·I0 + S·I1. If S = 1, I0 = 1 and I1 = 0, what is Y?",
+  "S=1; I0=1; I1=0; out=str(((1-S)&I0)|(S&I1))","out","S′ = 0, so the first term is 0. Second term S·I1 = 1·0 = 0. Y = 0. (S = 1 selects I1.)\n\nVerified output: {out}","Y = {out}")
+Q(G,3,"truth-table","Complete the truth table for Y = (A ⊕ B)·C′ + A·B·C.",
+  "f=lambda a,b,c:((a^b)&(1-c))|(a&b&c); out=col(f,3)","out","Evaluate each term row by row.\n\n{table}\n\nVerified output: {out}","Y column: {out}",
+  tt=(3,["A","B","C"],[("Y","f")]))
+Q(G,3,"short","Simplify A′B′ + A′B + AB′ to a single NAND of A and B.",
+  "f=lambda a,b:((1-a)&(1-b))|((1-a)&b)|(a&(1-b)); g=lambda a,b:1-(a&b); out=col(f,2) if eq(f,g,2) else \"MISMATCH\"","out","A′B′ + A′B = A′(B′ + B) = A′. Then A′ + AB′ = A′ + B′ (absorption 2). A′ + B′ = (AB)′ by De Morgan: a NAND.\n\nVerified output: {out}","(A·B)′, a single NAND")
+Q(G,3,"calc","Build XOR from NAND gates only using N = (AB)′, then Y = ((A·N)′·(B·N)′)′. How many NAND gates are needed, and does it match XOR?",
+  "N=lambda a,b:nd(a,b); f=lambda a,b:nd(nd(a,N(a,b)),nd(b,N(a,b))); assert eq(f,lambda a,b:a^b,2); n=4; out=col(f,2)","n, out","Gates: N, (A·N)′, (B·N)′, and the final NAND = {n}. Column {out} equals XOR (0110).\n\nVerified output: {n} {out}","{n} NAND gates")
+Q(G,3,"calc","A 3-input circuit outputs 1 when exactly two of its inputs are 1. In sum-of-products form, how many AND terms (minterms) does the expression have?",
+  "f=lambda a,b,c:(a+b+c==2); out=col(f,3); n=out.count(\"1\")","n, out","Rows with exactly two 1s: 011, 101, 110. So there are {n} terms: A′BC + AB′C + ABC′.\n\nVerified output: {n} {out}","{n} terms")
+Q(G,3,"calc","A 3-bit ripple-carry adder (three full adders) adds A = 101₂ and B = 011₂. Give the result as carry-out followed by the three sum bits.",
+  "fa=lambda a,b,c:(a^b^c,(a&b)|(c&(a^b))); s0,c1=fa(1,1,0); s1,c2=fa(0,1,c1); s2,c3=fa(1,0,c2); out=f\"{c3}{s2}{s1}{s0}\"","out","Bit 0: 1+1 = 0 carry 1. Bit 1: 0+1+1 = 0 carry 1. Bit 2: 1+0+1 = 0 carry 1. Carry-out 1. Result 1000₂ = 8 (5 + 3).\n\nVerified output: {out}","{out} (carry-out 1, sum 000)")
+Q(G,3,"short","Simplify (A′ + B)′ · (A + B′)′ to a single constant (0 or 1).",
+  "f=lambda a,b:(1-((1-a)|b))&(1-(a|(1-b))); out=col(f,2)","out","(A′ + B)′ = A·B′ and (A + B′)′ = A′·B. Their product is A·B′·A′·B = 0 (it needs A = 1 and A = 0). Output column: all zeros.\n\nVerified output: {out}","0")
