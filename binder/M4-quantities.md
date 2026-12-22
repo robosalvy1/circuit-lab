@@ -21,7 +21,7 @@ Think of a circuit like **water in pipes**:
 
 ### Current direction
 - **Conventional current**: + → − through the external circuit (direction a + charge would move). Used in all formulas and diode arrows.
-- **Electron flow**: − → + (opposite). In a copper wire the carriers are **electrons**, so electrons move **opposite** to conventional current (PHI 2026 Q8: "same direction" = **False**).
+- **Electron flow**: − → + (opposite). In a copper wire the carriers are **electrons**, so electrons move **opposite** to conventional current ("same direction" = **False**).
 - Electrons drift slowly (mm/s), but the **signal/field** travels near light speed → the light turns on instantly.
 
 ### Ohm's law
@@ -64,10 +64,10 @@ Some materials let current through easily (copper), others barely (rubber). That
 A = π(5.0×10⁻⁴)² = 7.85×10⁻⁷ m²; R = ρL/A = 1.72×10⁻⁸ × 10.0 / 7.85×10⁻⁷ = **0.22 Ω**.
 
 ### Ex M4-2 · Wire ratio {{check:M4-2}}
-Length ×3, area ×½ → R × 3 ÷ ½ = **6R** (BullSO 2026 Q9). Same wire, diameter doubled → **R/4**.
+Length ×3, area ×½ → R × 3 ÷ ½ = **6R**. Same wire, diameter doubled → **R/4**.
 
 ### Ex M4-3 · Charge and electrons {{check:M4-3}}
-30 mA for 2.0 min: Q = I·t = 0.030 A × 120 s = **3.6 C** (Berkeley 2026 Q20). Number of electrons = 3.6 / 1.602×10⁻¹⁹ = **2.2×10¹⁹**.
+30 mA for 2.0 min: Q = I·t = 0.030 A × 120 s = **3.6 C**. Number of electrons = 3.6 / 1.602×10⁻¹⁹ = **2.2×10¹⁹**.
 
 <div class="src">Sources: OpenStax <i>College Physics 2e</i> §20.1 (current, drift), §20.2 (Ohm's law, ohmic vs non-ohmic), §20.3 Table 20.1 (resistivities; other tables give Cu = 1.68×10⁻⁸); <i>Lessons in Electric Circuits</i> Vol. I ch. 2 & 12 (wire gauge, temperature coefficient).</div>
 
@@ -85,7 +85,7 @@ Length ×3, area ×½ → R × 3 ÷ ½ = **6R** (BullSO 2026 Q9). Same wire, dia
 ### Power = rate of energy use
 - **P = I·V = I²R = V²/R**  (W = J/s)
 - Ratings like "60 W, 120 V" mean: at 120 V it uses 60 W. From that: **I = P/V**, **R = V²/P**.
-- Power **supplied** by a source = ε·I (or V_terminal·I to the circuit). Power **dissipated** in a resistor = I²R (becomes heat/light) — **Joule heating**.
+- **Supplied** by a source = ε·I. **Dissipated** in a resistor = I²R (heat, light).
 - In any circuit: **total power supplied = sum of powers dissipated** (energy conservation).
 
 ### Energy
@@ -101,10 +101,10 @@ Length ×3, area ×½ → R × 3 ÷ ½ = **6R** (BullSO 2026 Q9). Same wire, dia
 :::
 
 ### Ex M4-4 · Bulb from its rating {{check:M4-4}}
-60 W bulb at 120 V: I = P/V = 60/120 = **0.50 A**; R = V²/P = 120²/60 = **240 Ω** (Berkeley 2026 Q22).
+60 W bulb at 120 V: I = P/V = 60/120 = **0.50 A**; R = V²/P = 120²/60 = **240 Ω**.
 
 ### Ex M4-5 · Electricity cost {{check:M4-5}}
-100 W bulb for 24 h at $0.15/kWh: E = 0.100 kW × 24 h = **2.4 kWh**; cost = 2.4 × 0.15 = **$0.36** (PHI 2026 Q7).
+100 W bulb for 24 h at $0.15/kWh: E = 0.100 kW × 24 h = **2.4 kWh**; cost = 2.4 × 0.15 = **$0.36**.
 
 ### Ex M4-6 · Heater {{check:M4-6}}
 1500 W heater on 120 V: I = 1500/120 = **12.5 A**; R = V²/P = **9.6 Ω**. Running 30 min: E = 1500 W × 1800 s = **2.7×10⁶ J** = **0.75 kWh**.
@@ -138,7 +138,7 @@ A charger draws 12 W from the wall and delivers 10 W to the phone: η = 10/12 = 
 | V ×2 (same R) | ×2 | **×4** | P = V²/R |
 | R ×2 (same V) | ÷2 | **÷2** | P = V²/R |
 | I ×2 (same R) | — | **×4** | P = I²R |
-| **V ×2 and R ×½** | ×4 | **×8** | P = V²/R → 2²/(½) (PHI 2026 Q32) |
+| **V ×2 and R ×½** | ×4 | **×8** | P = V²/R → 2²/(½) |
 | V ×½ (same R) | ÷2 | **÷4** | |
 | Time ×2 | — | same P, **energy ×2** | E = Pt |
 | Two identical bulbs in **series** on the same source (vs one bulb) | ÷2 | each **÷4**, total ÷2 | each gets V/2 |

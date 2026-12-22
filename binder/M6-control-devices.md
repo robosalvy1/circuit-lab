@@ -15,7 +15,7 @@ A switch opens or closes a path.
 - **Pole** = number of **separate circuits** the switch controls (independent moving contacts, all moved by one lever).
 - **Throw** = number of **positions/outputs each pole can connect to** (ON positions).
 - **Terminals:** SPST 2 · SPDT 3 · DPST 4 · DPDT 6.
-- **SPDT** = changeover: **COM** (common) connects to one of two outputs. "Switch off red LED and turn on green LED with one push" = **SPDT** (Berkeley 2026 Q24).
+- **SPDT** = changeover: **COM** (common) connects to one of two outputs. "Switch off red LED and turn on green LED with one push" = **SPDT**.
 - **DPDT** = two SPDTs ganged: reverse a motor's direction, **4-way switch** (crossover), switch both wires of a circuit.
 - Some SPDT have a **center-off** position (ON-OFF-ON).
 
@@ -29,7 +29,7 @@ A switch opens or closes a path.
 | Switch | Pole/throw | Typical use |
 |---|---|---|
 | Light switch (single location) | SPST | ON/OFF one lamp |
-| Hallway / stairway "3-way" | **SPDT** (×2) | control a lamp from 2 places (PHI 2026 Q25) |
+| Hallway / stairway "3-way" | **SPDT** (×2) | control a lamp from 2 places |
 | "4-way" (middle locations) | **DPDT** wired as crossover | 3+ locations |
 | DIP switch block | several SPST | logic inputs on a breadboard, settings |
 | Limit / micro switch | SPDT momentary | doors, 3-D printers, safety interlocks |
@@ -66,7 +66,7 @@ A **3-way** setup lets **two switches** control **one light**, like at the top a
 | traveler 1 | traveler 2 | OFF |
 | traveler 2 | traveler 1 | OFF |
 | traveler 2 | traveler 2 | **ON** |
-Write SW position as 0/1: Lamp = **(S1 XNOR S2)**. Flipping **either** switch always changes the lamp — exactly like **XOR/XNOR** (M8). "Either switch toggles the light" (Berkeley 2026 Q25: on only when both connect to the **same traveler**).
+Write SW position as 0/1: Lamp = **(S1 XNOR S2)**. Flipping **either** switch always changes the lamp — exactly like **XOR/XNOR** (M8). "Either switch toggles the light" (on only when both connect to the **same traveler**).
 :::
 
 ### 4-way (3 or more locations)
@@ -119,7 +119,7 @@ Each 4-way (DPDT) is wired between the travelers. Position 1 passes them straigh
 **Will it blow?** Find the current with **I = P ÷ V** and compare it to the rating. Only **more than** the rating trips it.
 :::
 
-### Ex M6-2 · Will the fuse blow? (PHI 2026 Q29) {{check:M6-2}}
+### Ex M6-2 · Will the fuse blow? {{check:M6-2}}
 600 W device on 120 V with a 5 A fuse: I = P/V = 600/120 = **5.0 A** = the rating → **No**, it doesn't blow (fuses blow **above** rating) — but there is no safety margin.
 
 ### Ex M6-3 · Will the breaker trip? {{check:M6-3}}

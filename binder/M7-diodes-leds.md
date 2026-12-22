@@ -42,7 +42,7 @@ Pure (intrinsic) Si is a poor conductor; doping adds free carriers → conducts 
 
 :::cols2
 ### Bias
-- **Forward bias:** anode **higher** than cathode (+ to p). Depletion region **narrows**; once V ≳ **0.6–0.7 V** (Si) current rises steeply. Voltage across a conducting Si diode stays ≈ 0.7 V. (PHI 2026 Q17: anode at a **higher** potential.)
+- **Forward bias:** anode **higher** than cathode (+ to p). Depletion region **narrows**; once V ≳ **0.6–0.7 V** (Si) current rises steeply. Voltage across a conducting Si diode stays ≈ 0.7 V. (anode at a **higher** potential.)
 - **Reverse bias:** cathode higher. Depletion region **widens**; only a tiny **leakage current** (nA–µA) flows → acts like an **open switch**.
 - **Breakdown:** large enough reverse voltage (PIV / V_BR) → sudden large reverse current. Destroys ordinary diodes; **Zener diodes** are designed to work there.
 - The diode is **non-ohmic**: R is not constant (curve, not a line).

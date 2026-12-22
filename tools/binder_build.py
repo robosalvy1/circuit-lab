@@ -826,7 +826,7 @@ def render_pdf(n_pages):
             pages = build(splits, quiet=True)
             _wd(wport, "POST", f"/session/{sid}/url", {"url": f"http://127.0.0.1:{hport}/binder.html?{it}"})
             res = _wd(wport, "POST", f"/session/{sid}/execute/sync",
-                      {"script": "return window.__binderCuts(0.12);", "args": []})["value"]
+                      {"script": "return window.__binderCuts(0.22);", "args": []})["value"]
             if res["bad"]:
                 print("CANNOT AUTO-SPLIT:\n  " + "\n  ".join(res["bad"]))
             if not res["cuts"]:

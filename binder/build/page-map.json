@@ -183,485 +183,470 @@
   {
    "pno": 37,
    "tab": "M2",
-   "title": "Triboelectric series & counting electrons (cont.)"
+   "title": "Coulomb's law & electric field"
   },
   {
    "pno": 38,
    "tab": "M2",
-   "title": "Coulomb's law & electric field"
+   "title": "Coulomb's law: worked examples"
   },
   {
    "pno": 39,
    "tab": "M2",
-   "title": "Coulomb's law: worked examples"
+   "title": "Coulomb's law: worked examples (cont.)"
   },
   {
    "pno": 40,
    "tab": "M2",
-   "title": "Coulomb's law: worked examples (cont.)"
+   "title": "Static electricity: sources, hazards, safety, devices"
   },
   {
    "pno": 41,
    "tab": "M2",
-   "title": "Static electricity: sources, hazards, safety, devices"
+   "title": "Static electricity: sources, hazards, safety, devices (cont.)"
   },
   {
    "pno": 42,
    "tab": "M2",
-   "title": "Static electricity: sources, hazards, safety, devices (cont.)"
-  },
-  {
-   "pno": 43,
-   "tab": "M2",
    "title": "Static electricity: useful devices"
   },
   {
-   "pno": 44,
+   "pno": 43,
    "tab": "M3",
    "title": "DC vs AC comparison, mains, RMS, transmission"
   },
   {
-   "pno": 45,
+   "pno": 44,
    "tab": "M3",
    "title": "DC vs AC comparison, mains, RMS, transmission (cont.)"
   },
   {
-   "pno": 46,
+   "pno": 45,
    "tab": "M3",
    "title": "AC & DC worked examples: RMS, period, transmission"
   },
   {
-   "pno": 47,
+   "pno": 46,
    "tab": "M3",
    "title": "Batteries & DC sources"
   },
   {
-   "pno": 48,
+   "pno": 47,
    "tab": "M3",
    "title": "Batteries & DC sources (cont.)"
   },
   {
-   "pno": 49,
+   "pno": 48,
    "tab": "M3",
    "title": "Battery packs & battery hazards"
   },
   {
-   "pno": 50,
+   "pno": 49,
    "tab": "M3",
    "title": "Electrical hazards & shock safety"
   },
   {
-   "pno": 51,
+   "pno": 50,
    "tab": "M3",
    "title": "Electrical hazards & shock safety (cont.)"
   },
   {
-   "pno": 52,
+   "pno": 51,
    "tab": "M3",
    "title": "House wiring & safety rules"
   },
   {
-   "pno": 53,
+   "pno": 52,
    "tab": "M4",
    "title": "Charge, current, voltage, resistance, resistivity"
   },
   {
-   "pno": 54,
+   "pno": 53,
    "tab": "M4",
    "title": "Resistivity & wire resistance"
   },
   {
-   "pno": 55,
+   "pno": 54,
    "tab": "M4",
    "title": "Resistivity & wire resistance (cont.)"
   },
   {
-   "pno": 56,
+   "pno": 55,
    "tab": "M4",
    "title": "Power, energy, cost, battery capacity"
   },
   {
-   "pno": 57,
+   "pno": 56,
    "tab": "M4",
    "title": "Power, energy, cost, battery capacity (cont.)"
   },
   {
-   "pno": 58,
+   "pno": 57,
    "tab": "M4",
    "title": "Ratio questions & ranking power"
   },
   {
-   "pno": 59,
+   "pno": 58,
    "tab": "M4",
    "title": "Ratio questions & ranking power (cont.)"
   },
   {
-   "pno": 60,
+   "pno": 59,
    "tab": "M5",
    "title": "Schematic symbol chart"
   },
   {
-   "pno": 61,
+   "pno": 60,
    "tab": "M5",
    "title": "Schematic symbol chart (cont.)"
   },
   {
-   "pno": 62,
+   "pno": 61,
    "tab": "M5",
    "title": "Series & parallel rules, dividers"
   },
   {
-   "pno": 63,
+   "pno": 62,
    "tab": "M5",
    "title": "Series & parallel rules, dividers (cont.)"
   },
   {
-   "pno": 64,
+   "pno": 63,
    "tab": "M5",
    "title": "Worked combination circuits (full V, I, P tables)"
   },
   {
-   "pno": 65,
+   "pno": 64,
    "tab": "M5",
    "title": "Worked combination circuits (full V, I, P tables) (cont.)"
   },
   {
-   "pno": 66,
+   "pno": 65,
    "tab": "M5",
    "title": "Equivalent-resistance lookup tables"
   },
   {
-   "pno": 67,
+   "pno": 66,
    "tab": "M5",
    "title": "Resistor colour code, E-series, markings"
   },
   {
-   "pno": 68,
+   "pno": 67,
    "tab": "M5",
    "title": "Resistor colour code, E-series, markings (cont.)"
   },
   {
-   "pno": 69,
+   "pno": 68,
    "tab": "M5",
    "title": "Standard values & resistor markings"
   },
   {
-   "pno": 70,
+   "pno": 69,
    "tab": "M5",
    "title": "Open & short circuits, bulb brightness"
   },
   {
-   "pno": 71,
+   "pno": 70,
    "tab": "M5",
    "title": "Open & short circuits, bulb brightness (cont.)"
   },
   {
-   "pno": 72,
+   "pno": 71,
    "tab": "M5",
    "title": "Internal resistance, meters, Wheatstone bridge"
   },
   {
-   "pno": 73,
+   "pno": 72,
    "tab": "M5",
    "title": "Wheatstone bridge & resistor types"
   },
   {
-   "pno": 74,
+   "pno": 73,
    "tab": "M6",
    "title": "Switch types: poles, throws, NO/NC"
   },
   {
-   "pno": 75,
+   "pno": 74,
    "tab": "M6",
    "title": "Switch types: poles, throws, NO/NC (cont.)"
   },
   {
-   "pno": 76,
+   "pno": 75,
    "tab": "M6",
    "title": "3-way & 4-way switch wiring"
   },
   {
-   "pno": 77,
+   "pno": 76,
    "tab": "M6",
    "title": "3-way & 4-way switch wiring (cont.)"
   },
   {
-   "pno": 78,
+   "pno": 77,
    "tab": "M6",
    "title": "Relays, fuses, breakers, GFCI, AFCI"
   },
   {
-   "pno": 79,
+   "pno": 78,
    "tab": "M6",
    "title": "Relays, fuses, breakers, GFCI, AFCI (cont.)"
   },
   {
-   "pno": 80,
+   "pno": 79,
    "tab": "M6",
    "title": "Fuse & breaker calculations"
   },
   {
-   "pno": 81,
+   "pno": 80,
    "tab": "M7",
    "title": "PN junction physics"
   },
   {
-   "pno": 82,
+   "pno": 81,
    "tab": "M7",
    "title": "Forward & reverse bias, diode models"
   },
   {
-   "pno": 83,
+   "pno": 82,
    "tab": "M7",
    "title": "Diode types, uses & circuit calculations"
   },
   {
-   "pno": 84,
+   "pno": 83,
    "tab": "M7",
    "title": "Diode types, uses & circuit calculations (cont.)"
   },
   {
-   "pno": 85,
+   "pno": 84,
    "tab": "M7",
    "title": "Diode circuit calculations"
   },
   {
-   "pno": 86,
+   "pno": 85,
    "tab": "M7",
    "title": "LEDs: polarity, V_f, resistor"
   },
   {
-   "pno": 87,
+   "pno": 86,
    "tab": "M7",
    "title": "LED resistor table & two-LED circuits"
   },
   {
-   "pno": 88,
+   "pno": 87,
    "tab": "M7",
    "title": "LED resistor table & two-LED circuits (cont.)"
   },
   {
-   "pno": 89,
+   "pno": 88,
    "tab": "M8",
    "title": "Logic gates: symbols & truth tables"
   },
   {
-   "pno": 90,
+   "pno": 89,
    "tab": "M8",
    "title": "Gates in words & notation"
   },
   {
-   "pno": 91,
+   "pno": 90,
    "tab": "M8",
    "title": "Boolean algebra laws & De Morgan"
   },
   {
-   "pno": 92,
+   "pno": 91,
    "tab": "M8",
    "title": "De Morgan, bubble pushing & simplifying"
   },
   {
-   "pno": 93,
+   "pno": 92,
    "tab": "M8",
    "title": "Universal gates: NAND-only and NOR-only"
   },
   {
-   "pno": 94,
+   "pno": 93,
    "tab": "M8",
    "title": "NAND-only & NOR-only wiring (tested)"
   },
   {
-   "pno": 95,
+   "pno": 94,
    "tab": "M8",
    "title": "Truth table → expression → circuit (SOP, POS, K-map)"
   },
   {
-   "pno": 96,
+   "pno": 95,
    "tab": "M8",
    "title": "Karnaugh maps & logic word problems"
   },
   {
-   "pno": 97,
+   "pno": 96,
    "tab": "M8",
    "title": "Adders: half, full, ripple-carry"
   },
   {
-   "pno": 98,
+   "pno": 97,
    "tab": "M8",
    "title": "Adders: half, full, ripple-carry (cont.)"
   },
   {
-   "pno": 99,
+   "pno": 98,
    "tab": "M8",
    "title": "Multiplexers, decoders, encoders, comparators"
   },
   {
-   "pno": 100,
+   "pno": 99,
    "tab": "M8",
    "title": "Multiplexers, decoders, encoders, comparators (cont.)"
   },
   {
-   "pno": 101,
+   "pno": 100,
    "tab": "M8",
    "title": "Binary 0–255 table"
   },
   {
-   "pno": 102,
+   "pno": 101,
    "tab": "M8",
    "title": "Binary: conversion & addition"
   },
   {
-   "pno": 103,
+   "pno": 102,
    "tab": "M8",
    "title": "Binary: conversion & addition (cont.)"
   },
   {
-   "pno": 104,
+   "pno": 103,
    "tab": "M9",
    "title": "KVL & KCL: rules, signs, procedure"
   },
   {
+   "pno": 104,
+   "tab": "M9",
+   "title": "KVL & KCL: rules, signs, procedure (cont.)"
+  },
+  {
    "pno": 105,
-   "tab": "M9",
-   "title": "KVL & KCL: rules, signs, procedure (cont.)"
-  },
-  {
-   "pno": 106,
-   "tab": "M9",
-   "title": "KVL & KCL: rules, signs, procedure (cont.)"
-  },
-  {
-   "pno": 107,
    "tab": "M9",
    "title": "Two-source circuit solved three ways"
   },
   {
-   "pno": 108,
+   "pno": 106,
    "tab": "M9",
    "title": "Two-source circuit solved three ways (cont.)"
   },
   {
-   "pno": 109,
+   "pno": 107,
    "tab": "M10",
    "title": "Multimeter how-to"
   },
   {
-   "pno": 110,
+   "pno": 108,
    "tab": "M10",
    "title": "Meter readings, ranges & your meter"
   },
   {
-   "pno": 111,
+   "pno": 109,
    "tab": "M10",
    "title": "Meter readings, ranges & your meter (cont.)"
   },
   {
-   "pno": 112,
+   "pno": 110,
    "tab": "M10",
    "title": "Breadboard internal wiring"
   },
   {
-   "pno": 113,
+   "pno": 111,
    "tab": "M10",
    "title": "Breadboard internal wiring (cont.)"
   },
   {
-   "pno": 114,
+   "pno": 112,
    "tab": "M10",
    "title": "Breadboard faults"
   },
   {
-   "pno": 115,
+   "pno": 113,
    "tab": "M10",
    "title": "7400-series logic IC pinouts"
   },
   {
-   "pno": 116,
+   "pno": 114,
    "tab": "M10",
    "title": "7400-series logic IC pinouts (cont.)"
   },
   {
-   "pno": 117,
+   "pno": 115,
    "tab": "LAB",
    "title": "LAB 1 · Mystery resistor (voltage only)"
   },
   {
-   "pno": 118,
+   "pno": 116,
    "tab": "LAB",
    "title": "LAB 1 · Mystery resistor (voltage only) (cont.)"
   },
   {
-   "pno": 119,
+   "pno": 117,
    "tab": "LAB",
    "title": "LAB 2 · Power supplied to a circuit"
   },
   {
-   "pno": 120,
+   "pno": 118,
    "tab": "LAB",
    "title": "LAB 2 · Power supplied to a circuit (cont.)"
   },
   {
-   "pno": 121,
+   "pno": 119,
    "tab": "LAB",
    "title": "LAB 3 · Two LEDs equally bright"
   },
   {
-   "pno": 122,
+   "pno": 120,
    "tab": "LAB",
    "title": "LAB 3 · Two LEDs equally bright (cont.)"
   },
   {
-   "pno": 123,
-   "tab": "LAB",
-   "title": "LAB 3 · Two LEDs equally bright (cont.)"
-  },
-  {
-   "pno": 124,
+   "pno": 121,
    "tab": "LAB",
    "title": "LAB 4 · USB charger label & charge time"
   },
   {
-   "pno": 125,
+   "pno": 122,
    "tab": "LAB",
    "title": "LAB 4 · USB charger label & charge time (cont.)"
   },
   {
-   "pno": 126,
+   "pno": 123,
    "tab": "LAB",
    "title": "LAB 5 · Logic circuit from a truth table"
   },
   {
-   "pno": 127,
+   "pno": 124,
    "tab": "LAB",
    "title": "LAB 5b · Name any 2-input truth table"
   },
   {
-   "pno": 128,
+   "pno": 125,
    "tab": "LAB",
    "title": "LAB 6 · Troubleshoot a faulty circuit"
   },
   {
-   "pno": 129,
+   "pno": 126,
    "tab": "LAB",
    "title": "LAB 6 · Troubleshoot a faulty circuit (cont.)"
   },
   {
-   "pno": 130,
+   "pno": 127,
    "tab": "LAB",
    "title": "LAB 7 · 3-way switch with SPDT switches"
   },
   {
-   "pno": 131,
+   "pno": 128,
    "tab": "LAB",
    "title": "LAB 7 · 3-way switch with SPDT switches (cont.)"
   },
   {
-   "pno": 132,
+   "pno": 129,
    "tab": "LAB",
    "title": "LAB 8 · Build a specified equivalent resistance"
   },
   {
-   "pno": 133,
+   "pno": 130,
    "tab": "LAB",
    "title": "LAB 8 · Build a specified equivalent resistance (cont.)"
   }

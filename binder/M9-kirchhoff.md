@@ -11,10 +11,10 @@ Two rules that are really just common sense:
 
 :::cols2
 ### KCL — current law (junction/node rule)
-**Σ I_in = Σ I_out** at every node. Based on **conservation of charge** (PHI 2026 Q31, Berkeley Q17).
+**Σ I_in = Σ I_out** at every node. Based on **conservation of charge**.
 
 ### KVL — voltage law (loop rule)
-**Σ ΔV = 0** around any closed loop: rises = drops. Based on **conservation of energy** (Berkeley Q18).
+**Σ ΔV = 0** around any closed loop: rises = drops. Based on **conservation of energy**.
 
 ### Signs when walking a loop
 | Walk across… | ΔV |
@@ -38,7 +38,7 @@ One current per window (both clockwise). A resistor shared by two meshes carries
 Ground the bottom node (0 V). Call the top node V. KCL: Σ (V_source − V)/R = V/R_load … → **one** equation in V.
 :::
 
-### Ex M9-1 · KCL (Berkeley 2026 Q19) {{check:M9-1}}
+### Ex M9-1 · KCL {{check:M9-1}}
 Two wires carry current into a node, one with 4 A; one wire carries 7 A out. 4 + I = 7 → **I = 3 A** in.
 
 ### Ex M9-2 · One loop, opposing batteries {{check:M9-2}}

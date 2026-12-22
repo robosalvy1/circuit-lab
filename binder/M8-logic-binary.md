@@ -35,7 +35,7 @@ The **"output is 1 when…"** column is the fastest way to remember each gate. T
 ### Gates in words (fastest way to remember)
 | Gate | Output is 1 when… | IC |
 |---|---|---|
-| **AND** | **all** inputs are 1 (PHI 2026 Q23) | 7408 |
+| **AND** | **all** inputs are 1 | 7408 |
 | **OR** | **at least one** input is 1 | 7432 |
 | **NOT** | input is 0 (inverts) | 7404 |
 | **NAND** | **not all** inputs are 1 (any 0) | 7400 |

@@ -68,7 +68,9 @@ A breadboard has **hidden metal strips** inside.
 ### Rules
 - Each **column of 5 holes** (a–e, and separately f–j) is **one node**. Parts must go in **different columns** or they are shorted.
 - The **center channel** separates a–e from f–j. **DIP ICs straddle it** so each pin gets its own column.
-- **Power rails** (long rows at top/bottom, red +, blue −) run along the board; **often split in the middle** on full-size (830-point) boards → bridge with a jumper or ask the ES (**R-II.b**: you may ask about internal wiring). Top and bottom rails are **not** connected to each other.
+- **Power rails** = the long rows at top and bottom (red +, blue −).
+  - Often **split in the middle** on full-size boards → bridge with a jumper, or **ask the ES** (R-II.b allows it).
+  - Top and bottom rails are **not** connected to each other.
 - A resistor lying **along** one column is shorted (both legs in the same node).
 - Columns are **numbered**, rows **lettered**: "C12" = row c, column 12.
 

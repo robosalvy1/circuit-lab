@@ -14,11 +14,11 @@
 | Direction | **one way** only (+ → − in the external circuit, conventional) | **reverses** periodically (back and forth) |
 | Voltage vs time | flat line (ideally constant) | wave (sine), + and − halves |
 | Label symbol | **⎓** (solid line over dashed), "DC", "VDC" | **~**, "AC", "VAC", "Hz" |
-| **Sources** | **batteries**, **solar cells**, fuel cells, thermocouples, DC generators, **rectified** AC (power adapters, USB 5 V) | **generators/alternators** in power plants (spinning turbines: steam, hydro, wind), **inverters** (DC → AC, e.g. solar panels, UPS) |
-| **Uses** | electronics, phones, laptops, **logic ICs**, cars (12 V), LEDs, electroplating, flashlights, HVDC links, data centers | **power grid**, homes, wall outlets, motors, heaters, lighting |
+| **Sources** | **batteries**, **solar cells**, fuel cells, **rectified** AC (USB chargers) | **generators** in power plants (turbines), **inverters** (DC → AC) |
+| **Uses** | **electronics**, phones, **logic ICs**, cars (12 V), LEDs, flashlights | **power grid**, homes, wall outlets, motors, heaters, lighting |
 | Why chosen | stable for electronics; stores in batteries | voltage easily **stepped up/down** (transformers) for efficient long-distance transmission |
 | Convert | **AC → DC: rectifier** (diodes, M7) + filter/regulator | **DC → AC: inverter** |
-| Shock | single contraction (may throw you off) | **60 Hz → muscles lock ("can't let go")** and **ventricular fibrillation** is more likely → **more dangerous** at same voltage |
+| Shock | single contraction (may throw you off) | **more dangerous**: 60 Hz locks muscles (**"can't let go"**), causes **fibrillation** |
 
 :::cols2
 ### Mains facts
@@ -44,8 +44,8 @@ Same power P = V·I → higher V means **lower I** → line loss **P_loss = I²R
 
 ### Ex M3-1 · RMS, peak, period {{check:M3-1}}
 - US outlet: V_peak = √2 × 120 V = **170 V** (169.7). Europe: √2 × 230 V = **325 V**.
-- DC voltage giving the same power as a sine wave with **100 V peak**: V_rms = 100/√2 = **70.7 V** (BullSO 2026 Q22).
-- 20 Hz: T = 1/20 = 0.050 s, so 10 cycles take **0.50 s** (Berkeley 2026 Q21). 60 Hz: T = **16.7 ms**.
+- DC voltage giving the same power as a sine wave with **100 V peak**: V_rms = 100/√2 = **70.7 V**.
+- 20 Hz: T = 1/20 = 0.050 s, so 10 cycles take **0.50 s**. 60 Hz: T = **16.7 ms**.
 
 ### Ex M3-2 · Transmission loss {{check:M3-2}}
 Send 100 kW through lines with total R = 2.0 Ω.

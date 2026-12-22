@@ -12,7 +12,6 @@
   37
  ],
  "HO-hands-on.md::LAB 3 · Two LEDs equally bright": [
-  29,
   32
  ],
  "HO-hands-on.md::LAB 4 · USB charger label & charge time": [
@@ -56,16 +55,13 @@
   29
  ],
  "M2-static.md::Charge basics, charging methods, triboelectric series": [
-  26
+  19
  ],
  "M2-static.md::Coulomb's law: worked examples": [
   19
  ],
  "M2-static.md::Static electricity: sources, hazards, safety, devices": [
   17
- ],
- "M2-static.md::Triboelectric series & counting electrons": [
-  23
  ],
  "M3-ac-dc.md::Batteries & DC sources": [
   26
@@ -77,7 +73,7 @@
   24
  ],
  "M4-quantities.md::Power, energy, cost, battery capacity": [
-  34
+  37
  ],
  "M4-quantities.md::Ratio questions & ranking power": [
   26
@@ -89,7 +85,7 @@
   31
  ],
  "M5-dc-circuits.md::Resistor colour code, E-series, markings": [
-  19
+  18
  ],
  "M5-dc-circuits.md::Schematic symbol chart": [
   11
@@ -125,8 +121,7 @@
   32
  ],
  "M9-kirchhoff.md::KVL & KCL: rules, signs, procedure": [
-  39,
-  42
+  39
  ],
  "M9-kirchhoff.md::Two-source circuit solved three ways": [
   37

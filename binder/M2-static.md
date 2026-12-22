@@ -62,7 +62,7 @@ When you rub two different materials, one **steals electrons** from the other. T
 | **Balloon on hair** | hair | balloon |
 | **Shoes on wool carpet** | carpet (wool) | you (rubber soles) → shock at doorknob |
 
-⚠️ **Kept on purpose:** rankings in the middle depend on humidity, pressure and surface condition (AlphaLab notes metals can even reverse), so published lists disagree there; the **ends** (skin/fur/glass +, Teflon/PVC −) and the classic pairs above agree everywhere. On a test, use the series the test gives. Berkeley 2026 Q3 style: "electrons move from yarn to plastic" → yarn **+**, plastic **−** (**triboelectric effect**).
+⚠️ The **middle** of the list differs between sources (humidity, surface); the **ends** always agree. **Use the series the test gives.** Example: "electrons move from yarn to plastic" → yarn **+**, plastic **−** (**triboelectric effect**).
 
 ### Ex M2-1 · Counting electrons {{check:M2-1}}
 A balloon gains 5.0×10¹² electrons. Q = n·e = 5.0×10¹² × 1.602×10⁻¹⁹ C = **−8.0×10⁻⁷ C** (= −0.80 µC; negative because electrons were gained).
@@ -106,7 +106,7 @@ Two charges push or pull on each other with a force.
 - Uniform field between oppositely charged parallel plates: parallel, equally spaced lines (+ plate → − plate).
 
 ### Finding direction (quadrant trick)
-Field at point P from charge Q: draw the line from Q to P. **+Q → arrow points away from Q** (continuing past P). **−Q → arrow points back toward Q.** Berkeley 2026 Q7: negative charge at origin, field in quadrant II points toward origin = **right and down**.
+Field at point P from charge Q: draw the line from Q to P. **+Q → arrow points away from Q** (continuing past P). **−Q → arrow points back toward Q.** Example: negative charge at origin, field in quadrant II points toward origin = **right and down**.
 :::
 
 <!-- page: Coulomb's law: worked examples | rule: R3.c.ii, R3.e.ii | index: superposition of forces; net force, charges in a line; net force, charges at right angles -->
@@ -117,7 +117,7 @@ For several charges, find **each push or pull on its own**, then add them. Same 
 
 ### Ex M2-2 · Two charges {{check:M2-2}}
 q₁ = +6.0 µC and q₂ = −7.0 µC are 0.50 m apart.
-F = 8.99×10⁹ × (6.0×10⁻⁶)(7.0×10⁻⁶) / 0.50² = **1.51 N**, **attractive** (opposite signs). With k = 9×10⁹ → **1.512 N** (BullSO 2026 Q11 lists "−1.512, attractive").
+F = 8.99×10⁹ × (6.0×10⁻⁶)(7.0×10⁻⁶) / 0.50² = **1.51 N**, **attractive** (opposite signs). With k = 9×10⁹ → **1.512 N**.
 
 ### Ex M2-3 · Ratio {{check:M2-3}}
 q₁ doubles and r triples: F_new = F × 2 / 3² = **(2/9) F**. If F was 18 N → **4.0 N**.
@@ -157,7 +157,7 @@ Static builds up when charge has nowhere to go, like in dry air or on insulators
 | Hazard | Why |
 |---|---|
 | **ESD damage to electronics** | chips can be damaged by discharges far too small to feel |
-| **Fire/explosion** | spark ignites **fuel vapor** (gas stations, refueling), **dust** (grain elevators, flour mills, coal mines), solvents, hospital gases |
+| **Fire/explosion** | spark ignites **fuel vapor** (gas pumps), **dust** (grain elevators, flour mills), solvents |
 | **Shock** | startle → falls; usually not harmful itself |
 | **Lightning** | burns, cardiac arrest, fires, equipment damage |
 | Nuisance | cling, dust attraction, paper jams |
@@ -180,7 +180,7 @@ The same pushing and pulling is **useful** too: printers, copiers, paint sprayer
 
 :::cols2
 ### Useful devices (application level)
-- **Van de Graaff generator:** moving **belt** carries charge to a metal **dome** → very high voltage (100 kV+) but **tiny charge/current** → shock not dangerous (Berkeley 2026 Q16: "low current").
+- **Van de Graaff generator:** moving **belt** carries charge to a metal **dome** → very high voltage (100 kV+) but **tiny charge/current** → shock not dangerous ("low current").
 - **Faraday cage / shielding:** charge sits on the outside of a closed conductor → **E = 0 inside**. Cars (metal shell) protect from lightning; microwave oven screen; elevator loses phone signal.
 - **Photocopier / laser printer:** light discharges parts of a **charged photoconductive drum** → toner (charged powder) sticks to the charged image → transferred to paper → fused by heat.
 - **Electrostatic precipitator:** charges smoke particles, collects them on plates (smokestacks).

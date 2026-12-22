@@ -110,7 +110,7 @@ LED brightness depends on **current**. Put both LEDs **in a line (series)**. Wit
 
 ### Traps
 - Reversed LED (no light). No resistor → burnt LED.
-- Different colours: the same current gives **equal current**, but the eye is most sensitive to green-yellow light (CIE photopic curve peaks at 555 nm), so green can *look* brighter at the same current — state "equal current = equal brightness for identical LEDs".
+- **Different colours:** green can **look** brighter at the same current (eyes are most sensitive to green-yellow, 555 nm). Write: "equal current = equal brightness for **identical** LEDs".
 :::
 
 ### Worked example {{check:LAB-3}}
@@ -334,7 +334,7 @@ A puzzle: combine resistors to hit a target.
 Measuring with the battery still connected; leaving a resistor unused when told "use all"; two leads in one column (shorted); tolerance (±5 % parts can't hit a target exactly).
 :::
 
-### Worked example (Berkeley 2026 lab) {{check:LAB-8}}
+### Worked example {{check:LAB-8}}
 Given 100 Ω, 200 Ω, 50 Ω, 50 Ω; target **100 Ω**, use all four, at least one parallel and one series part.
 - 100 + 50 + 50 = **200 Ω** (series) → in **parallel with 200 Ω**: 200 ‖ 200 = **100 Ω** ✔.
 - Other targets from the same set: 50 ‖ 50 = **25 Ω**; 100 ‖ 200 = **66.7 Ω**; 100 + 50 ‖ 50 = **125 Ω**; all in series = **400 Ω**; all in parallel = **18.2 Ω**.

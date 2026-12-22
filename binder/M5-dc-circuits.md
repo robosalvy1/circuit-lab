@@ -11,10 +11,10 @@ A **schematic** is a map of a circuit drawn with symbols instead of pictures. Li
 {{gen:svg_symbols}}
 
 ### Reading schematics
-- A **dot** = wires are **connected** (junction/node). Wires that **cross without a dot** are **not** connected (PHI 2026 Q26). Some drawings use a little "hop" for a crossing.
+- Some drawings show a crossing (not connected) as a little **hop**.
 - **Cell vs battery:** one long/short pair = 1 cell; several = battery. **Long plate = +**.
 - All points joined by plain wire are the **same node** (same voltage). Redraw the circuit by **colouring each node** to spot series/parallel.
-- Arrow **through** a resistor = **variable** (rheostat). Arrow **pointing at** the resistor body = **potentiometer** wiper (3 terminals) (PHI 2026 Q21).
+- Arrow **through** a resistor = **variable** (rheostat). Arrow **pointing at** the resistor body = **potentiometer** wiper (3 terminals).
 - **Diode arrow** = direction of conventional current; bar = **cathode**. LED arrows point **out** (emits light), photodiode arrows point **in**.
 - US resistor = **zigzag**; IEC/European = **rectangle**. Lamp = circle with **X** (or loop).
 
@@ -38,7 +38,7 @@ A **schematic** is a map of a circuit drawn with symbols instead of pictures. Li
 | 2 resistors | R₁ + R₂ | **R₁R₂/(R₁ + R₂)** |
 | n equal R | **n·R** | **R/n** |
 | Bigger R gets | **more voltage, more power** | **less current, less power** |
-| One part breaks open | **everything stops** (old holiday lights, PHI Q22) | others keep working (house outlets) |
+| One part breaks open | **everything stops** (old holiday lights) | others keep working (house outlets) |
 | Add another resistor | R_eq ↑, I ↓ | R_eq ↓, total I ↑ |
 
 :::cols2
@@ -60,7 +60,7 @@ Check: I₁R₁ = I₂R₂ (same V).
 5. **Check:** voltages around each loop add to V_s (KVL); currents into each node = currents out (KCL); ΣP = V_s·I_total.
 
 ### Ex M5-1 · Divider {{check:M5-1}}
-1.0 kΩ and 4.0 kΩ in series on 15 V (PHI 2026 Q6): I = 15/5000 = **3.0 mA**; V(4 kΩ) = 15 × 4.0/5.0 = **12 V**; V(1 kΩ) = **3.0 V**.
+1.0 kΩ and 4.0 kΩ in series on 15 V: I = 15/5000 = **3.0 mA**; V(4 kΩ) = 15 × 4.0/5.0 = **12 V**; V(1 kΩ) = **3.0 V**.
 
 ### Ex M5-2 · Parallel {{check:M5-2}}
 220 Ω ‖ 330 Ω on 6.0 V: R_eq = 220·330/550 = **132 Ω**; I_total = 6.0/132 = **45 mA**; I₂₂₀ = 6.0/220 = **27 mA**, I₃₃₀ = 6.0/330 = **18 mA** (27 + 18 = 45 ✔).
@@ -82,7 +82,7 @@ Big circuits are just small series and parallel pieces.
 **Check:** the voltages around any loop add up to the battery.
 :::
 
-### Ex M5-4 · Series + parallel (PHI 2026 Q1–3) {{check:M5-4}}
+### Ex M5-4 · Series + parallel {{check:M5-4}}
 ```
   +12 V ──[ A 4 Ω ]──┬──[ B 6 Ω ]──┬── back to −
                      └──[ C 3 Ω ]──┘
@@ -111,7 +111,7 @@ Big circuits are just small series and parallel pieces.
 | P | **0.36 W** | **0.18 W** | **0.135 W** | **0.045 W** | **0.72 W** |
 Checks: KVL 6.0 + 6.0 = 12 ✔ and 6.0 + 4.5 + 1.5 = 12 ✔; KCL 30 + 30 = 60 mA ✔; ΣP = 12 V × 0.060 A = 0.72 W ✔.
 
-### Ex M5-6 · Smallest / largest R from a set (Berkeley 2026 Q27) {{check:M5-6}}
+### Ex M5-6 · Smallest / largest R from a set {{check:M5-6}}
 Resistors 1, 2, 3, 4, 5 Ω; use exactly 3. **Minimum** = the 3 smallest all in **parallel**: 1 ‖ 2 ‖ 3 = 6/11 = **0.55 Ω**. **Maximum** = the 3 largest in **series**: 3 + 4 + 5 = **12 Ω**.
 
 ### Ex M5-7 · Find the unknown {{check:M5-7}}
@@ -158,7 +158,6 @@ The stripes are a **number code**. Each colour is a digit: black 0, brown 1, red
 - Hold the **tolerance band (gold/silver, often spaced apart) on the RIGHT**. Read left → right.
 - **4-band:** digit, digit, **multiplier**, tolerance.
 - **5-band:** digit, digit, digit, **multiplier**, tolerance (precision, usually brown ±1 %).
-- 6-band = 5-band + temperature coefficient band.
 - R = (digits) × 10^(multiplier). Gold multiplier ×0.1, silver ×0.01.
 - **Mnemonic** (0→9): **B**ig **B**rown **R**abbits **O**ften **Y**ield **G**reat **B**ig **V**ocal **G**roans **W**hen **G**ingerly **S**lapped (… gold, silver).
 - **Confirm with the ohmmeter** in the hands-on (power off, out of circuit).
@@ -207,7 +206,7 @@ E12 is what kits contain (10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82 Ω and 
 - A near-**0 Ω** path → **≈ 0 V** across it, and the parts it bypasses get **no current** (go dark).
 - Total R drops → **current rises** → heat, fire, blown fuse, dead/hot battery.
 - Short across the **source** = I_sc = ε/r → **dangerous** (battery fire).
-- Meter: ohmmeter reads **~0 Ω** (e.g. 0.1 Ω → shorted, PHI 2026 Q24); continuity **beeps**.
+- Meter: ohmmeter reads **~0 Ω** (e.g. 0.1 Ω → shorted); continuity **beeps**.
 - An **ammeter connected across a source** is a short → blows the meter fuse.
 
 ### Brightness reasoning
@@ -245,7 +244,7 @@ Real source = ideal EMF **ε** + series **r**.
 - More load current → lower terminal voltage. Dead batteries have high r.
 - Short-circuit current **I_sc = ε / r**.
 
-### Ex M5-10 · Internal resistance (PHI 2026 Q4) {{check:M5-10}}
+### Ex M5-10 · Internal resistance {{check:M5-10}}
 ε = 9.0 V; with a 10 Ω load, V_t = 8.5 V. I = 8.5/10 = **0.85 A**; r = (9.0 − 8.5)/0.85 = **0.59 Ω**.
 
 ### Meters
@@ -255,7 +254,7 @@ Real source = ideal EMF **ε** + series **r**.
 | **Ammeter** | **0** (very low) | **series** (break the circuit) | in parallel/across a source → **short**, blows meter fuse |
 | **Ohmmeter** | — | across part, **power OFF**, part isolated | live circuit → wrong reading or damage |
 
-**Loading:** a voltmeter with low resistance in parallel with a big resistor **lowers** that resistance → reads **lower** than the true voltage (PHI 2026 Q27).
+**Loading:** a voltmeter with low resistance in parallel with a big resistor **lowers** that resistance → reads **lower** than the true voltage.
 :::
 
 ### Ex M5-11 · Voltmeter loading {{check:M5-11}}
@@ -285,9 +284,8 @@ Galvanometer G reads **0** when **R1/R2 = R3/Rx** → **Rx = R2·R3/R1**. Balanc
 | **Thermistor** (NTC) | R **drops** as temp rises (PTC: rises) | thermometers |
 | **LDR / photoresistor** | R **drops** in light | night lights |
 | **Varistor (MOV)** | R drops at high V | surge protectors |
-| Fusible resistor | opens on overload | protection |
 
-**Passive** parts (resistor, capacitor, inductor) can't amplify; **active** parts (transistor, op-amp, ICs) need power to control/amplify. **Diodes:** textbooks disagree, but SO tests treat them as **not passive** (semiconductor) — BullSO 2026 Q7 key: transistor **and** diode are the non-passive parts.
+**Passive** parts (resistor, capacitor, inductor) can't amplify; **active** parts (transistor, op-amp, ICs) need power to control/amplify. **Diodes:** textbooks disagree, but SO answer keys count them as **not passive** (semiconductor).
 :::
 
 <div class="src">Sources: OpenStax <i>College Physics 2e</i> §21.2 (EMF, internal resistance), §21.4 (voltmeters, ammeters), §21.5 (null measurements, Wheatstone bridge); <i>Lessons in Electric Circuits</i> Vol. I ch. 8.</div>
