@@ -21,7 +21,7 @@ A 12 V battery is connected across a 48 Ω resistor. What current flows?
 
 I = V / R = 12 V / 48 Ω = 0.25 A.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); V=12; R=48; I=V/R; print(I)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); V=12; R=48; I=V/R; print(I)'`
 </details>
 
 ### UNI-0002
@@ -43,7 +43,7 @@ A resistor has 9.0 V across it and carries 0.30 A. What is its resistance?
 
 R = V / I = 9.0 V / 0.30 A = 30 Ω.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); V=9.0; I=0.30; R=V/I; print(R)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); V=9.0; I=0.30; R=V/I; print(R)'`
 </details>
 
 ### UNI-0003
@@ -65,7 +65,7 @@ A current of 25 mA flows through a 200 Ω resistor. What voltage is across the r
 
 Convert 25 mA = 0.025 A. V = I·R = 0.025 A × 200 Ω = 5 V.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); I=0.025; R=200; V=I*R; print(V)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); I=0.025; R=200; V=I*R; print(V)'`
 </details>
 
 ### UNI-0004
@@ -87,7 +87,7 @@ A steady current of 2.0 A flows for 30 s. How much charge passes a point in the 
 
 Q = I·t = 2.0 A × 30 s = 60 C.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); I=2.0; t=30; Q=I*t; print(Q)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); I=2.0; t=30; Q=I*t; print(Q)'`
 </details>
 
 ### UNI-0005
@@ -109,7 +109,7 @@ A 12 V battery drives 0.50 A through a lamp. What power does the lamp use?
 
 P = I·V = 0.50 A × 12 V = 6 W.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); V=12; I=0.50; P=V*I; print(P)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); V=12; I=0.50; P=V*I; print(P)'`
 </details>
 
 ### UNI-0006
@@ -131,7 +131,7 @@ A 20 Ω resistor has 10 V across it. What power does it dissipate?
 
 P = V²/R = (10 V)² / 20 Ω = 100 / 20 = 5 W.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); V=10; R=20; P=V**2/R; print(P)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); V=10; R=20; P=V**2/R; print(P)'`
 </details>
 
 ### UNI-0007
@@ -153,7 +153,7 @@ A 60 W lamp is left on for 5.0 hours. How many kilowatt-hours of energy does it 
 
 Convert 60 W = 0.060 kW. E = P·t = 0.060 kW × 5.0 h = 0.3 kWh.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); P=60; t=5.0; E=P/1000*t; print(E)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); P=60; t=5.0; E=P/1000*t; print(E)'`
 </details>
 
 ### UNI-0008
@@ -180,7 +180,7 @@ D. no change
 
 Ohm's law: I = V/R, and R is fixed, so I is proportional to V. Doubling V doubles I (factor 2).
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); k=6.0/3.0; print(k)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); k=6.0/3.0; print(k)'`
 </details>
 
 ### UNI-0009
@@ -230,7 +230,7 @@ A 1500 W heater runs for 4.0 h. Electricity costs $0.12 per kWh. What is the cos
 
 E = P·t = 1.5 kW × 4.0 h = 6 kWh. Cost = 6 kWh × $0.12 = $0.72.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); E=1.5*4.0; cost=E*0.12; print(E, cost)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); E=1.5*4.0; cost=E*0.12; print(E, cost)'`
 </details>
 
 ### UNI-0011
@@ -252,7 +252,7 @@ A lamp is rated 40 W at 120 V. What is its resistance when it is working normall
 
 R = V²/P = (120 V)² / 40 W = 14400 / 40 = 360 Ω.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); R=120**2/40; print(R)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); R=120**2/40; print(R)'`
 </details>
 
 ### UNI-0012
@@ -274,7 +274,7 @@ A toaster is rated 1800 W at 120 V. What current does it draw?
 
 I = P / V = 1800 W / 120 V = 15 A.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); I=1800/120; print(I)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); I=1800/120; print(I)'`
 </details>
 
 ### UNI-0013
@@ -296,7 +296,7 @@ Wire B is made of the same metal as wire A, but is 4 times as long and has twice
 
 R = ρL/A. L ×4 makes R ×4; A ×2 makes R ÷2. Net factor = 4/2 = 2.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); k=4/2; print(k)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); k=4/2; print(k)'`
 </details>
 
 ### UNI-0014
@@ -318,7 +318,7 @@ Wire B has the same length and metal as wire A, but its diameter is 3 times as l
 
 Area is proportional to diameter squared, so area ×9. R = ρL/A is divided by 9.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); k=3**2; print(k)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); k=3**2; print(k)'`
 </details>
 
 ### UNI-0015
@@ -340,7 +340,7 @@ A battery is marked 2500 mAh at 3.6 V. How much energy does it store, in watt-ho
 
 2500 mAh = 2.5 Ah. E = V × Ah = 3.6 V × 2.5 Ah = 9 Wh.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); Ah=2.5; E=3.6*Ah; print(E)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); Ah=2.5; E=3.6*Ah; print(E)'`
 </details>
 
 ### UNI-0016
@@ -362,7 +362,7 @@ A 2400 mAh battery powers a gadget that draws a steady 80 mA. How long will it r
 
 Runtime = capacity / current = 2400 mAh / 80 mA = 30 h.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); t=2400/80; print(t)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); t=2400/80; print(t)'`
 </details>
 
 ### UNI-0017
@@ -384,7 +384,7 @@ A motor draws 50 W of electrical power and delivers 35 W of mechanical power. Wh
 
 Efficiency = P_out / P_in = 35 / 50 = 0.70 = 70 %. Lost power = 50 − 35 = 15 W.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); eff=35/50*100; loss=50-35; print(eff, loss)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); eff=35/50*100; loss=50-35; print(eff, loss)'`
 </details>
 
 ### UNI-0018
@@ -406,7 +406,7 @@ Three resistors of 3.0 Ω, 6.0 Ω and 12 Ω are each connected, one at a time, a
 
 With the same V, use P = V²/R, so the smallest resistance gets the most power. 3.0 Ω: 144/3 = 48 W; 6.0 Ω: 144/6 = 24 W; 12 Ω: 144/12 = 12 W.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); P3=12**2/3; P6=12**2/6; P12=12**2/12; print(P3, P6, P12)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); P3=12**2/3; P6=12**2/6; P12=12**2/12; print(P3, P6, P12)'`
 </details>
 
 ### UNI-0019
@@ -428,7 +428,7 @@ A resistor dissipates 8.0 W. The voltage across it is cut in half (resistance un
 
 P = V²/R, so halving V divides P by 2² = 4. New P = 8.0 / 4 = 2 W.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); P=8.0/2**2; print(P)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); P=8.0/2**2; print(P)'`
 </details>
 
 ### UNI-0020
@@ -450,7 +450,7 @@ A resistor dissipates 4.0 W. The current through it is tripled (resistance uncha
 
 P = I²R, so tripling I multiplies P by 3² = 9. New P = 4.0 × 9 = 36 W.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); P=4.0*3**2; print(P)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); P=4.0*3**2; print(P)'`
 </details>
 
 ### UNI-0021
@@ -472,7 +472,7 @@ A 1200 W microwave oven runs for 90 s. How many joules of energy does it use?
 
 E = P·t = 1200 W × 90 s = 108000 J.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); E=1200*90; print(E)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); E=1200*90; print(E)'`
 </details>
 
 ### UNI-0022
@@ -499,7 +499,7 @@ D. 1800
 
 E = 0.50 × 3 600 000 J = 1800000 J.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); E=0.50*3600000; print(E)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); E=0.50*3600000; print(E)'`
 </details>
 
 ### UNI-0023
@@ -521,7 +521,7 @@ On a graph of current (vertical) against voltage (horizontal) for a resistor, th
 
 For an ohmic resistor, R = V / I = 6.0 / 0.20 = 30 Ω. (The slope of this graph is 1/R.)
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); R=6.0/0.20; print(R)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); R=6.0/0.20; print(R)'`
 </details>
 
 ### UNI-0024
@@ -543,7 +543,7 @@ A current of 40 mA flows for 5.0 minutes. How much charge flows?
 
 Convert: 40 mA = 0.040 A, 5.0 min = 300 s. Q = I·t = 0.040 × 300 = 12 C.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); I=0.040; t=5.0*60; Q=I*t; print(Q)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); I=0.040; t=5.0*60; Q=I*t; print(Q)'`
 </details>
 
 ### UNI-0025
@@ -565,7 +565,7 @@ An old 60 W bulb is replaced by an 8 W LED. Each is on 5.0 h a day for 30 days. 
 
 Power saved = 60 − 8 = 52 W = 0.052 kW. Energy saved = 0.052 kW × (5.0 h × 30) = 7.8 kWh. Money saved = 7.8 × $0.15 = $1.17.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); dE=(60-8)/1000*5.0*30; s=dE*0.15; print(dE, s)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); dE=(60-8)/1000*5.0*30; s=dE*0.15; print(dE, s)'`
 </details>
 
 ### UNI-0026
@@ -587,7 +587,7 @@ A resistor is rated 0.25 W and has resistance 100 Ω. What is the largest curren
 
 P = I²R, so I = √(P/R) = √(0.25/100) = √0.0025 = 0.05 A. Then V = I·R = 0.05 × 100 = 5 V.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); I=(0.25/100)**0.5; V=I*100; print(I, V)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); I=(0.25/100)**0.5; V=I*100; print(I, V)'`
 </details>
 
 ### UNI-0027
@@ -609,7 +609,7 @@ A 3.7 V, 3000 mAh battery powers a 5.0 W device through a converter that is 85 %
 
 Stored energy = V × Ah = 3.7 × 3.0 = 11.1 Wh. Usable = 11.1 × 0.85 = 9.435 Wh. Time = Wh / W = 9.435 / 5.0 = 1.887 h (about 1.89 h).
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); E=3.7*3.0; usable=E*0.85; t=usable/5.0; print(E, usable, t)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); E=3.7*3.0; usable=E*0.85; t=usable/5.0; print(E, usable, t)'`
 </details>
 
 ### UNI-0028
@@ -631,7 +631,7 @@ A resistor has voltage V across it and resistance R. Then the voltage is doubled
 
 P = V²/R. V ×2 gives ×4; R ×½ gives ×2 more. Total ×8. New P = 3.0 × 8 = 24 W.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); P=3.0*2**2/0.5; print(P)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); P=3.0*2**2/0.5; print(P)'`
 </details>
 
 ### UNI-0029
@@ -653,7 +653,7 @@ A 1500 W heater is made for 120 V. Its resistance does not change. What power do
 
 R = V²/P = 14400/1500 = 9.6 Ω. At 60 V: P = V²/R = 3600/9.6 = 375 W. (Half the voltage gives a quarter of the power: 1500/4 = 375.)
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); R=120**2/1500; P=60**2/R; print(R, P)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); R=120**2/1500; P=60**2/R; print(R, P)'`
 </details>
 
 ### UNI-0030
@@ -675,5 +675,5 @@ A power bank stores 5000 mAh at 3.7 V. Charging it from the wall uses its full s
 
 One charge = 3.7 V × 5.0 Ah = 18.5 Wh = 0.0185 kWh. 100 charges = 0.0185 × 100 = 1.85 kWh. Cost = 1.85 × $0.15 = $0.28.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); E=3.7*5.0/1000; cost=100*E*0.15; print(E, cost)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); E=3.7*5.0/1000; cost=100*E*0.15; print(E, cost)'`
 </details>

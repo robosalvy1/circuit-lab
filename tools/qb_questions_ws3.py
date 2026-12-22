@@ -236,3 +236,47 @@ Q(G,3,"calc","A 3-bit ripple-carry adder (three full adders) adds A = 101₂ and
   "fa=lambda a,b,c:(a^b^c,(a&b)|(c&(a^b))); s0,c1=fa(1,1,0); s1,c2=fa(0,1,c1); s2,c3=fa(1,0,c2); out=f\"{c3}{s2}{s1}{s0}\"","out","Bit 0: 1+1 = 0 carry 1. Bit 1: 0+1+1 = 0 carry 1. Bit 2: 1+0+1 = 0 carry 1. Carry-out 1. Result 1000₂ = 8 (5 + 3).\n\nVerified output: {out}","{out} (carry-out 1, sum 000)")
 Q(G,3,"short","Simplify (A′ + B)′ · (A + B′)′ to a single constant (0 or 1).",
   "f=lambda a,b:(1-((1-a)|b))&(1-(a|(1-b))); out=col(f,2)","out","(A′ + B)′ = A·B′ and (A + B′)′ = A′·B. Their product is A·B′·A′·B = 0 (it needs A = 1 and A = 0). Output column: all zeros.\n\nVerified output: {out}","0")
+
+# ---------------------------------------------------------------- BIN (M8, binary)
+B = bank("BIN", "M8", "R3.e.iii")
+Q(B,1,"calc","Convert 1010₂ to decimal.",
+  "n=int(\"1010\",2)","n","Place values 8, 4, 2, 1: 1×8 + 0×4 + 1×2 + 0×1 = {n}.","{n}")
+Q(B,1,"short","Write the decimal number 7 in binary.",
+  "out=bin(7)[2:]","out","7 = 4 + 2 + 1, so the bits at 4, 2 and 1 are all 1: {out}₂.\n\nVerified output: {out}","{out}₂")
+Q(B,1,"calc","What is the largest decimal number that fits in 5 bits?",
+  "n=2**5-1","n","n bits hold 0 to 2ⁿ − 1. For 5 bits: 32 − 1 = {n}. (11111₂ = 16+8+4+2+1.)","{n}")
+Q(B,1,"short","What is 1₂ + 1₂ in binary?",
+  "out=bin(1+1)[2:]","out","1 + 1 = 2, which is 10 in binary (write 0, carry 1).\n\nVerified output: {out}","{out}₂")
+Q(B,1,"calc","What is the largest decimal number a single byte (8 bits) can hold?",
+  "n=2**8-1","n","2⁸ − 1 = 256 − 1 = {n}.","{n}")
+Q(B,1,"short","Write the decimal number 16 in binary.",
+  "out=bin(16)[2:]","out","16 is a single place value (16 = 2⁴): a 1 followed by four zeros.\n\nVerified output: {out}","{out}₂")
+Q(B,2,"calc","Convert 101101₂ to decimal.",
+  "n=int(\"101101\",2)","n","Place values 32, 16, 8, 4, 2, 1: 32 + 0 + 8 + 4 + 0 + 1 = {n}.","{n}")
+Q(B,2,"short","Convert the decimal number 100 to binary.",
+  "out=bin(100)[2:]","out","100 = 64 + 32 + 4. Place values 64,32,16,8,4,2,1 give 1,1,0,0,1,0,0.\n\nVerified output: {out}","{out}₂")
+Q(B,2,"short","Add 0110₂ + 0101₂ (6 + 5). Give the 4-bit answer.",
+  "out=f\"{6+5:04b}\"","out","Right to left: 0+1 = 1; 1+0 = 1; 1+1 = 0 carry 1; 0+0+carry = 1. Result 1011₂ = 11.\n\nVerified output: {out}","{out}₂ (= 11)")
+Q(B,2,"short","Add 1101₂ + 0111₂. Give the answer in binary (it needs 5 bits).",
+  "out=bin(0b1101+0b0111)[2:]; dec=13+7","out, dec","Bit 0: 1+1 = 0 carry 1. Bit 1: 0+1+1 = 0 carry 1. Bit 2: 1+1+1 = 1 carry 1. Bit 3: 1+0+1 = 0 carry 1. Final carry becomes bit 4. {out}₂ = {dec} (13 + 7).\n\nVerified output: {out} {dec}","{out}₂")
+Q(B,2,"short","Convert the decimal number 200 to binary.",
+  "out=bin(200)[2:]","out","200 = 128 + 64 + 8. Bits for 128,64,32,16,8,4,2,1 = 1,1,0,0,1,0,0,0.\n\nVerified output: {out}","{out}₂")
+Q(B,2,"calc","How many bits are needed to write the decimal number 100 in binary?",
+  "n=(100).bit_length()","n","2⁶ = 64 is too small (6 bits reach 63); 2⁷ = 128 > 100, so 7 bits (1100100₂).","{n} bits")
+Q(B,2,"short","Add the three numbers 101₂ + 110₂ + 011₂ (5 + 6 + 3) and write the sum in binary.",
+  "out=bin(5+6+3)[2:]","out","5 + 6 = 11 = 1011₂; 1011₂ + 011₂ = 11 + 3 = 14 = 1110₂.\n\nVerified output: {out}","{out}₂ (= 14)")
+Q(B,2,"short","A 4-bit adder adds 1001₂ + 1000₂ (9 + 8). What 4 bits does it output, and does overflow occur? Give the 4 bits.",
+  "full=9+8; out=f\"{full%16:04b}\"","full, out","9 + 8 = 17 = 10001₂ needs 5 bits. A 4-bit adder keeps the low 4 bits {out} and shows carry-out = 1, which means overflow (17 > 15).\n\nVerified output: {full} {out}","{out}₂ with overflow")
+Q(B,2,"mc","Which of these is the largest: 1011₂, 1101₂, 0111₂, 1001₂ ?",
+  "vals=[0b1101,0b1011,0b0111,0b1001]; out=f\"{max(vals):04b}\"","out","Convert: 1101 = 13, 1011 = 11, 0111 = 7, 1001 = 9. The largest is 13.\n\nVerified output: {out}","{letter}. {out}₂",
+  opts=["1101₂","1011₂","0111₂","1001₂"])
+Q(B,2,"short","What is 11111111₂ + 1₂ in binary?",
+  "out=bin(255+1)[2:]","out","255 + 1 = 256. Every bit carries: a 1 followed by eight zeros (needs 9 bits; overflow in a byte).\n\nVerified output: {out}","{out}₂ (= 256)")
+Q(B,3,"short","Add 11011011₂ + 00101101₂ (219 + 45). Give the full answer in binary and say what an 8-bit register would hold.",
+  "full=219+45; out=f\"{full:b} {full%256:08b}\"","full, out","219 + 45 = {full}, which is more than 255. Full result: {out}. The first number has 9 bits; an 8-bit register keeps only the last 8 bits (the second number) and overflows.\n\nVerified output: {full} {out}","100001000₂ (9 bits); the 8-bit register holds 00001000₂")
+Q(B,3,"calc","How many bits are needed to count up to 1000, and what is the largest number that many bits can hold?",
+  "n=(1000).bit_length(); m=2**n-1","n, m","2⁹ = 512 is too small; 2¹⁰ = 1024 > 1000, so {n} bits. Largest value = 2¹⁰ − 1 = {m}.","{n} bits; largest {m}")
+Q(B,3,"calc","How many different values can 5 bits represent, and what is 11111₂ + 1₂ in binary?",
+  "n=2**5; out=bin(31+1)[2:]","n, out","5 bits give 2⁵ = {n} values (0 to 31). 31 + 1 = 32 = {out}₂ needs 6 bits, so it overflows in 5 bits.\n\nVerified output: {n} {out}","{n} values; {out}₂")
+Q(B,3,"calc","Write the decimal number 1000 in binary and count how many 1 bits it contains.",
+  "out=bin(1000)[2:]; ones=out.count(\"1\")","out, ones","1000 = 512 + 256 + 128 + 64 + 32 + 8. Binary {out}₂, which has {ones} ones.\n\nVerified output: {out} {ones}","{out}₂ with {ones} ones")

@@ -21,7 +21,7 @@ Resistors of 100 Ω, 150 Ω and 250 Ω are connected in series. What is the tota
 
 Series resistances add: 100 + 150 + 250 = 500 Ω.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); R=100+150+250; print(R)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); R=100+150+250; print(R)'`
 </details>
 
 ### DCC-0002
@@ -43,7 +43,7 @@ Two 60 Ω resistors are connected in parallel. What is the equivalent resistance
 
 Product over sum: (60 × 60)/(60 + 60) = 3600/120 = 30 Ω. (Two equal resistors: half of one.)
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); R=60*60/(60+60); print(R)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); R=60*60/(60+60); print(R)'`
 </details>
 
 ### DCC-0003
@@ -65,7 +65,7 @@ A 6.0 Ω resistor and a 3.0 Ω resistor are in parallel. What is the equivalent 
 
 Product over sum: (6.0 × 3.0)/(6.0 + 3.0) = 18/9.0 = 2 Ω (smaller than 3.0 Ω, as it must be).
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); R=6.0*3.0/(6.0+3.0); print(R)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); R=6.0*3.0/(6.0+3.0); print(R)'`
 </details>
 
 ### DCC-0004
@@ -87,7 +87,7 @@ A 12 V battery is connected across a 4.0 Ω and an 8.0 Ω resistor in series. Wh
 
 R_eq = 4.0 + 8.0 = 12 Ω. I = V / R_eq = 12 / 12 = 1 A.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); R=4.0+8.0; I=12/R; print(R, I)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); R=4.0+8.0; I=12/R; print(R, I)'`
 </details>
 
 ### DCC-0005
@@ -109,7 +109,7 @@ A 9.0 V battery is connected across three resistors in parallel. One of them is 
 
 In parallel every branch has the full 9.0 V. I = V/R = 9.0/18 = 0.5 A.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); I=9.0/18; print(I)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); I=9.0/18; print(I)'`
 </details>
 
 ### DCC-0006
@@ -131,7 +131,7 @@ Five identical 100 Ω resistors are connected in parallel. What is the equivalen
 
 n equal resistors in parallel: R/n = 100/5 = 20 Ω.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); R=100/5; print(R)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); R=100/5; print(R)'`
 </details>
 
 ### DCC-0007
@@ -153,7 +153,7 @@ A 10 V source is connected across a 1.0 kΩ resistor in series with a 4.0 kΩ re
 
 Voltage divider: V = 10 × 4.0/(1.0 + 4.0) = 10 × 0.80 = 8 V.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); V=10*4.0/(1.0+4.0); print(V)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); V=10*4.0/(1.0+4.0); print(V)'`
 </details>
 
 ### DCC-0008
@@ -180,7 +180,7 @@ D. 12
 
 Parallel R_eq must be smaller than the smallest resistor (10 Ω), and product over sum gives 400/50 = 8 Ω.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); R=10*40/(10+40); print(R)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); R=10*40/(10+40); print(R)'`
 </details>
 
 ### DCC-0009
@@ -202,7 +202,7 @@ A current of 2.0 A flows through a 5.0 Ω resistor. What power does it dissipate
 
 P = I²R = (2.0)² × 5.0 = 4.0 × 5.0 = 20 W.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); P=2.0**2*5.0; print(P)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); P=2.0**2*5.0; print(P)'`
 </details>
 
 ### DCC-0010
@@ -224,7 +224,7 @@ A 12 V battery is connected across two resistors in parallel, 6.0 Ω and 12 Ω (
 
 R_eq = (6.0 × 12)/(18) = 4 Ω. P = V²/R_eq = 144/4 = 36 W.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); R=par(6.0,12); P=12**2/R; print(R, P)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); R=par(6.0,12); P=12**2/R; print(R, P)'`
 </details>
 
 ### DCC-0011
@@ -246,7 +246,7 @@ A 12 V battery, a lamp and a switch are in one loop. The switch is open. What vo
 
 With the switch open there is no current, so there is no voltage drop across the lamp; the full battery voltage appears across the gap: 12 V.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); V=12; print(V)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); V=12; print(V)'`
 </details>
 
 ### DCC-0012
@@ -268,7 +268,7 @@ A 6.0 Ω resistor in series with a 12 Ω resistor are connected to a 9.0 V batte
 
 Voltage divider: 9.0 × 12/(6.0 + 12) = 9.0 × 12/18 = 6 V.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); V=9.0*12/(6.0+12); print(V)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); V=9.0*12/(6.0+12); print(V)'`
 </details>
 
 ### DCC-0013
@@ -290,7 +290,7 @@ Resistors of 10 Ω, 20 Ω and 30 Ω are in series across 18 V. What is the volta
 
 R_eq = 60 Ω; I = 18/60 = 0.3 A; V = I·R = 0.3 × 20 = 6 V.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); I=18/(10+20+30); V=I*20; print(I, V)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); I=18/(10+20+30); V=I*20; print(I, V)'`
 </details>
 
 ### DCC-0014
@@ -312,7 +312,7 @@ Resistors of 12 Ω, 6.0 Ω and 4.0 Ω are connected in parallel. What is the equ
 
 1/R = 1/12 + 1/6.0 + 1/4.0 = (1 + 2 + 3)/12 = 6/12 = 1/2, so R = 2 Ω.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); R=par(12,6.0,4.0); print(R)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); R=par(12,6.0,4.0); print(R)'`
 </details>
 
 ### DCC-0015
@@ -334,7 +334,7 @@ A total current of 3.0 A flows into a parallel pair, 20 Ω and 30 Ω. How much o
 
 Current divider: the OTHER resistor goes on top. I = 3.0 × 30/(20 + 30) = 1.8 A. (The rest, 1.2 A, takes the 30 Ω path.)
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); I=3.0*30/(20+30); print(I)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); I=3.0*30/(20+30); print(I)'`
 </details>
 
 ### DCC-0016
@@ -356,7 +356,7 @@ A 32 V battery has R1 = 8.0 Ω in series with a parallel pair R2 = 12 Ω and R3 
 
 R2 and R3 connect between the same two nodes, so they are parallel: (12 × 24)/36 = 8 Ω. That group is in series with R1: R_eq = 8.0 + 8 = 16 Ω. I = 32/16 = 2 A.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); Rp=par(12,24); Re=8.0+Rp; I=32/Re; print(Rp, Re, I)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); Rp=par(12,24); Re=8.0+Rp; I=32/Re; print(Rp, Re, I)'`
 </details>
 
 ### DCC-0017
@@ -378,7 +378,7 @@ In the same circuit (32 V, R1 = 8.0 Ω in series with R2 = 12 Ω ‖ R3 = 24 Ω)
 
 I_total = 2 A. Drop across R1 = 2 × 8.0 = 16 V, so the parallel group has 32 − 16 = 16 V. I3 = 16/24 = 0.667 A.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); Rp=par(12,24); I=32/(8.0+Rp); Vp=32-I*8.0; I3=Vp/24; print(I, Vp, I3)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); Rp=par(12,24); I=32/(8.0+Rp); Vp=32-I*8.0; I3=Vp/24; print(I, Vp, I3)'`
 </details>
 
 ### DCC-0018
@@ -400,7 +400,7 @@ A 15 V source feeds R1 = 5.0 Ω in series with this group: R2 = 20 Ω in paralle
 
 R3 and R4 are in one branch (series): 20 Ω. That branch is parallel with R2: 20 ‖ 20 = 10 Ω. R_eq = 5.0 + 10 = 15 Ω; I = 15/15 = 1 A. Group voltage = 15 − 1.0×5.0 = 10 V. The R3-R4 branch carries 10/20 = 0.5 A, and the same current flows through R4.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); Rb=10+10; Rp=par(20,Rb); Re=5.0+Rp; I=15/Re; Vp=15-I*5.0; I4=Vp/Rb; print(Rb, Rp, Re, I, Vp, I4)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); Rb=10+10; Rp=par(20,Rb); Re=5.0+Rp; I=15/Re; Vp=15-I*5.0; I4=Vp/Rb; print(Rb, Rp, Re, I, Vp, I4)'`
 </details>
 
 ### DCC-0019
@@ -422,7 +422,7 @@ What is the equivalent resistance of a 1.2 kΩ and a 4.0 kΩ resistor in paralle
 
 Product over sum: (1200 × 4000)/(5200) = 923 Ω (smaller than 1200 Ω).
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); R=par(1200,4000); print(R)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); R=par(1200,4000); print(R)'`
 </details>
 
 ### DCC-0020
@@ -444,7 +444,7 @@ Two 10 Ω resistors in parallel are connected in series with a 15 Ω resistor ac
 
 Parallel pair: 10 ‖ 10 = 5 Ω. R_eq = 5 + 15 = 20 Ω. I = 12/20 = 0.6 A. V(15 Ω) = 0.6 × 15 = 9 V.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); Rp=par(10,10); Re=Rp+15; I=12/Re; V=I*15; print(Rp, Re, I, V)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); Rp=par(10,10); Re=Rp+15; I=12/Re; V=I*15; print(Rp, Re, I, V)'`
 </details>
 
 ### DCC-0021
@@ -466,7 +466,7 @@ Two bulbs, 6.0 Ω and 12 Ω, are in SERIES across a 9.0 V battery. What is the p
 
 I = 9.0/18 = 0.5 A in both. P = I²R: 6.0 Ω bulb 1.5 W, 12 Ω bulb 3 W. In series the larger resistor is brighter.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); I=9.0/(6.0+12); P6=I**2*6.0; P12=I**2*12; print(I, P6, P12)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); I=9.0/(6.0+12); P6=I**2*6.0; P12=I**2*12; print(I, P6, P12)'`
 </details>
 
 ### DCC-0022
@@ -488,7 +488,7 @@ The same 6.0 Ω and 12 Ω bulbs are now in PARALLEL across 9.0 V. How many times
 
 Each bulb has 9.0 V. P = V²/R: 6.0 Ω: 13.5 W; 12 Ω: 6.75 W. Ratio = 2. In parallel the smaller resistor is brighter.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); P6=9.0**2/6.0; P12=9.0**2/12; k=P6/P12; print(P6, P12, k)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); P6=9.0**2/6.0; P12=9.0**2/12; k=P6/P12; print(P6, P12, k)'`
 </details>
 
 ### DCC-0023
@@ -510,7 +510,7 @@ A 12 V battery drives R1 = 4.0 Ω in series with R2 = 8.0 Ω. A wire is then con
 
 Before: 12/12 = 1 A. The wire bypasses R2 (0 V across it), so only R1 is left: I = 12/4.0 = 3 A.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); I0=12/(4.0+8.0); I=12/4.0; print(I0, I)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); I0=12/(4.0+8.0); I=12/4.0; print(I0, I)'`
 </details>
 
 ### DCC-0024
@@ -532,7 +532,7 @@ Four 1.5 V cells are connected in series and attached to a 12 Ω resistor. What 
 
 Cells in series add: 4 × 1.5 = 6 V. I = V/R = 6/12 = 0.5 A.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); V=4*1.5; I=V/12; print(V, I)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); V=4*1.5; I=V/12; print(V, I)'`
 </details>
 
 ### DCC-0025
@@ -554,7 +554,7 @@ A battery has EMF 9.0 V and internal resistance 0.50 Ω. It is connected to a 4.
 
 The internal resistance is in series with the load: R_total = 4.5 Ω; I = 9.0/4.5 = 2 A. V_terminal = EMF − I·r = 9.0 − 2.0 × 0.50 = 8 V.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); I=9.0/(4.0+0.50); Vt=9.0-I*0.50; print(I, Vt)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); I=9.0/(4.0+0.50); Vt=9.0-I*0.50; print(I, Vt)'`
 </details>
 
 ### DCC-0026
@@ -576,7 +576,7 @@ A 24 V source feeds a 30 Ω resistor in series with a 10 Ω resistor. A voltmete
 
 Voltage divider: 24 × 10/40 = 6 V. (Voltmeters go in parallel with the part, and an ideal one does not change the current.)
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); V=24*10/(30+10); print(V)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); V=24*10/(30+10); print(V)'`
 </details>
 
 ### DCC-0027
@@ -598,7 +598,7 @@ Four identical 60 Ω resistors are connected as two series pairs, and the two pa
 
 Each series pair is 120 Ω; two equal branches in parallel give half: 60 Ω.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); Rs=60+60; R=par(Rs,Rs); print(Rs, R)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); Rs=60+60; R=par(Rs,Rs); print(Rs, R)'`
 </details>
 
 ### DCC-0028
@@ -620,7 +620,7 @@ A 20 Ω resistor is connected in parallel with an unknown resistor R_x, and the 
 
 1/R_x = 1/12 − 1/20 = (5 − 3)/60 = 2/60, so R_x = 30 Ω. Check: 20 ‖ 30 = 12 Ω.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); Rx=1/(1/12-1/20); chk=par(20,Rx); print(Rx, chk)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); Rx=1/(1/12-1/20); chk=par(20,Rx); print(Rx, chk)'`
 </details>
 
 ### DCC-0029
@@ -642,7 +642,7 @@ You need 3.0 V from a 12 V supply using a voltage divider. The bottom resistor i
 
 V_out = 12 × R_bot/(R_top + R_bot) = 3.0, so (R_top + 1.0)/1.0 = 12/3.0 = 4, R_top = 3 kΩ.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); Rtop=1.0*(12-3.0)/3.0; print(Rtop)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); Rtop=1.0*(12-3.0)/3.0; print(Rtop)'`
 </details>
 
 ### DCC-0030
@@ -664,7 +664,7 @@ A 12 V battery drives a 6.0 Ω and a 6.0 Ω resistor in series. A third resistor
 
 Before: 12/12 = 1 A. After: R_eq = 24 Ω; I = 12/24 = 0.5 A. Adding a series resistor always lowers the current.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); I0=12/12; I=12/(6.0+6.0+12); print(I0, I)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); I0=12/12; I=12/(6.0+6.0+12); print(I0, I)'`
 </details>
 
 ### DCC-0031
@@ -686,7 +686,7 @@ A 12 V battery is connected across a 6.0 Ω resistor. A 12 Ω resistor is then a
 
 Before: 2 A. The 6.0 Ω branch still has 12 V and keeps its 2.0 A; the new 12 Ω branch adds 12/12 = 1.0 A. Total = 3 A. Adding a parallel branch always raises the total current.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); I0=12/6.0; I=12/6.0+12/12; print(I0, I)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); I0=12/6.0; I=12/6.0+12/12; print(I0, I)'`
 </details>
 
 ### DCC-0032
@@ -708,7 +708,7 @@ Two 1.0 kΩ resistors are in series across a 12 V supply. What power does EACH r
 
 I = 12/2000 = 0.006 A (6.0 mA). P = I²R = (0.0060)² × 1000 = 0.036 W = 36 mW.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); I=12/2000; P=I**2*1000*1000; print(I, P)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); I=12/2000; P=I**2*1000*1000; print(I, P)'`
 </details>
 
 ### DCC-0033
@@ -730,7 +730,7 @@ A 9.0 V battery feeds a bridge network. R1 (100 Ω) from the + terminal to node 
 
 Balanced check: 100/200 = 300/600 = 0.5 (True). L and M are at the same voltage, so R5 carries no current and can be removed. Left path 100 + 300 = 400 Ω; right path 200 + 600 = 800 Ω; in parallel 266.7 Ω. I = 9.0/266.7 = 33.7 mA.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); bal=(100/200==300/600); Rl=100+300; Rr=200+600; Re=par(Rl,Rr); I=9.0/Re*1000; print(bal, Rl, Rr, Re, I)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); bal=(100/200==300/600); Rl=100+300; Rr=200+600; Re=par(Rl,Rr); I=9.0/Re*1000; print(bal, Rl, Rr, Re, I)'`
 </details>
 
 ### DCC-0034
@@ -752,7 +752,7 @@ A 36 V source feeds R1 = 10 Ω in series with a group, which is in series with R
 
 R2 + R3 = 40 Ω, which is parallel with R4 = 40 Ω: group = 20 Ω. R_eq = 10 + 20 + 10 = 40 Ω. I = 36/40 = 0.9 A. V4 = I × 20 = 18 V.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); Rg=par(20+20,40); Re=10+Rg+10; I=36/Re; V4=I*Rg; print(Rg, Re, I, V4)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); Rg=par(20+20,40); Re=10+Rg+10; I=36/Re; V4=I*Rg; print(Rg, Re, I, V4)'`
 </details>
 
 ### DCC-0035
@@ -774,7 +774,7 @@ A 30 V source feeds R1 = 10 Ω in series with the parallel pair R2 = 30 Ω and R
 
 30 ‖ 15 = 10 Ω. R_eq = 20 Ω; I = 1.5 A. Group voltage = 30 − 1.5 × 10 = 15 V. P3 = V²/R = 15²/15 = 15 W.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); Rp=par(30,15); I=30/(10+Rp); Vp=30-I*10; P3=Vp**2/15; print(Rp, I, Vp, P3)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); Rp=par(30,15); I=30/(10+Rp); Vp=30-I*10; P3=Vp**2/15; print(Rp, I, Vp, P3)'`
 </details>
 
 ### DCC-0036
@@ -796,7 +796,7 @@ A 30 V battery sends a total current of 5.0 A through a 10 Ω resistor in parall
 
 R_eq = V/I = 30/5.0 = 6 Ω. 1/R_x = 1/6 − 1/10 = (5 − 3)/30 = 1/15, so R_x = 15 Ω.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); Re=30/5.0; Rx=1/(1/Re-1/10); print(Re, Rx)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); Re=30/5.0; Rx=1/(1/Re-1/10); print(Re, Rx)'`
 </details>
 
 ### DCC-0037
@@ -818,7 +818,7 @@ Three identical 6.0 Ω bulbs: A is in series with the parallel pair B and C, all
 
 Before: B ‖ C = 3 Ω, R_eq = 9.0 Ω, I = 1.333 A, P_A = 10.67 W. After C opens: only B remains in series with A, R_eq = 12 Ω, I = 1 A, P_A = 6 W. Bulb A dims.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); Rbc=par(6,6); I1=12/(6+Rbc); Pa1=I1**2*6; I2=12/(6+6); Pa2=I2**2*6; print(Rbc, I1, Pa1, I2, Pa2)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); Rbc=par(6,6); I1=12/(6+Rbc); Pa1=I1**2*6; I2=12/(6+6); Pa2=I2**2*6; print(Rbc, I1, Pa1, I2, Pa2)'`
 </details>
 
 ### DCC-0038
@@ -840,7 +840,7 @@ A lamp bank has 4 identical strings in parallel; each string is 3 lamps of 6.0 �
 
 Each string: 3 × 6.0 = 18 Ω. Four equal strings in parallel: 18/4 = 4.5 Ω. I = 9.0/4.5 = 2 A. P = V × I = 18 W.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); Rs=3*6.0; Re=Rs/4; I=9.0/Re; P=9.0*I; print(Rs, Re, I, P)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); Rs=3*6.0; Re=Rs/4; I=9.0/Re; P=9.0*I; print(Rs, Re, I, P)'`
 </details>
 
 ### DCC-0039
@@ -862,7 +862,7 @@ A battery's terminal voltage is 11.4 V when it supplies 3.0 A and 11.7 V when it
 
 Two equations: 11.4 = EMF − 3.0r and 11.7 = EMF − 1.0r. Subtract: 0.3 = 2.0r, so r = 0.15 Ω. EMF = 11.7 + 1.0 × 0.15 = 11.85 V.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); r=(11.7-11.4)/(3.0-1.0); emf=11.7+1.0*r; print(r, emf)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); r=(11.7-11.4)/(3.0-1.0); emf=11.7+1.0*r; print(r, emf)'`
 </details>
 
 ### DCC-0040
@@ -884,5 +884,5 @@ A 12 V source has R1 = 2.0 kΩ on top and R2 = 2.0 kΩ on the bottom (a voltage 
 
 Unloaded the output would be 6 V. With the load, R2 ‖ load = 1 kΩ, so V = 12 × 1/(2.0 + 1) = 4 V. A load pulls the divider output down.
 
-Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); unl=12*2.0/(2.0+2.0); Rl=par(2.0,2.0); V=12*Rl/(2.0+Rl); print(unl, Rl, V)'`
+Check: `python3 -I -c 'par=lambda *r:1/sum(1/x for x in r); col=lambda f,n:"".join(str(int(f(*v))) for v in __import__("itertools").product((0,1),repeat=n)); nd=lambda a,b:1-(a&b); eq=lambda f,g,n:all(f(*v)==g(*v) for v in __import__("itertools").product((0,1),repeat=n)); shuf=lambda k:(lambda o:o[-k:]+o[:-k] if k else o)(list(range(4))); unl=12*2.0/(2.0+2.0); Rl=par(2.0,2.0); V=12*Rl/(2.0+Rl); print(unl, Rl, V)'`
 </details>
